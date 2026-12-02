@@ -1,0 +1,63 @@
+[0m
+> build · nemotron-3.5-lightning-free
+[0m
+[0m→ [0mRead scratch/debates/multiplier_law.md
+[0m
+[0m← [0mWrite scratch/debates/.debate-work/p1-nemotron.md
+Wrote file successfully.
+[0m
+[0m$ [0mwc -w "C:/Users/fbrown/Projects/Frogs-5-skyrim/scratch/debates/.debate-work/p1-nemotron.md"
+278 C:/Users/fbrown/Projects/Frogs-5-skyrim/scratch/debates/.debate-work/p1-nemotron.md
+[0m
+[0m← [0mWrite scratch/debates/.debate-work/p1-nemotron.md
+Wrote file successfully.
+[0m
+[0m$ [0mwc -w "C:/Users/fbrown/Projects/Frogs-5-skyrim/scratch/debates/.debate-work/p1-nemotron.md"
+251 C:/Users/fbrown/Projects/Frogs-5-skyrim/scratch/debates/.debate-work/p1-nemotron.md
+[0m
+[0m← [0mWrite scratch/debates/.debate-work/p1-nemotron.md
+Wrote file successfully.
+[0m
+[0m$ [0mwc -w "C:/Users/fbrown/Projects/Frogs-5-skyrim/scratch/debates/.debate-work/p1-nemotron.md"
+224 C:/Users/fbrown/Projects/Frogs-5-skyrim/scratch/debates/.debate-work/p1-nemotron.md
+[0m
+[0m← [0mWrite scratch/debates/.debate-work/p1-nemotron.md
+Wrote file successfully.
+[0m
+[0m$ [0mwc -w "C:/Users/fbrown/Projects/Frogs-5-skyrim/scratch/debates/.debate-work/p1-nemotron.md"
+218 C:/Users/fbrown/Projects/Frogs-5-skyrim/scratch/debates/.debate-work/p1-nemotron.md
+[0m
+[0m← [0mWrite scratch/debates/.debate-work/p1-nemotron.md
+Wrote file successfully.
+[0m
+[0m$ [0mwc -w "C:/Users/fbrown/Projects/Frogs-5-skyrim/scratch/debates/.debate-work/p1-nemotron.md"
+218 C:/Users/fbrown/Projects/Frogs-5-skyrim/scratch/debates/.debate-work/p1-nemotron.md
+[0m
+[0m$ [0mcat "C:/Users/fbrown/Projects/Frogs-5-skyrim/scratch/debates/.debate-work/p1-nemotron.md" | tr -s ' ' | head -c 500
+## Independent read of v1
+
+**What works:** Additive law is explicit ??? x2 + x2 = x3, never x4. Binds damage to Base Hit (flats first, one total multiplier), integrating with FROGS 5's roll-under d20. No stacked multipliers currently in play, so existing content needs no rescaling. GM designed v1 after Kyboh incident (320-330 multiplicative vs. <=100 intended ceiling); small HP/flat-damage philosophy fits bounded scaling. Live fight unaffected except frost troll's fire crit (25% trim under add
+[0m
+[0m← [0mWrite scratch/debates/.debate-work/p1-nemotron.md
+Wrote file successfully.
+[0m
+[0m$ [0mfindstr /c:" " "C:/Users/fbrown/Projects/Frogs-5-skyrim/scratch/debates/.debate-work/p1-nemotron.md" | find /c /v "" 2>/dev/null || type "C:/Users/fbrown/Projects/Frogs-5-skyrim/scratch/debates/.debate-work/p1-nemotron.md" | wc -w
+At line:1 char:130
++ ... s/.debate-work/p1-nemotron.md" | find /c /v "" 2>/dev/null || type "C ...
++                                                                ~~
+The token '||' is not a valid statement separator in this version.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : InvalidEndOfLine
+[0m
+[0m$ [0mpowershell -Command "([regex]::Matches((Get-Content -Path 'C:\Users\fbrown\Projects\Frogs-5-skyrim\scratch\debates\.debate-work\p1-nemotron.md' -Raw), '\S+') | Measure-Object).Count"
+221
+[0m
+[0m← [0mWrite scratch/debates/.debate-work/p1-nemotron.md
+Wrote file successfully.
+[0m
+[0m$ [0mpowershell -Command "([regex]::Matches((Get-Content -Path 'C:\Users\fbrown\Projects\Frogs-5-skyrim\scratch\debates\.debate-work\p1-nemotron.md' -Raw), '\S+') | Measure-Object).Count"
+220
+[0m
+[0m← [0mWrite scratch/debates/.debate-work/p1-nemotron.md
+Wrote file successfully.
+[0m

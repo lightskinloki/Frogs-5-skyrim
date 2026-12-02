@@ -41,10 +41,13 @@ the board was read mid-run, breaking the non-observation promise made to the mod
    and wound-trail — were all this.)
    THIS APPLIES EQUALLY TO RULES AND MECHANICS. Any claim about what a rule says — how
    multipliers stack, what a spell costs, what an item does — gets the same cite-or-check
-   treatment as a story fact. The rules docs are canon too. (The named example: an
-   "additive multiplier" convention was invented mid-session while the real rule —
-   multipliers MULTIPLY, per legendary difficulty's Formula of Pain examples — sat
-   already-read in the transcript. Mechanics math felt exempt from Rule 1. It is not.)
+   treatment as a story fact. The rules docs are canon too. (The named example: a
+   "multipliers MULTIPLY" reading was written into the docs and then quoted as the
+   authority, while the real rule — THE ADDITIVE MULTIPLIER LAW, this system's foundation,
+   created in response to the Kyboh incident — sat in Reference tables and legendary
+   difficulty. Multipliers NEVER multiply each other: x2 + x2 is a x3, never a x4. Mechanics
+   math felt exempt from Rule 1. It is not — and a plausible rule that licenses bigger
+   numbers is exactly the kind that must be checked against source before it is quoted.)
    "I NEED TO CHECK" MEANS OPEN A FILE, NOT ASK THE GM. Not knowing something is a search
    query, not a stopping point and not a question back to him — the compendium exists
    specifically so this never has to be his problem to solve. Before asking him anything,

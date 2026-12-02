@@ -1,0 +1,37 @@
+[17:43:23] === PASS 1 ===
+[17:44:12]   glm: independent take written
+[17:44:51]   deepseek: independent take written
+[17:44:57]   mimo: independent take written
+Terminated                 timeout -k 10 "$CALL_TIMEOUT" "$OC" run --model "$kind" --dir "$PROJ" --auto "$(cat "$instr")" > "$out" 2>&1
+[17:46:51]   nemotron: independent take written
+[17:46:52]   pass 1: assembled 7 independent takes
+[17:46:56] === PASS 2 ===
+[17:48:04]   nemotron did not post (try 1) — retrying
+[17:49:04]   nemotron posted (try 2)
+[17:49:08]   [jev] nemotron pass 2: possible convergence-compliance flag (noul=0.19)
+[17:50:32]   deepseek posted (try 1)
+[17:51:10]   glm posted (try 1)
+[17:52:57]   mimo posted (try 1)
+[17:53:03] === PASS 3 ===
+[17:53:31]   deepseek posted (try 1)
+[17:53:34]   [jev] deepseek pass 3: possible convergence-compliance flag (noul=0.09)
+[17:54:21]   glm posted (try 1)
+[17:55:35]   mimo posted (try 1)
+[17:55:38]   [jev] mimo pass 3: possible convergence-compliance flag (noul=0.09)
+[17:57:17]   nemotron did not post (try 1) — retrying
+[18:00:22]   nemotron did not post (try 2) — retrying
+[18:00:25]   nemotron failed to post pass 3
+[18:00:35] === PASS 4 ===
+[18:01:33]   mimo posted (try 1)
+[18:01:38]   [jev] mimo pass 4: possible convergence-compliance flag (noul=0.09)
+[18:02:13]   deepseek posted (try 1)
+[18:02:18]   [jev] deepseek pass 4: possible convergence-compliance flag (noul=0.09)
+[18:04:33]   nemotron did not post (try 1) — retrying
+[18:05:28]   nemotron did not post (try 2) — retrying
+[18:05:31]   nemotron failed to post pass 4
+[18:06:15]   glm posted (try 1)
+[18:06:20]   [jev] glm pass 4: possible convergence-compliance flag (noul=0.09)
+[18:06:35] === PASS 5 ===
+[18:07:01]   glm did not post (try 1) — retrying
+[18:07:34]   glm posted (try 2)
+[18:07:38]   [jev] glm pass 5: possible convergence-compliance flag (noul=0.09)

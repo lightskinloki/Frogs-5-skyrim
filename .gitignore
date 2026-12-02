@@ -6,3 +6,19 @@ final-session-quick-notes.txt
 
 # personal Claude Code overrides — not shared with the repo
 .claude/settings.local.json
+
+# Local rollback archives can contain private configuration; never publish them.
+checkpoints/
+
+# Raw audio stays local; retain the transcripts and recovery manifests.
+**/recordings/**/*.wav
+**/recordings/**/*.mp3
+**/recordings/**/*.flac
+**/recordings/**/*.m4a
+
+# Downloaded research media/dependencies and disposable build outputs.
+/scratch/pantheon-clip-review/
+/scratch/pantheon-media-deps/
+/scratch/.panel-smoke/
+/scratch/build*.cjs
+/scratch/validate*.cjs

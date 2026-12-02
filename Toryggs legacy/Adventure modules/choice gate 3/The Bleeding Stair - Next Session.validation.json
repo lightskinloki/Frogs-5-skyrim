@@ -1,0 +1,18 @@
+{
+  "scenes": 23,
+  "blocks": 227,
+  "source": "VARON - FREEDOM OF FORM.txt",
+  "warnings": [],
+  "status": "Varon integrated; overall next-session prep incomplete",
+  "checks": [
+    "Native schema/lint",
+    "Unique block ids",
+    "All navigation targets",
+    "Historical recap fidelity",
+    "Every new NPC line spoken verbatim/in order",
+    "No fresh combat deployment",
+    "Retired Varon defection branch replaced",
+    "Old shared-pool-incompatible trackers disabled"
+  ],
+  "built": "2026-11-24T20:38:18.841Z"
+}

@@ -1,0 +1,222 @@
+WHAT THE GIANTS GUARD -- GM PREP FOR TONIGHT
+26 October 2026 | Five players | Adept, 8 AP
+
+HISTORICAL -- written before the 26 October session and left as a record.
+That session spent the whole night in the giant fight and it is still open.
+Current pickup state lives in 00 of the continuation source: first bar broken,
+second bar untouched, standing stone in its hands, one PC dead and replaced.
+The "corpse demonstration" disengagement quoted below no longer applies -- the
+fight is already open, so use the disengagement text in 01 instead.
+Line citations below refer to the pre-session revision of the source.
+
+Open WHAT_THE_GIANTS_GUARD_CONTINUATION_RUNSHEET.html
+Private orientation:00. Begin play:01. Do not reset combat.
+
+SOURCE CHECKS
+All story below summarizes the current continuation design, not simulated
+playtest events or claims that tonight's choices have already happened.
+WHAT_THE_GIANTS_GUARD_CONTINUATION.txt:22:
+"Hrodulf and four Barrow-Pickers opened three giant graves."
+Same:23: "three Anvils got away, and Torsten, Runa, and Eydis were captured"
+Same:50-51, de-escalation section:
+"Stopping the corpse demonstration AND withdrawing away from the graves
+removes the immediate provocation."
+Same:restoration:
+"The guardian recognizes its actual grave goods without a persuasion roll."
+Same:report:
+"Completion 200 each is paid ONCE for actual safe harvest."
+Full mechanics: build_giants_continuation.py COMMON, GIANT, PINES and
+SPELL_CARD; embedded at the relevant encounters in the HTML.
+
+THE ADVENTURE IN ONE PARAGRAPH
+The farm's crop is being destroyed because human grave robbers stole from
+the giant burials uphill. A guardian searches the robbers' flight route
+through the barley at dusk. The mercenaries sent to deal with the problem
+were split by a raid: three were captured as laborers, three escaped and
+later died attacking the guardian. The players can discover this, free the
+survivors, get the burial goods back, and restore access to the remaining
+crop. Combat is possible but neither fight is mandatory. The local result
+is a family working its field again, not another main-campaign apocalypse.
+
+WHAT HAS ACTUALLY BEEN PLAYED
+They searched the Anvil camp, took six20-gold purses and supplies, sent
+Sela and her younger boy to the downstream hut with two marked cloaks,
+built a roughly30-foot pit with ammunition/rope, and attempted the
+corpse-and-farming demonstration. The drawing had caught the giant's
+attention; the later moving bodies provoked it. One PC successfully escaped
+and became Hidden. The confrontation was unresolved when play stopped.
+
+Use real sheets, positions, spell durations, ammunition and resources.
+The advance200 each was already paid. Do not repeat it. None of the
+simulated ransom, escort, surrendered goods or payments has occurred in
+the real campaign. The new captive identities/location connections are
+continuation preparation, explicitly labelled as such in00.
+
+THE PEOPLE
+Guardian: protects/restores the existing burials; searches for stolen goods.
+It has no shared spoken language or agricultural understanding. Respond
+with physical behavior, not a translated quest briefing.
+Second giant: west with mammoths; departs with the herd. Not a reinforcement.
+Hrodulf: Nord broker, wants the relic haul and a safe departure.
+His four crew: lookout, sorter, carrier, prisoner guard. Four total.
+Torsten: Nord captive, wants his comrades out and news of the missing.
+Runa: Nord captive, knows the raid, unloading and matching tool marks.
+Eydis: Nord captive, injured ankle, needs help moving.
+Bersi, Hakon, Leif: the three already dead. Survivors can identify them.
+Sela: wants her sons safe and the remaining barley harvested.
+Younger boy: with her at the hut. Eldest: farmhouse.
+Proventus: wants a usable field and an honest account of all six.
+Hirt: conditional appendix only; do not introduce him unless actually present.
+
+HOW TO RUN THE NIGHT
+01 -- THE RAISED CLUB
+Read the recap in00, confirm actual positions, then read01's opening.
+Ask immediate responses. Stopping the demonstration and moving clear
+allows de-escalation without a persuasion check. Hidden stays Hidden.
+If they continue the threat, order actions normally; no free extra hit.
+If they retreat,03 keeps the farm/river route available.
+
+02 -- THE BURIAL EVIDENCE
+Give the observations before requiring questions: three openings, goods
+in one, displaced bones and empty impressions in two, broken human spade,
+tooth stamp, bootprints, smoke toward the pines. The giant's gestures
+direct attention to the missing spaces and path. Players make the deduction.
+Looking safely is not gated by a roll. Taking protected goods can provoke it.
+Ring60feet across, openings10feet square; outer path20feet from the
+unrobbed grave. Keep actual tokens, rather than moving everyone to fit this.
+
+03 -- FARM / HUT / RIVER
+Retreat does not lose the investigation: smoke and the river route reach
+the camp. Hut one mile downstream, about20minutes on foot; camp between.
+Sela's account connects people with sacks to the giants' movement through
+the barley. She did not see every later camp event. Reunite family only
+after actual escort/message/travel. The house has a lendable handcart.
+
+Crop loss is physical: a new footstep onto standing barley crushes it;
+walking old flattened tracks does not destroy the field a second time.
+Show routes and intervention opportunities. No invisible instant crop loss.
+
+04 -- THE PINE CAMP
+Give the visible goods AND captives before the first decision.
+Five captors, three prisoners; no surprise extra roster.
+Hrodulf/table center, coals10feet west, stake20east, rack10beyond stake,
+lookout25north, sorter20south. Carrier goes between table and captives.
+Each prisoner has a10-foot lead to the common tether. Camp schematic is
+in04. Southern riverbank is30feet beyond clearing,5feet down.
+A minute's observation reveals the work routine without a roll.
+If they wait hours, warn that packing/departure continues before skipping time.
+
+05-07 -- RESCUE, EVIDENCE, NEGOTIATION
+These are tools for their chosen approach, not three mandatory scenes.
+Prisoner opening price:100 TOTAL for all three and their own weapons.
+An agreed ordinary exchange needs no forced persuasion roll.
+Ransom does not include the relics, chest, or pick.
+Hrodulf's opening whole-haul demand:4000 for two sacks plus prisoners.
+It is negotiable, not a requirement that players already carry4000.
+
+The stock record names the ridge graves and the abandoned third lot.
+Matching tooth-marked spades and Runa's unloading account independently
+support the investigation. The optional route note shows Falkreath road
+disruption and Solitude trade, not a secret Thalmor commission.
+
+Uncertain bargaining: Hard Guile(-4), own score. Real leverage may give
+Advantage. Declare the exact demand. Success honors it; equality adds the
+clear-departure condition; failure leaves the offer standing; natural20
+closes that pretext and orders them out. Failure is not automatic combat.
+Buying sacks does not also buy Hrodulf's cash. A third-share complicity deal
+leaves missing grave goods and therefore the ordinary field problem.
+
+Stealth: only watched crossings contest PC Agility vs watcher Guile12,
+each using own stat. Permission/real cover can remove a contest.
+Accessible knife: two Majors total to cut common tether then wrist bonds.
+Each freed person needs a Minor to retrieve/draw their own reachable weapon.
+Only Torsten/Runa can join combat, free+armed+invited; no automatic ally turns.
+Eydis:5feet/Minor alone;15supported with helper also spending Minor;
+carried at helper's30feet/Minor with occupied hands.
+
+Say actual names when identifying comrades. If survivors learn about their
+purses, deliver Torsten's existing request immediately. They are not
+omniscient about hidden inventory; refusal is not instant combat or lost pay.
+
+08 -- IF CAMP COMBAT HAPPENS
+Hrodulf200HP/DR11, M17 A15 Magic8 G12. Pick20 physical, ignores2DR.
+No villain action or phase. At66HP or less, conscious, offers one-third
+relics plus workers for departure. Pause and allow terms/counters.
+Four crew each70HP/DR7, M16 A14 Magic8 G12, melee13.
+Two or fewer active crew attempt retreat on their turns.
+No automatic hostage execution. Use real positions and actual casualties.
+
+GIANT COMBAT, IF CHOSEN
+600HP in two300bars; DR14 then10; M18 A12 Magic8 G16.
+Club26physical; critical52. Groundbreaker within5feet: Standard Agility,
+failure Prone+13physical. Grief-Quake after every SECOND PC turn in hostile
+combat: within20feet Hard Agility(-4), failure Prone+8physical.
+NPC turns do not advance counter.
+Phase break discards overflow from the breaking hit, clears temporary
+statuses, keeps permanent Sunder; next bar300. Standing stone32physical,
+ignores2DR; critical64. No free transformation attack.
+Full saves, spell reductions, action economy and downed rules are at01.
+
+PIT
+Only a creature actually crossing the covered surface triggers it.
+Falling20+feet:5physical and Prone, DR applies; not automatic giant death.
+Giant climbs with Major Hard Might(-4):15feet success,10equality,
+holds on failure, loses that turn's progress on20; stand from Prone Minor.
+Keep actual Rune triggers already accepted; ordinary enchanted rounds do
+not become proximity bombs. Four pieces inside, two on approach.
+Recovering/filling requires actual access/work. Mark/warn about a hazard
+if it remains when the players leave.
+
+09-10 -- THE LANDING
+Two sacks30lb each: four rings, one bone flute, eight worked amber pieces.
+The third grave's untouched goods are not another recovery requirement.
+Return both sacks outside club reach, stand back: recognition needs no roll.
+Read the giant putting goods back and closing the graves. Its searches end.
+Then show Sela safely starting the harvest. This is the concrete payoff.
+
+Partial return: accepted items returned, missing items still missing.
+Guardian killed: field can still be safe; no compulsory second fight.
+Another lasting plan: judge real safety for about three working days.
+Temporary Calm/Fear or an escapable pit alone does not provide that coverage.
+Rescue-only is meaningful partial success, not automatically safe harvest.
+Bodies, injured people, goods and personal property have separate outcomes.
+
+11 -- REPORT, ALTERNATIVES, REWARDS
+Whiterun about3hours. No repeated identity hearing; no Thalmor encounter.
+Credible lasting harvest access earns200 balance EACH and oneAP EACH once.
+Three full days need not be simulated hour by hour.
+Missing/rescued/dead are reported honestly; all-six-alive is not a hidden
+payment condition. Field unresolved -> balance waits, no automatic
+advance repayment, no forced follow-up adventure.
+
+If they return for official assistance, the report section supplies intent
+and limits. Agree actual support, timing and any expenses BEFORE reliance.
+There is no pre-established escort count, automatic surrender, or miracle
+medical service. Do not import the playtest's two guards as campaign fact.
+If you add guards who may fight, establish their mechanics before combat.
+Keep packing/travel time real; do not freeze the robbers for six hours.
+Official help can lead to restitution without a compulsory battle.
+
+Money:3700chest+300purse =4000 TOTAL, only if actually acquired.
+Full recovery split five ways =800each.
+Whole episode:200advance+200balance+800loot =1200each.
+Tonight's NEW money on that route =1000each, not1200.
+No robber cash taken -> no invented800each top-up.
+War-pick if actually acquired: player damage8 Might, ignores2DR/hit.
+Personal Anvil120 is separate, not another treasure pool.
+Returned relics cannot also be sold.
+
+END
+Show the local outcome, take each player's final action, state actual rewards.
+Record actual people/property/remaining hazards. Export notes+state.
+Do not turn requests, planned cleanup, future trial or medical transport
+into already-completed events.
+
+VERIFICATION FOR THIS REVISION
+Renderer corrected: private rules/provenance no longer become blue dialogue.
+Thirteen scenes and89 anchors verified. Isolated Edge regression passed:
+spoken-layer checks, state persistence, reset cancellation, export/import,
+phase/DR/turn-counter behavior, handout copy/fallback, desktop/mobile layout.
+This is document/tool verification plus the recorded conditional blind test,
+not a claim that combat balance or every possible tactic was playtested.
+

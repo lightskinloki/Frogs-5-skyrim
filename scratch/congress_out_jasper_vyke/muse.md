@@ -32,7 +32,7 @@ Frank will not see this live. Written as pitch kit for you to pick from.
 
 ---
 
-All kits below sit ON TOP of Jasper's legal AP 20 sheet (Magic 19, HP13 FP24, Ironflesh DR12/Ebonyflesh DR16, Expert Destruction -2 FP, dual-cast Incinerate 12 fire [9 FP, Burning 3/turn x3], Avoid Death 1st 0HP->5HP, Atronach Stone 1/combat negate hostile spell + regain FP=cost, Master Alteration Atronach perk 1/encounter reaction Magic roll to negate + regain FP). Gift = 3-5 abilities + visible cost + permanent price. d20 roll-under own stat only; difficulty is modifier: Easy +2 / Hard -4 / Very Hard -6 / Nearly Impossible -8 / Impossible -14 / Mythic -20. Damage flat, bonuses add then multipliers multiply. Status used: **Frenzy** (must attack nearest creature, friend or foe).
+All kits below sit ON TOP of Jasper's legal AP 20 sheet (Magic 19, HP13 FP24, Ironflesh DR12/Ebonyflesh DR16, Expert Destruction -2 FP, dual-cast Incinerate 12 fire [9 FP, Burning 3/turn x3], Avoid Death 1st 0HP->5HP, Atronach Stone 1/combat negate hostile spell + regain FP=cost, Master Alteration Atronach perk 1/encounter reaction Magic roll to negate + regain FP). Gift = 3-5 abilities + visible cost + permanent price. d20 roll-under own stat only; difficulty is modifier: Easy +2 / Hard -4 / Very Hard -6 / Nearly Impossible -8 / Impossible -14 / Mythic -20. Damage flat; bonuses add, then multipliers add together into one Total Multiplier (x2 on x2 is x3). Status used: **Frenzy** (must attack nearest creature, friend or foe).
 
 ### IDEA 1: THE FINGERPRINTED ATRONACH - The Invader
 

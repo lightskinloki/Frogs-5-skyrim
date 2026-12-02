@@ -1,0 +1,17 @@
+{
+  "pid": 28020,
+  "session_id": "oneshot_real",
+  "state": "COMPLETED",
+  "session_dir": "C:\\Users\\fbrown\\Projects\\table-ear\\sessions\\oneshot_real",
+  "queued_blocks": 6047,
+  "pending_frames": 4837600,
+  "pending_seconds": 302.35,
+  "method": "ReadProcessMemory only; no injection or target-process modification",
+  "original_frames": 186134400,
+  "original_sha256": "309e266a0099d159d06113155fe0dc6eeef5cc22d8bbf58477976f469e2b03a3",
+  "original_seconds": 11633.4,
+  "recovered_seconds": 11935.75,
+  "pending_audio": "C:\\Users\\fbrown\\Projects\\Frogs-5-skyrim\\oneshots\\recordings\\2026-10-12-oneshot-recovered\\pending_audio.wav",
+  "combined_audio": "C:\\Users\\fbrown\\Projects\\Frogs-5-skyrim\\oneshots\\recordings\\2026-10-12-oneshot-recovered\\raw_audio_recovered.wav",
+  "original_unchanged": true
+}

@@ -1206,7 +1206,7 @@ THE OPEN GAP (most of the space): FOUR OR FIVE can stand abreast. Movement is li
 THE OVERHANG / THE DEN (the sheltered pocket, the troll's ground): OUT OF THE WIND, BURNING EFFECTS LAST THEIR FULL DURATION here -- it is the ONLY ground on this mountain where fire behaves. It is also the troll's den, it is enclosed, and the far wall is the door.
 THE CHOICE THIS FORCES (do not explain it at the table; let them find it): fight in the open and keep room to move -- and watch every burn gutter out early. Fight in the den and your fire finally works -- in an enclosed pocket, in reach of a thing with more arms than it needs, with nowhere to fall back to.
 
-GM -- THE TROLL, statistics and the three bodies: FROST TROLL, DAGON-WARPED -- TL 3 BOSS (Expert tier, party AP~12). VILLAIN ACTION: one extra action at the end of every second player turn. FIRE: ALL fire damage against it is DOUBLED, in every bar -- it is a frost troll and it never stops being one underneath. IT DOES NOT REGENERATE TURN BY TURN -- its healing IS the phase transition; when a bar breaks it does not recover, it becomes the next thing.
+GM -- THE TROLL, statistics and the three bodies: FROST TROLL, DAGON-WARPED -- TL 3 BOSS (Expert tier, party AP~12). VILLAIN ACTION: one extra action at the end of every second player turn. FIRE: ALL fire damage against it is DOUBLED, in every bar -- it is a frost troll and it never stops being one underneath. DO NOT MULTIPLY: under THE ADDITIVE MULTIPLIER LAW the weakness is ONE step in the Total Multiplier, so a fire CRIT against it is x3, not x4. IT DOES NOT REGENERATE TURN BY TURN -- its healing IS the phase transition; when a bar breaks it does not recover, it becomes the next thing.
 
 ENEMIES: frost_troll_dagon_warped
 
@@ -1450,7 +1450,7 @@ FROST TROLL, DAGON-WARPED -- TL 3 BOSS (Expert Tier, AP ~12)
 Stats: Might 19 (P) | Agility 17 | Magic 13 | Guile 8
 HP: 900 (Three Phase Bars of 300 HP each) | Base Dmg: 41
 Villain Action: 1 bonus action at the end of every second player's turn. Damage does not carry over between bars.
-FIRE: ALL fire damage against it is DOUBLED in every bar (Nora's banked fireballs are devastating here).
+FIRE: ALL fire damage against it is DOUBLED in every bar (Nora's banked fireballs are devastating here). Additive law: the weakness is one step, so a fire CRIT is x3, never x4.
 No Turn-by-Turn Regen: Its regeneration IS the phase transition when a bar breaks.
 
 [BAR 1: 900 -> 601 HP] -- THE TROLL
@@ -1887,7 +1887,29 @@ EXIT -> Step through the bronze doors. -> 22 The Climax -- The Undercroft
 
 # 22 The Climax -- The Undercroft
 
+GM -- NEXT-SESSION PREP, 24 NOVEMBER 2026 (NOT PLAYED): The current record is
+chapter 32.txt. The shared obelisk pool has 239 remaining by GM report; the
+older individual-anchor figures below are historical. Their shared-pool
+disruption/weather conversion is still to be reconciled before play.
+Varon's unconditional cure and gradual Free Form design are now locked in
+VARON - FREEDOM OF FORM.txt, beside this module. The native Next Session
+edition includes the complete V1 treatment/ability scene and V2 aftermath,
+linked directly from Gaelen's director and combat trigger. This supersedes
+the old no-personal-cure/Dawn-defection setup. Cure and retention are
+separate; Gaelen asks no allegiance, and the cure persists if opposed.
+GEAR's choice already resolved through Davinia's existing-data argument;
+do not replay it. Ylva/Bjorn/Mila loyalty is settled for this encounter.
+Nora and the remaining next-session material are still being prepared.
+
 SUBTITLE: Section 4 -- the ritual, Gaelen at the root. Zone 3, the worst weather. The boss. Objective: DISRUPT THE RITUAL.
+
+GM -- CURRENT PLAY STATE: This scene has been played through the end of Jasper's
+second turn; see The Narrative/chapter 31.txt and scratch/SCENE_22_PICKUP_AND_MECHANICS_AUDIT.md.
+The entrance, Jasper's reveal and Saijah's Hircine offer have already occurred.
+Jasper willingly joined the Dawn after its rescue in Winterhold; he is not a
+mindless vessel or an established secret devotee from before the tomb. His fate
+is unresolved. The earlier reveal and Hircine script below are historical prep,
+not instructions to replay or override what happened at the table.
 
 GM: Gaelen escapes by design; Jasper does not. This is the party's FIRST contact with Gaelen -- face to face, as an invitation.
 
@@ -1925,7 +1947,7 @@ GM: WHAT THIS IS NOT -- this is not the crossroads. Nothing is offered to Ylva, 
 
 GM -- THE FIGHT, DISRUPT THE WORKING: Frame it out loud (again): the objective is the RITUAL. The spiral array feeds the sap-lines into the root. Break enough of it and the working collapses. Gaelen defends the work, not himself; Jasper defends GAELEN.
 
-- THE ARRAY: 5 anchor-shards (obsidian, waist-high). Each: 25 HP, DR 10 -- or a **Hard Might (-4)** wrench to topple one bodily, or Orion's tonal counter-note (**Hard Magic -4**, guided by his Section 3C mapping) to crack one at range. Every anchor down weakens the weather one step in here (Zone 3 -> 2 -> 1...); at THREE down the working is DISRUPTED (win condition); all five down = staunched as clean as this ever gets.
+- THE ARRAY: 5 anchor-shards (obsidian, waist-high). Each: 300 HP, DR 10. Orion's tonal counter-note (**Hard Magic -4**) deals 100 damage to one anchor at range, ignoring DR. The former Hard Might wrench is removed. Every anchor down weakens the weather one step in here (Zone 3 -> 2 -> 1...); at THREE down the working is DISRUPTED (win condition); all five down = staunched as clean as this ever gets. The damaged anchor's precise remaining HP at the pickup has not been recovered; see the pickup audit.
 
 GM: ZONE 3 TEMPO, restated for this fight (alarm ~6 min): 1-4 Frozen | 5-8 Dragging | 9-12 In step | 13-17 Quickened | 18-20 Unmoored. Any natural 1 or 20 also triggers a SECONDARY HORROR (Scene 11's d20 sub-table). The cultists cheat it, the party endures it, and every anchor destroyed evens the game a step -- the mechanical arc IS the story arc.
 

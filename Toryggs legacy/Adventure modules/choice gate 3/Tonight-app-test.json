@@ -1,0 +1,18 @@
+{
+  "at": "2026-11-23T22:18:18.945Z",
+  "errors": [],
+  "checks": [
+    "library content available",
+    "Forge load",
+    "actual Live Play",
+    "collapsible spell reference",
+    "anchor edit",
+    "GEAR field edit",
+    "state survives scene switch",
+    "3-anchor disruption",
+    "negotiation ending",
+    "earned route costs visible",
+    "anchor and evidence survive browser reload",
+    "all21 scenes render without horizontal overflow"
+  ]
+}

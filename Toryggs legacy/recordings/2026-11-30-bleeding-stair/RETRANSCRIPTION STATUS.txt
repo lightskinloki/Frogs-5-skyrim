@@ -1,0 +1,53 @@
+RAW AUDIO RETRANSCRIPTION -- COMPLETE
+Session received 30 November 2026. No narrative/canon changes.
+
+COMPLETION VERIFIED
+The continuation reached 8130.15 seconds, the end of the saved recording.
+The decoder logged successful completion with no logged errors. Both parts
+remain separate and retain absolute timestamps. The first covers 0-2310;
+the second covers 2310-8130.15. Processing completion does not certify ASR
+wording, speaker identity, or that the recording contains the whole evening.
+The historical launch/checkpoint information below is retained for provenance;
+it does not indicate a currently running transcription process.
+
+RESUME CHECKPOINT
+The first decoder stopped after 2310.00 seconds (38 minutes 30 seconds).
+Its saved JSONL was checked for continuous segment coverage from zero.
+No decoder remained running at the time of the resume check.
+Continuation launched as hidden process 20244 using --start-seconds 2310.
+It reads the original audio from that position into NEW output files:
+audio_retranscription_parakeet_part2.txt
+audio_retranscription_parakeet_part2.jsonl
+Progress: part2-progress.log. Diagnostics: part2-errors.log.
+The original first-part transcript and original audio remain untouched.
+Part-two timestamps remain absolute positions in the original recording.
+Verify the process/logs before launching another pass. Process ID is only
+valid while that process lives; it may be reused after termination.
+
+Input preserved:
+C:/Users/fbrown/Projects/table-ear/sessions/jasper1130/raw_audio.wav
+Verified WAV metadata: mono, 16 kHz, 16-bit, 8130.15 seconds.
+
+Running method:
+recording_tools/decode_recovered_audio.py
+Local Parakeet TDT v3 int8; four CPU threads; continuous 15-second windows.
+No live endpoint segmentation or VAD filtering. No generative synthesis.
+Speaker labels remain unassigned. Word boundaries may cross windows.
+
+Incrementally saved outputs in this folder:
+audio_retranscription_parakeet.txt
+audio_retranscription_parakeet.jsonl
+Every completed window is flushed to disk. Existing outputs are never
+overwritten by this decoder. If interrupted, inspect the last JSONL end_sec
+before deciding how to resume; do not launch another full duplicate pass.
+
+Initial result: first 45 seconds decoded. Full sentences missing from the
+pasted live capture are present, including the opening reference to the
+ongoing fight and what Gaelen had been saying. This verifies recoverable
+speech in the opening, not full-session completeness or ASR accuracy.
+Sampled audio windows at 0,600,1800,3600,5400,7200,8100 seconds contain
+nonzero signal. That is not a listening-quality or speech-coverage check.
+
+The decoder's final JSON result and last JSONL endpoint verify completion.
+Review wording and speaker attribution before deriving session state. These
+files are raw evidence, not a new narrative chapter or a resolved fight.

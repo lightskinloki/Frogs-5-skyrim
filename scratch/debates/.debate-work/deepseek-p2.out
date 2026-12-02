@@ -1,0 +1,32 @@
+[0m
+> build · deepseek-v4.1-flash-free
+[0m
+[0m→ [0mRead scratch/debates/multiplier_law.md
+[0m
+[0m← [0mEdit scratch/debates/multiplier_law.md
+Index: C:\Users\fbrown\Projects\Frogs-5-skyrim\scratch\debates\multiplier_law.md
+===================================================================
+--- C:\Users\fbrown\Projects\Frogs-5-skyrim\scratch\debates\multiplier_law.md
++++ C:\Users\fbrown\Projects\Frogs-5-skyrim\scratch\debates\multiplier_law.md
+@@ -120,4 +120,18 @@
+ ## nemotron — pass 2
+ 
+ No change
+ VERDICT: SIGN v1
++
++## deepseek — pass 2
++
++New this pass: only nemotron's no-change.
++
++The Kyboh ceiling proves intent: Base ~20 plus four doublings is x5 = 100 under additive — exactly the GM's stated <=100 ceiling. So "clarification, not nerf" is honest, not spin.
++
++Vulnerability: state it inside the sum (troll fire crit = x3). The hybrid — vulnerability multiplies the final total — reopens the exception surface players probe; x3 is still +50% over a plain crit, and DR/HP is the knob if that feels weak.
++
++Rounds math can't run here: party DPR isn't given, and the GM's Alduin plan already uses DR as the valve. Size the uncommitted HP/DR against measured DPR from logs, and fire "show your math" on any crit carrying a second multiplier — Kyboh's refusal is exactly that case.
++
++Strongest case against v1: the 2,000/10,000 HP was sized for multiplicative spikes, so additive leaves bosses too tanky. It fails: with 0-1 multipliers both rules are identical, the figures are uncommitted, and DR is the valve.
++
++VERDICT: SIGN v1 + size uncommitted HP/DR on measured DPR; vulnerability inside sum; show math every stacked crit
+
+[0m
+Posted.

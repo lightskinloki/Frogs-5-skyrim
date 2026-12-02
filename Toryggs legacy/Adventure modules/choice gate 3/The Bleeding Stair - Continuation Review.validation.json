@@ -1,0 +1,23 @@
+{
+  "built": "2026-12-01T01:15:26.034Z",
+  "status": "TONIGHT: Nora scene built; approved needle ladder; shared-array conversion",
+  "scenes": 27,
+  "blocks": 314,
+  "warnings": [],
+  "checks": [
+    "Unique block ids",
+    "All scene and director navigation",
+    "Native lint",
+    "Historical recap fidelity",
+    "Varon scenes verbatim",
+    "Nora spoken beats and read-aloud",
+    "No deployment or individual/max HP reset",
+    "Played volley arithmetic"
+  ],
+  "limits": [
+    "Browser check reported separately",
+    "Actual saves/positions require table reconciliation",
+    "Original spell-creation system not yet designed; no automatic new spell",
+    "Contact execution costs/shared-array AoE are tonight’s authored procedures, not recovered play"
+  ]
+}

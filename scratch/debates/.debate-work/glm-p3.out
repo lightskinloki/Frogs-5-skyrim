@@ -1,0 +1,29 @@
+[0m
+> build · glm-5.3-flash-free
+[0m
+[0m→ [0mRead scratch/debates/multiplier_law.md
+nôngEdit to append at the end of the file, after deepseek's pass 3.
+
+Edit to append at the end of the file, after deepseek's pass 3.
+[0m
+[0m← [0mEdit scratch/debates/multiplier_law.md
+Index: C:\Users\fbrown\Projects\Frogs-5-skyrim\scratch\debates\multiplier_law.md
+===================================================================
+--- C:\Users\fbrown\Projects\Frogs-5-skyrim\scratch\debates\multiplier_law.md
++++ C:\Users\fbrown\Projects\Frogs-5-skyrim\scratch\debates\multiplier_law.md
+@@ -168,4 +168,12 @@
+ ## deepseek — pass 3
+ 
+ No change.
+ VERDICT: SIGN v1 + size uncommitted HP/DR on measured DPR; vulnerability inside sum; show math every stacked crit
++
++## glm — pass 3
++
++Change from my pass 2: I am dropping my three-per-party amendment. The specific argument that changed it is mimo's pass-2 rebuttal, which I cannot fully break. Frequency has two brakes that already exist without any new cap: (1) the artifact economy — rarity, permanent costs, and the declining marginal value of the additive ladder itself (+50%, then +33%, then +25% — each further doubling is a progressively worse buy, so the design pressure I claimed runs the other way is weaker than I asserted); (2) the adopted sizing clause, which sizes uncommitted HP/DR against measured DPR and therefore absorbs any cumulative nova-frequency drift at the content layer, where it actually lands. A hard inventory cap binds the GM's granting discretion without a demonstrated failure — Kyboh was a magnitude failure, not a frequency failure — and an arbitrary number is the very shape of cap he already rejected.
++
++Strongest case against the proposal I am now signing: nothing bounds how many doubling artifacts accumulate across a long campaign, so every fight could drift toward nova. It fails because the sizing clause re-prices content against whatever DPR actually exists, and grant rate remains the GM's own direct lever.
++
++VERDICT: SIGN v1 + size uncommitted HP/DR on measured DPR; vulnerability inside sum; show math every stacked crit
+
+[0m
+Posted.

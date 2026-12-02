@@ -7,6 +7,13 @@
       "runtimeArgs": ["run", "dev", "--prefix", "C:/Users/fbrown/Projects/mini-forge/app"],
       "port": 5190,
       "url": "http://localhost:5190"
+    },
+    {
+      "name": "skyrim-codex",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "C:/Users/fbrown/Projects/skyrim-codex"],
+      "port": 8080,
+      "url": "http://localhost:8080"
     }
   ]
 }

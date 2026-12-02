@@ -2,7 +2,7 @@
 
 ## Rules
 - Tabletop RPG design debate for the GM's FROGS 5 Skyrim campaign (custom system, NOT D&D). Project files are readable (the campaign lives under `Toryggs legacy/`).
-- FROGS is d20 ROLL-UNDER against the character's OWN stat. The GM never sets a target number; the only lever is a difficulty modifier on the roller's stat (Easy +2, Hard -4, Very Hard -6, Nearly Impossible -8). d20 ONLY -- no other dice. Damage is flat. Flat bonuses add, then multipliers multiply. Actions: Major / Minor / Bonus (usable off-turn) / Free. Statuses: Bleeding, Calm, Encased, Fear, Frenzy, Invisible, Paralyzed, Slowed (lose next Minor), Staggered (lose next Major).
+- FROGS is d20 ROLL-UNDER against the character's OWN stat. The GM never sets a target number; the only lever is a difficulty modifier on the roller's stat (Easy +2, Hard -4, Very Hard -6, Nearly Impossible -8). d20 ONLY -- no other dice. Damage is flat. Flat bonuses add first, then ALL multipliers add together into ONE Total Multiplier (x2 + x2 = x3, never x4) per THE ADDITIVE MULTIPLIER LAW. Actions: Major / Minor / Bonus (usable off-turn) / Free. Statuses: Bleeding, Calm, Encased, Fear, Frenzy, Invisible, Paralyzed, Slowed (lose next Minor), Staggered (lose next Major).
 - Any idea that breaks those rules is disqualified.
 - The goal is the BEST weapon, argued on its merits.
 

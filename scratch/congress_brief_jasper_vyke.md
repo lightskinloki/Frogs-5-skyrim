@@ -27,7 +27,7 @@ Key abilities: Atronach Stone -- Spell Absorption (once per combat, if targeted 
 ## FROGS 5 RULES YOU MUST OBEY (breaking these makes an idea unusable)
 - d20 ROLL-UNDER against the character's OWN stat. The GM NEVER sets a target number. The only lever is a DIFFICULTY MODIFIER on the roller's own stat: Easy +2, Hard -4, Very Hard -6, Nearly Impossible -8, Impossible -14, Mythic -20. Write "Hard Guile roll (-4)", never "TN 14" or "DC".
 - d20 ONLY. No d4/d6/d8/d10/d12, no dice pools, no damage dice. Damage is flat numbers.
-- Damage stacking: flat bonuses add first, then all multipliers MULTIPLY together.
+- Damage stacking: flat bonuses add first, then all multipliers ADD together into ONE Total Multiplier (a x2 on a x2 is a x3, never a x4).
 - Resources: HP, FP (one pool for stamina+magicka), DR (flat damage reduction per hit).
 - Actions: Major, Minor, Bonus (usable OFF-turn: reactions/triggers), Free.
 - Status effects that exist: Bleeding, Calm, Encased, Fear, Frenzy (must attack nearest creature, friend or foe), Invisible, Paralyzed, Slowed (lose next Minor), Staggered (lose next Major). Resistance = the target rolls against one of its own stats.

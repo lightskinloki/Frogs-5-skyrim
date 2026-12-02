@@ -1,0 +1,15 @@
+{
+  "sceneCount": 21,
+  "recapParagraphs": 96,
+  "blockCount": 196,
+  "directorNodes": 27,
+  "warnings": [],
+  "checks": [
+    "verbatim recap",
+    "all navigation targets",
+    "unique persistent ids",
+    "no fresh combat deployment",
+    "all native block kinds"
+  ],
+  "built": "2026-11-23T22:17:42.309Z"
+}

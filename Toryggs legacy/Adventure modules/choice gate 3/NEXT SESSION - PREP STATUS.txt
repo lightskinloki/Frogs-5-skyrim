@@ -1,0 +1,129 @@
+THE BLEEDING STAIR -- CONTINUATION PREPARATION
+30 November 2026. Preparation, not a record of new play.
+
+TONIGHT'S INSTALLED EDITION -- SUPERSEDES THE REVIEW STATUS BELOW
+App: The Bleeding Stair -- TONIGHT / 30 November
+GM -> Forge -> Ready to run -> Open -> Run it for real.
+Source of Nora scene: NORA - TONIGHT.txt. Full read-aloud, dialogue,
+player stops, deteriorating contact, closure, Master working and Augur lead.
+Parents irrecoverable. Nora accepts help without allegiance. Original
+spell-creation mechanics remain future design, not an automatic unlock.
+Approved needle ladder/eight resistance damage are live, not approval gates.
+Shared-zero shutdown and once-per-AoE conversion are explicit tonight.
+Varon authored scene preserved. Browser campaign saves untouched.
+Installed: C:/Users/fbrown/skyrim-codex/src/data/bleedingStairReturn.ts
+TypeScript: passed. Native module lint: zero warnings.
+Isolated browser: all 27 pages render; rules expand; Nora spoken scene
+visible; shared ledger persists; zero-pool ending works; zero page errors.
+Browser report: Continuation-review-app-test.json.
+Actual table initiative/resources/needle counts still require restoration.
+No new play recorded, no application architecture changes, no git push.
+The remainder of this file preserves the older review/history; its pending
+Nora and needle-approval statements do not describe tonight's edition.
+
+CURRENT EDITION -- READ THIS BEFORE THE HISTORICAL NOTES BELOW
+Source: NEXT SESSION - COMPANION AND COMBAT REVIEW.txt
+Build: build_continuation_review.ts
+Native output: The Bleeding Stair - Continuation Review.module.json
+Generated app content: The Bleeding Stair - Continuation Review.data.ts
+Validation: The Bleeding Stair - Continuation Review.validation.json
+Isolated browser test: scripts/test_continuation_review_app.cjs
+Browser report: Continuation-review-app-test.json (only after test passes)
+
+App library: The Bleeding Stair -- Continuation / GM REVIEW
+GM -> Forge -> Ready to run -> that title -> Open -> Run it for real.
+Refresh localhost:8080. The library category is not a readiness claim.
+The opening page presents the pending decisions. Current Chapter 32 pickup
+follows. Historical approved recap remains optional, verbatim, at the end.
+The old November 23/24 artifacts and adopted browser saves are preserved.
+
+COMPLETED THIS PASS
+Nora's agreed Soul Cairn catalyst and existing-arc research direction saved.
+Concrete contact, useful research finding and scene order proposed.
+Full needle volley/control/action/resistance proposal assembled.
+Shared-pool conversion proposed; old separate three/five-down branches
+retired in this review edition. No invented maximum or individual bars.
+Stale Jasper turn/potion and four-living-keeper assumptions removed.
+GEAR's settled choice protected; Ylva/Bjorn/Mila recruitment prompts retired.
+Varon scenes and historical recap read-aloud preserved verbatim.
+Treatment/contact action costs separated from ritual progression.
+
+REMAINING CONSULTATION -- NOT CERTIFIED READY
+A. Shared-zero shutdown, weather and single-area-effect conversion.
+B. Needle ladder, command costs, tie and 8-point resistance damage.
+C. Nora's parents' condition, contact limits and useful finding; then
+   build the actual spoken scene together, one beat at a time.
+Varon's numerical treatment/training defaults remain reviewable in V1.
+His cure, developing form control and three TOTAL Minors are settled.
+Later research mechanics can wait; tonight's contact needs a real payoff.
+Actual HP/FP, positions and ongoing effects still come from table saves.
+No UI/networking/combat engine or browser save changes. No git push/commit.
+No unplayed cure, contact, departure or ending is written into canon.
+
+VERIFICATION THIS PASS
+Native content/navigation checks passed. Four expected warnings remain
+for GM-only design/reference pages with no read-aloud; they are retained
+in the validation report rather than padded with fake player prose.
+App TypeScript check passed. Isolated-browser verification passed for
+27 rendered pages, collapsible rules, shared-ledger persistence after
+navigation/reload, and the converted ending panel. No browser errors.
+These checks verify the implementation, not narrative completeness.
+
+======================================================================
+HISTORICAL 24 NOVEMBER STATUS -- PRESERVED, SUPERSEDED BY THE ABOVE
+The following title, opening order and unfinished list describe that older
+edition, not the current review. Use the files named ABOVE for current work.
+======================================================================
+
+VARON IS SAVED AND INTEGRATED
+Authoritative authored source: VARON - FREEDOM OF FORM.txt
+Native module: The Bleeding Stair - Next Session.module.json
+Reproducible content build: build_varon_prep.ts
+Generated app content: The Bleeding Stair - Next Session.data.ts
+Build checks: The Bleeding Stair - Next Session.validation.json
+
+App library title:
+The Bleeding Stair -- Next Session / Varon / IN PREPARATION
+GM -> Forge -> Ready to run -> that title -> Open.
+V1 and V2 are first. V1 contains the full exchange, consent terms,
+immediate PC alternatives, real cure, outcome fields and developing ability.
+V2 contains retained convictions, Valenwood departure, Orion warning and
+Saijah's open farewell. The director and combat trigger link to V1.
+Existing player/campaign saves are not edited. New module identity keeps
+previously adopted editions and hand-edits separate.
+
+LOCKED
+Gaelen helps an enemy freely. No allegiance, hidden price, mind change,
+debt, dependence, or requirement to stop opposing him. Repair now;
+voluntary control over form develops later. Breton is the resting image.
+Varon gains 3 TOTAL Minor Actions per turn after the cure. The party's
+response determines retention, not whether receiving help recruits him.
+If he stays he retains sincere agreement with Gaelen; if he leaves it is
+for Valenwood and his heritage, not the Dawn. Shadowscales, not Morag Tong.
+
+NEW IMPLEMENTATION DEFAULTS, CLEARLY LABELLED FOR REVIEW
+Cure Major/touch/8FP; daily own-Magic study; 3 successes per stage;
+local feature Minor/1FP; later full appearance Major/3FP within current
+height/build. No racial-power shopping, healing from shape changes,
+instant voices/impersonation, or unbuilt at-will shapeshifting at Stage 0.
+These are authored play procedures, not retroactive rules/table outcomes.
+
+ALSO PRESERVED
+Chapter 32 now includes the GM's clarification of Davinia's actual
+existing-data argument to GEAR. His choice is resolved, not replayed.
+Orion's skooma use remains recorded.
+
+NOT CLAIMED FINISHED
+Nora and the remaining unresolved companions need their own development.
+The shared pool is 239 remaining; no maximum has been reconstructed.
+Its weather/disruption thresholds still need explicit reconciliation.
+The updated needle ladder still needs its separate final rule pass.
+Old 3-of-5 ending text remains historical reference in this prep edition;
+the incompatible five individual HP controls are disabled, not copied
+into a new save. The complete next-session module is NOT certified ready.
+
+SCOPE
+This is adventure content, not an app architecture/networking change.
+No old narrative is rewritten to say the cure or departure already
+happened. The November 23 module and its generator remain available.
+No git commit or push is authorized or performed by this preparation.

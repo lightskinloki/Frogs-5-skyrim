@@ -277,6 +277,6 @@ Use this boilerplate for character sheets, special forms, and boss stat cards.
 ## VI. CHECKLIST BEFORE EXPORTING HTML
 
 1. **Self-Contained:** Zero external style links or scripts.
-2. **Formula of Pain Enforced:** All flat bonuses add first; all multipliers multiply together.
+2. **Formula of Pain Enforced:** All flat bonuses add first; all multipliers add together into one Total Multiplier (never multiply each other, never chain).
 3. **No Target Numbers for Players:** Player roll buttons test against their *own* stat; difficulty modifiers adjust the roll target.
 4. **Tested in Standard Browsers:** Verify that layout renders cleanly on both wide monitor and mobile viewports.

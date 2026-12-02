@@ -1,0 +1,831 @@
+WHAT THE GIANTS GUARD
+TABLE EDITION -- B-team anthology / 5 PCs / Adept / 8 AP
+Preparation, not a record of played events. Original RTF preserved.
+This text is the editable source of the matching offline HTML console.
+
+## start | 00 -- Run the night | Setup, GM truth, and pacing
+
+GM: New characters: 8 AP, Adept. Keep the existing backup characters and ordinary equipment. Every episode starts short of disposable money by the GM's anthology ruling; this is an openly stated episode reset, not an invented fine. No long-term bank ledger or faction-management campaign is needed.
+
+RULE: FIVE-PLAYER PRESET -- 2026-10-12 / new balancing prep
+Guardian: two 300 HP bars, 600 total (source: two 270, 540 total). Hrodulf: 200 HP (source: 175), split offer at 66 or below. All damage, DR, stats, difficulties, four diggers, and two possible freed combat allies remain unchanged. No extra enemy or turn. These durability adjustments preserve the easier camp encounter.
+Grief-Quake still follows every second PC turn, carrying across rounds: five PC turns produce two triggers and one carried turn, then three triggers next round. NPC turns never count. Do not add a separate end-of-round quake.
+Tonight's five shares: 1,000 advance, 1,000 completion, 4,000 robber coin including the 300 purse and 3,700 chest. Full recovery totals 6,000 party / 1,200 per PC. NPCs take no PC shares.
+The console preserves saved combat and notes. For a fresh session use Reset combat (notes remain). Existing in-progress saves keep their actual HP until manually corrected; do not reset a played fight merely to adopt this preset.
+
+RULE: RUN ORDER
+Whiterun introduction 15-20 minutes -> actual smoke break -> ten-day inquiry and several weeks of odd jobs -> steward 10 minutes -> farm 20 minutes -> ridge 20 minutes -> pines 25 minutes -> fight 25-35 minutes -> aftermath 15 minutes.
+Allow 2-3 hours after the break; choosing the giant boss adds 20-30 minutes. Both fights remain possible. Cut repeated travel narration, never the players' decisions or an encounter's earned consequences.
+
+GM: Established history supplied by the GM: the B-team spared the impersonators, traveled under their writ, and directed the Thalmor to the Sleeping Giant. Delphine was captured; the Thalmor allowed passage to catch her, rather than being fooled. Whiterun's court knows only what it witnesses, receives in a report, or hears in testimony. Do not reveal Delphine's capture through omniscient court dialogue.
+
+GM: The old module names the impostor company the Crimson Blades; the GM also calls them the Crimson Lanterns. Same crew here. The B-team's own company name belongs to the players. This adventure's title is What the Giants Guard; the Whiterun hearing is its introduction.
+
+RULE: COMPLETE INCIDENT -- GM ONLY / new connective design
+Four nights before the summons: Hrodulf and four diggers open three giant graves, empty two, and are interrupted at the third. They run across Sela's barley with their sacks; two giants chase them through the field. One giant subsequently leaves west with the mammoths. Sela witnesses that departure; the other returns to guard the ridge. There is ONE present giant encounter, never a second giant reinforcement.
+Tuesday: six Gray Anvils camp beside the farm. The robbers raid at night. Torsten, Runa, and Eydis surrender; Bersi, Hakon, and Leif escape toward the river. Eydis twists her ankle crossing the ridge and is supported/dragged. All three captives sort burial goods in the pine camp. The three escapees are in the company's fallback shepherd hut, one mile downstream. Nobody is secretly dead.
+The guardian searches the field at dusk for the missing goods until they are restored, it is killed, or the party establishes another effective settlement. It remains on the ridge during the pine encounter. Harvesting resumes only after the threat is settled, not merely after a rescue.
+
+RULE: HARVEST PRESSURE -- CONTINUED TRAMPLING, NOT CROP EXPIRY
+The barley is ready to cut. Each unsettled evening search can crush another strip of standing crop where the giant actually walks. Show its route and fresh damage at the farm; repeated passage over already crushed ground does not destroy fresh acreage. Do not roll an unseen percentage loss or declare the whole harvest ruined after a fixed number of days. Sela keeps her sons out while the giant continues entering the field.
+Once access is secured, cutting and gathering the remaining crop takes roughly three working days with Sela's usual harvest help (new local preparation). A peaceful arrangement must cover that work, not merely one safe visit. Ordinary rest is allowed; an evening incursion matters only if the threat remains unsettled. Earlier crop losses do not reduce the agreed completion pay. Stop incursions sooner to preserve more winter food, not to beat an arbitrary expiry timer.
+
+RULE: COMMON FROGS 5 ROLLS
+Roll d20 against the character's OWN stat plus difficulty. Very Easy +4; Easy +2; Standard 0; Hard -4; Very Hard -6; Nearly Impossible -8; Impossible -14; Mythic -20.
+Natural 1: critical success. Under modified TN: success. Exactly modified TN: success with a complication. Over: failure. Natural 20: catastrophe, even with TN 20+. Advantage keeps lower of two; disadvantage keeps higher. A resistance roll equal to modified TN still resists; any complication must preserve that successful resistance.
+Opposed skill checks: each tests own stat; only one succeeds -> that side wins; both succeed -> lower die wins. For exact ties, reroll both (local tie ruling). Both fail -> neither gains the contested result; current position holds.
+
+GM: Discovery never means dictating a PC's conclusion. Give the object, tracks, or testimony. Essential routes remain visible after failed examinations. All exact inventories, identities, local court dates, and movement/rescue rulings introduced for this edition are listed in the appendix.
+
+EXIT: Begin at #arrival. If the court opening has already been played, use #break without replaying established testimony.
+
+## arrival | 01 -- Seeking hospitality | Let the B-team intervene before the false introduction
+
+GM: Start here. This is the return from Riverwood, before the inquiry or time skip. Give a new PC a place beside the company and let their player introduce them; the B-team's name and each PC's earlier involvement remain theirs to state. Read the whole blue block, including Ingrid's line, then stop.
+
+READ: Whiterun's long stairs climb toward Dragonsreach above the city. At their foot, the company you traveled with from Riverwood gathers around Ingrid and her scroll case. They have been using the name of the Obsidian Lanterns. Now Ingrid points toward the Jarl's hall.
+READ: She wears a steel breastplate and an officer's helmet that sits low over her eyes. She pushes it back. Hadring stands beside her in patched hide, gripping his Dwarven shield. Ysolda carries a wooden holy symbol over her priestess's robes. The scroll case knocks against Ingrid's breastplate as she starts toward the stairs.
+SAY INGRID: "Ze Jarl will have rooms. Proper rooms. Come on."
+
+PAUSE: What do you do? Allow introductions, questions, warnings, or a separate approach. Do not move the PCs into the hall until they choose to go.
+
+GM: Give the players the floor. They may accompany, warn, separate, report first, or convince the crew to use their own names. Do not narrate them following Ingrid.
+
+BRANCH: They warn that Balgruuf knows the real Lanterns
+READ: Ingrid stops on the stairs and taps the scroll case. Ysolda steps closer to the person who warned her.
+INGRID: "The soldiers let us through. We have the papers."
+YSOLDA: "What does he know? Their names, or their faces?"
+PAUSE: Let the PC give the actual warning before resolving persuasion.
+Credible firsthand information convinces Ysolda to abandon the false claim. For uncertain persuasion, Standard Guile (0); equal TN succeeds but she wants the PCs beside her at the audience; failure leaves Ingrid intent on claiming hospitality; natural 20 produces a loud argument, not unavoidable combat.
+If persuaded, Ysolda presents the writ for examination instead of privileges: "We need these papers checked." Irileth takes it. The inquiry still addresses their earlier use; prevention of today's lie counts as cooperation.
+
+BRANCH: They report first or separate from the crew
+READ: Irileth takes your account at Dragonsreach. She looks toward the hall doors, then back to you.
+IRILETH, to reporters: "Where are they staying? Who is carrying the writ?"
+PAUSE: Take the report. The court can act on the location and document holder they actually name.
+If the PCs separate, a guard later asks them to attend as named traveling companions: "The Jarl needs your account of the people you came here with."
+Reporting counts as cooperation. Association alone proves no crime. The writ is retained once presented or recovered; no peaceful branch returns its travel privileges.
+
+EXIT: #hearing -- public claim if uninterrupted; ordinary inquiry if prevented.
+
+## hearing | 02 -- The audience | Recognition, custody, and individual testimony
+
+GM: Read the hall arrival after PCs enter. Then choose ONE introduction below. If the PCs came ahead of the crew, use the report-first branch; never conjure Ingrid into their audience.
+
+READ: Dragonsreach's hall opens around the steps to Balgruuf's throne. Irileth stands beside him. Four guards watch the hall: two by the doors, two beside the throne steps. Balgruuf looks from the document's holder to the people waiting before him.
+
+BRANCH: Ingrid makes the false claim -- use only if she was not stopped
+READ: Ingrid draws the writ from its case and holds it out. Hadring grips his shield behind her.
+INGRID: "Davinia. Obsidian Lanterns. We request lodging for our company."
+PAUSE: Allow a PC interruption here. If they interrupt, take their account before continuing; Balgruuf's recognition still stands.
+BALGRUUF: "Davinia has stood before me. So have her companions. Irileth, take the document."
+IRILETH: "Hand it here."
+PAUSE: Does the holder hand over the writ? Resolve refusal or violence before narrating custody.
+
+BRANCH: The false introduction was prevented -- ordinary inquiry
+READ: Ysolda holds the writ out for examination beside Ingrid. Irileth extends her hand for it.
+YSOLDA: "We need these papers checked."
+IRILETH: "Hand it here."
+PAUSE: Resolve the handover. Prevention of today's claim counts as cooperation; the earlier use still requires an account.
+
+CUE: The document is in court custody and the PCs are available to answer. If they reported first, ask this after hearing their initial report.
+READ: Balgruuf turns from the writ to you. Irileth takes up a sheet for the names.
+SAY BALGRUUF: "Give me your names. Then tell me how you came to travel with them."
+
+PAUSE: Take each character's name and account separately. Use the follow-up questions below only for gaps in what they say.
+
+GM: Stop for their answers. Balgruuf's personal recognition needs no roll. Irileth retains the paper and directs guards to hold the impersonators for questioning. Treat each PC separately. Hirt's presence establishes no confession or complicity.
+
+RULE: FOLLOW-UP QUESTIONS -- ask only what their testimony leaves open
+IRILETH: "Where did you meet them?"
+IRILETH: "Who showed you these papers?"
+IRILETH: "What did you use them to obtain?"
+IRILETH: "When did you learn whose names they were using?"
+IRILETH: "What happened at the bridge?"
+Record exact disputed claims in the notes box. Riverwood thefts and earlier agreements require testimony or evidence, not the old module's planned outcomes.
+
+BRANCH: They claim the Thalmor authenticated the writ
+Balgruuf holds out his hand for the page. BALGRUUF: "I'll have this checked. Tell Irileth exactly what they said."
+He checks the claim without revealing why the checkpoint allowed passage. The writ stays in custody.
+
+BRANCH: They admit using the crew or the writ
+IRILETH: "Using them for what? What did you promise in return?"
+BALGRUUF: "Tell me what you claimed, and to whom."
+Evaluate admitted acts individually. Sharing a road, sparing enemies, and passing a checkpoint do not themselves establish extortion. Knowing use for a specific fraudulent benefit can establish complicity. Cooperation matters even when misconduct is admitted.
+
+BRANCH: They lie
+Hard Guile (-4), speaker's own TN, only if the claim is plausible and genuinely uncertain. Natural 1: credible pending verification. Clean success: accepted provisionally. Equal TN: accepted, with a named corroborating witness requested. Failure: IRILETH: "Who can confirm that? Give me a name and a place."
+Natural 20: the speaker contradicts one specific statement already recorded; read both back and invite an explanation. It proves that inconsistency, not every unspoken secret. A failed roll never automatically sends everyone to jail.
+
+BRANCH: They demand the writ, refuse questions, or seek early departure
+IRILETH, about the writ: "It stays here while we examine it. You can give your account of where it came from."
+IRILETH, to silence: "You can give your account now, or wait while we take theirs."
+BALGRUUF, about leaving: "Stay in the city until Irileth has checked your account. Give her an address where the guards can find you."
+A receipt can name the holder, document, and Dragonsreach custody; it grants no privileges. Refusal alone proves no guilt. Credible reasons permit supervised travel or earlier review by Standard Guile (0); equality requires a named escort/contact. Failure leaves the ten-day review date. The adventure does not require the players to consent to imprisonment.
+
+BRANCH: They question the Crimson crew
+INGRID: "It got us across the bridge. Ask them."
+YSOLDA: "We traveled together from Riverwood. Tell her what we agreed."
+HADRING, asked his name: "Hadring. It's Hadring."
+Ysolda's allegations are testimony, not automatic truth. Use the players' actual account of their agreement; do not invent an incriminating promise.
+
+BRANCH: They attack or flee -- off-script emergency procedure
+IRILETH: "Weapons down. Stay where you are."
+Pause the montage. Two guards block the hall doors 30 feet behind the audience; two stand beside the throne steps. PCs can surrender, fight, or retreat through the doors/stairs. No automatic capture. Other visitors move behind the throne pillars; nobody supplies a hostage by fiat.
+Local contingency cards, not established character builds: four guards each M16/A14/Magic8/G12, HP70, DR7, FP0, melee13; Major sword strike, Minor move/brace (-2 next hit). Irileth M18/A17/Magic8/G16, HP250, DR14, FP0, melee30; Major sword strike, Minor move/brace. Roll initiative d20 high first. Attacks roll own Might, DR per hit; natural1 doubles damage. Guard pairs use Major opposed Might to restrain instead of damage when practical; target's Might or Agility contests, ties reroll. Restrained: movement0, Major opposed Might/Agility to break free. No bonus attacks or hidden reinforcements this scene.
+Episode movement: Minor 30 feet, melee 5 feet. Leaving engagement allows free attack; Major Standard Might shove / Agility slip / Guile feint plus Minor movement avoids it on success. Guards and Irileth carry ordinary swords and shields for the listed strike/brace. Balgruuf remains behind the pillars rather than becoming an extra enemy. If PCs escape, the court episode ends as fugitives: no legal time skip or steward summons until they return and settle the new violence. Use #ending-withdraw for a concluded unsuccessful episode if they refuse that. This choice may replace the planned one-shot; never narrate over it.
+
+EXIT: Peaceful accounts -> #ruling. Active resistance -> resolve the contingency, then surrender/inquiry or unsuccessful departure.
+
+## ruling | 03 -- The ruling | Clear statuses before the break
+
+READ: Irileth folds the writ and sets it beside Balgruuf's chair. She reads the names from her sheet, checking each against the people before her. A guard waits by the hall doors. Balgruuf gives his ruling.
+
+BRANCH: Truthful witnesses / cooperating travelers
+READ: Irileth marks your names on the inquiry sheet and turns it so the guard can see them.
+BALGRUUF: "Give Irileth your lodging address. Stay available. You may take work in the city while she checks this."
+IRILETH: "Come back in ten days. If I need you sooner, a guard will find you."
+PAUSE: Take their lodging address and any objections. State which PCs this ruling covers before the break.
+Free within Whiterun. No automatic fine, gear seizure, or guilt by association. Proven earlier misconduct is considered separately.
+
+BRANCH: Plausible account accepted but unverified
+READ: Irileth writes the account beside your names and sets her quill down.
+IRILETH: "I've taken your account. Stay at the address you gave me. We'll check it against theirs. Return in ten days."
+PAUSE: Take their address and response. They can work in the city during the inquiry.
+Same work access and financial treatment as witnesses. Record the tested false claim. If contradictory evidence arrives, identify it and replay the hearing before applying a harsher outcome; do not secretly negate a successful roll.
+
+BRANCH: Specific knowing complicity established
+READ: Irileth separates the implicated names onto another sheet. The guard by the doors steps forward.
+BALGRUUF: "Irileth will take your statement separately. You'll remain here until I've reviewed the losses and your part in them."
+IRILETH: "The first review is in two days. Give me the names of anyone who can support your account."
+PAUSE: They may name witnesses, object, or choose resistance. Resolve that before skipping time. This ruling applies only to specifically implicated PCs.
+Two nights held for implicated characters; innocent companions stay free. At review, cooperation and resolved immediate evidence allow conditional release: "You'll stay in Whiterun and report when called. Your belongings will be returned, apart from anything held as evidence."
+Use reporting conditions rather than an unaffordable bond. Restitution concerns a named, proven loss caused by that character; never bill the B-team for the Crimson crew's entire history. Unresolved player resistance stays on-screen; no forced montage.
+
+SAY IRILETH, if asked about the Crimson crew: "They'll answer for the names they used and the claims they made. Your statement will be taken separately."
+
+GM: Their final sentence is beyond this short opening. Do not invent execution, Thalmor transfer, or a completed unseen trial.
+
+RULE: BEFORE THE REAL SMOKE BREAK
+State each PC's status, evidence held, two-day release if applicable, and ten-day review. Retain ordinary equipment. Explain the anthology reset openly: the inquiry and subsequent odd jobs leave cooperative PCs with 100 gold each; detained PCs with 25 each. These are this edition's episode-start allowances, not court fines. Existing large purses are abstracted into downtime living/purchases by the agreed anthology convention, not silently stolen. Players may describe one modest purchase or job from the interval; subtract actual purchases from that allowance, never delete gear.
+The reset is the GM's established anthology format: every episode starts broke. Retain ordinary gear and established history; abstract disposable wealth through the downtime interval. Do not invent a legal fine or create a new financial subsystem to justify it.
+
+EXIT: Take the real-life smoke break. Resume at #break after release and the ten-day inquiry; then several weeks of ordinary work while reports of the real Lanterns conflict.
+
+## break | 04 -- Work under their own names | Complete the time skip and launch the job
+
+GM: Resume after the real smoke break. For any detained PC, use the conditional-release line below before completing the ten-day review. Then read the review and agreed odd-job interval. This clears the local inquiry only; Dominion interest is unchanged and offstage in this adventure.
+
+BRANCH: Conditional release after the two-night review -- implicated PCs only
+READ: At Dragonsreach, Irileth checks your name against the statement sheet. The guard returns your belongings, keeping any item individually recorded as evidence.
+IRILETH: "You'll stay in Whiterun and report when called. Your belongings will be returned, apart from anything held as evidence."
+PAUSE: State the remaining review date and actual evidence held; resolve an objection before the montage.
+
+CUE: The ten-day local inquiry has concluded and actual unresolved charges do not prevent release.
+READ: Ten days after the audience, Irileth closes the inquiry ledger at Dragonsreach. The writ lies in a separate folder beside her elbow.
+SAY IRILETH: "Your account is entered. You're free to leave. These papers stay here."
+
+GM: Use after peaceful review/conditional release. If a specific unresolved charge remains from actual play, state it instead of announcing clearance. The standard opening has no continuing detention, bond tracker, or debt campaign.
+
+READ: Over the following weeks, Whiterun's work comes by the load: sacks to carry, carts to unload, parcels to deliver uphill. A small delivery for the Jarl's brother takes a crate of lamp oil to Dragonsreach's service door. The money from these errands buys food and lodging.
+READ: Reports place the real Obsidian Lanterns in Winterhold and Riften, then Windhelm and Ivarstead. Each new account sends the search in another direction. Here in Whiterun, people hire you under your own names.
+
+PAUSE: Let each player name one ordinary job or modest purchase from the interval. State the agreed remaining allowance: 100 gold for cooperative PCs, 25 for detained PCs, less any purchase chosen from it. Keep their equipment. Then read the summons.
+
+GM: Offer the existing Cloud District errands and one small delivery for the Jarl's brother: a crate of lamp oil from market storage to Dragonsreach's service door, 20 gold to the company, consumed within the montage's food/lodging allowance. These delivery specifics are new color, not a secret clue. They may describe different work. Their ordinary local service makes them eligible for the summons, without inheriting the Lanterns' reputation.
+
+READ: A guard stops beside the market stalls with a folded message.
+SAY GUARD: "Proventus Avenicci asks you to come to Dragonsreach. He has paid work."
+
+PAUSE: Do they go, ask about it, postpone, or refuse? The steward's contract begins only if they choose to attend.
+
+BRANCH: They ask whether this is more questioning, or want terms
+GUARD: "It's a contract. The steward will give you the particulars."
+GUARD, about advance terms: "He's arranging work south of the city. Ask him about the pay."
+Accept -> briefing. Postpone -> one day without another encounter; an unsettled evening search can trample more standing barley. Refuse -> #ending-withdraw, no automatic acceptance.
+
+EXIT: #briefing.
+
+## briefing | 05 -- The steward's request | A field-safety contract with a missing-company report
+
+READ: Dragonsreach smells of woodsmoke. Proventus Avenicci sits at a side table off the Jarl's hall, a ledger open before him. He sets down his quill and turns the page toward you. Red circles mark the figures in its margin.
+SAY PROVENTUS: "Hearthfeld, three hours south of the river. Two giants trampled the north field four nights ago. I sent six Gray Anvils on Tuesday. They haven't reported. I need the field safe for harvest, and an account of those six."
+READ: He opens the drawer beneath the table and sets out the advance purses.
+SAY PROVENTUS: "Two hundred gold apiece now, two hundred apiece when Sela can work the field again. Drive them out, settle terms, kill them if you must. The field is what I'm paying for."
+
+PAUSE: Take questions and the decision. Hand over the advance only after acceptance; do not narrate them accepting or leaving.
+
+RULE: CONTRACT -- hand the players these exact terms
+Named adventurers: five PCs tonight; Hirt and freed allies do not earn PC shares.
+Advance: 200 gold per PC on accepting, earned for undertaking the trip. Completion: 200 gold per PC after credible confirmation of safe harvesting. Total steward pay: 400 gold per PC, not 1,200.
+Report on all six Gray Anvils: required account of what was learned, not a hidden rescue prerequisite. An honest incomplete report does not void an otherwise safe field. No payment for extra giant heads.
+Hearthfeld's barley is ready to cut, but the guardian's evening searches keep the workers out and can trample further strips. Once access is safe, cutting and gathering takes roughly three working days with the farm's usual harvest help. There is no three-day crop-expiry deadline. Completion pays for secured access; earlier crop damage does not reduce the agreed balance.
+
+BRANCH: They ask about the farm, giants, or missing men
+GM: Answer the question actually asked; these are separate replies, not a single unsolicited speech.
+PROVENTUS: "Sela Hearthfeld runs it with her two sons. Follow the cart road south; her mill is beside the river crossing."
+PROVENTUS: "They've kept to the mound above her land for generations. This is the first complaint I've had."
+PROVENTUS: "The Gray Anvils came off the hiring board. I know they left. I need you to find out what happened after that."
+He has the original two-giant report, not the current departure or robbery facts. Ordinary questions reveal these answers without a roll.
+
+BRANCH: They demand more, refuse, or ask for equipment
+PROVENTUS: "Four hundred apiece for the job. You can take the advance today."
+The full session treasure budget already provides a 1,200-per-PC successful haul; no extra automatic stipend. Specific extra expenses can be agreed live before incurred. If refused: "Then I'll need another company." End or let PCs reconsider; no forced journey.
+One crate of ordinary food for the outward trip is supplied, including meat scraps for Hirt. No unlisted magic items or free replacement armor. Advance can fund their own established shopping choices.
+
+EXIT: Accepted -> #farm. Refused -> #ending-withdraw.
+
+## farm | 06 -- Hearthfeld | Witnesses, searchable property, and several routes forward
+
+CUE: They accepted the job and followed the road to Hearthfeld. The ordinary trip takes three hours; allow any chosen preparation before this arrival.
+READ: The cart road runs south through open farmland. Windmills turn above fields of barley, and the road reaches Hearthfeld beside a river crossing. Beyond the farmhouse, barley bends under its seed heads. Two broad tracks of crushed stalks cut across the north field.
+READ: Sela stands beside the field gate with a boy gripping her sleeve. Both face the ridge above the farm. Standing stones form a ring along its crest. A giant moves between them, carrying a club. Beside the farmhouse, three tents stand around the ashes of a cookfire.
+SAY SELA: "From the steward? Come here. The hired company left their tents beside my house."
+
+PAUSE: Let them speak to Sela, inspect the field or tents, or go straight toward the ridge. She answers direct questions with the witness lines below.
+
+BRANCH: Ask what she saw
+GM: Read only the answer matching the question. Sela personally witnessed the departure west, not the contents of the stolen sacks.
+SELA: "Five people ran downhill with sacks. The giants came after them, straight through the barley. That was four nights ago."
+SELA, about the second giant: "One went west yesterday with the mammoths. I watched them cross the ford. The other went back up to the stones."
+SELA, about the mercenaries: "Six arrived on Tuesday. I heard shouting after dark. I kept the boys inside. In the morning their packs were still here."
+SELA, about leaving: "We need this crop for winter."
+SELA, about current danger: "The one on the ridge comes down at dusk. He walks through the barley, looking at the ground. I keep the boys out until he goes back."
+SELA, about the work: "We need about three working days to cut and gather what's standing. Get us that time in the field."
+SELA, about the ridge route: "The path starts above the tents. Follow it to the stones."
+She saw movement and heard the raid; she does not know the sacks' contents, captive destination, or second giant's ultimate campsite.
+
+CUE: They approach the mercenaries' tents.
+READ: Six packs lean against the tent poles. The three tent flaps hang from sliced fastenings. Inside, bedrolls lie half-unrolled beside bowls and waterskins. A cooking pot rests on its side by the fire, with porridge dried around its rim.
+READ: The grass beyond the tents is pressed flat in two directions. One trail climbs toward the ridge. The other leads downhill toward the river. The ridge path begins just above the camp.
+
+PAUSE: What do they examine? The observation/result passages below give the exact evidence without telling them what to conclude.
+
+BRANCH: Searching the packs -- give the tally handout as well
+READ: Each pack holds travel supplies and a small purse tied shut. There are six bedrolls, six waterskins, and six bowls. Three spare cloaks bear gray anvils stitched at the shoulder. A company tally lists six names and a fallback shelter: the old shepherd's hut, one mile downstream from the pine bend.
+GM: Hand them the COMPANY TALLY below. Searching gets the inventory even after a failed detail roll; do not hide the hut lead.
+
+BRANCH: Following the departure marks -- successful detail roll
+READ: Three sets of boot prints head uphill. Alongside them, one heel has dragged through the soil. Three more sets turn toward the river. The uphill marks continue onto the ridge path.
+GM: On failed fine tracking, use the next passage instead. The broad uphill route remains available.
+
+BRANCH: Departure marks -- fine tracking failed
+READ: Boots and a broad dragging scrape have pressed the grass flat toward the ridge path. Another trampled trail runs toward the river. The individual prints overlap in the mud.
+
+BRANCH: Examining the damaged field
+READ: Narrow boot prints cross the barley toward the river. The giant's deeper tracks follow them through the crushed stalks. At the field's edge, a torn sack holds clods of soil and a curved fragment of bronze. Its broken edge cuts across part of a worked band.
+GM: Give the ring fragment on examination. Success finds it promptly; failed detail search costs ten minutes. Sela can still give the ridge path and departure testimony.
+
+RULE: INVESTIGATE THE CAMP -- no clue bottleneck
+Packs searched: give inventory and tally automatically. Standard Guile (0) determines detail: under -> personal purses remain tied inside, bedrolls half-unrolled; equal -> same facts, one disturbed tent peg gives a scrape/noise; over -> inventory still found, takes ten minutes;20 -> overturned porridge soils a spare cloak, not erased evidence.
+Departure marks: Standard Might or Agility (0). Under -> three boot trails and one dragging heel uphill, three boot trails toward river. Equal -> trails identified, steep climb costs ten minutes. Over -> broad uphill scrape remains visible; fine counts uncertain.20 -> muddy slide dirties clothes; the route remains. These are observations, never a dictated robbery conclusion.
+Field search: torn sack at field edge holds soil and a broken bronze ring fragment. Narrow boots cross the crop toward the river; deeper giant prints follow. Open examination gives these facts; Standard Guile (0) locates the fragment quickly, failure costs ten minutes instead of suppressing it.
+Sela points out the public ridge path on request. Smoke beyond the ridge supplies a second pine-camp lead even if every tracking roll fails.
+
+HANDOUT COMPANY TALLY: GRAY ANVILS -- HEARTHFELD DETAIL
+Torsten, Runa, Eydis, Bersi, Hakon, Leif.
+Six packs. Six bedrolls. Six waterskins. Six bowls and spoons.
+Twelve travel portions. Two thirty-foot ropes. Tinderbox, whetstone, sewing kit.
+Three spare cloaks, gray anvil stitched at the shoulder.
+Personal purses: twenty septims each. Keep them tied in their owners' packs.
+Fallback: old shepherd's hut, one mile downstream from the pine bend.
+
+GM: Total pack money: 120 gold, owned by the mercenaries; it is not included in the reward budget. Armor and weapons went with them. Taking their property is possible, with recognizable owners later; no free arsenal materializes in the tents.
+
+BRANCH: They check the downstream hut first
+One mile, about twenty minutes on foot. Bersi, Hakon, and Leif are exhausted, armed, and sheltering behind a barred door; they fled without packs and kept out of the robbers' patrol route. No additional fight.
+READ: A shepherd's hut stands one mile downstream. Its door is barred from inside. As you approach, someone shifts behind it, and a man's voice comes through the boards.
+BERSI: "Anvils? Tell me whose company sent you."
+PAUSE: Take their identification. The door opens on credible information from Sela or the tally; use the bluff procedure only if uncertain.
+Credible identification from the tally/Sela opens the door. Standard Guile(0) for uncertain bluff; equality gets a reply through the door before admission; failure leaves them behind the door but willing to speak;20 makes them ask to see weapons lowered.
+HAKON: "They cut the tent flaps. Three of us got out. The others were taken up the ridge."
+LEIF: "We're going back for them. If you've found our packs, bring the food."
+PAUSE: They can return to Sela or accompany the rescue off the combat line. Ask what the PCs arrange; these three add no extra combat allies.
+They can return to Sela or accompany the rescue off the combat line. They add no extra combat units beyond the two stated captive allies. Their evidence answers three missing names; it does not solve the field.
+
+BRANCH: They seek a rest or supplies
+READ: Sela opens the farmhouse door and sets a jug of water beside a clear patch of floor. Beyond the gate, the ridge path climbs toward the stones.
+Sela offers floor space and water. A Short Rest takes one hour: regain half maximum HP and FP, rounded down and capped at maxima; field repair DR to a maximum of 2. Her house is secure while PCs leave the ridge alone; no danger roll. A Long Rest takes eight hours securely: full HP/FP and refreshed once-per-adventure abilities. If an unsettled evening search occurs during that interval, show the giant's actual route and any freshly trampled strip next morning; rest does not make the remaining crop expire. Hirt rests by his own conversion rule, inlined in the companion card.
+
+BRANCH: They witness an unsettled evening search
+READ: The giant comes down from the ridge and enters the north field. It bends over the trampled ground, pushes stalks aside with its fingers, and moves farther into the barley. Sela holds the boys at the gate. Each step presses another patch of standing stalks into the earth.
+GM: Use only while the guardian is alive and field safety unresolved. Describe its actual route; repeated footsteps on existing damage do not destroy fresh acreage. PCs may intervene or wait. No invisible total-crop deadline.
+
+EXIT: #ridge, or optional hut above then #ridge. Field-only reconnaissance can return via #ending-partial.
+
+## ridge | 07 -- The burial ring | Evidence and the optional dangerous fight
+
+READ: The ridge path climbs from the farm to a ring of weathered stones. Each stone stands taller than a man. The ring is about sixty feet across, and the path skirts its outer edge. Three square openings cut into the turf between the stones, with folded sod beside each one.
+READ: A giant stands over the nearest opening, one hand resting on an ironwood club. Bronze rings and amber lie beside bones in that grave. Its head turns as you approach. Farther around the ring, the path descends toward pines beside the river. Cookfire smoke rises through their branches.
+
+PAUSE: Where do they move, and what do they examine? Staying on the outer path keeps them about twenty feet from the remaining goods. The giant watches; do not begin combat merely because they arrived.
+
+BRANCH: They inspect the open graves from a safe position
+READ: Two of the graves hold displaced bones. Broad bands have left impressions in their soil, and small recesses have been cleared beside the remains. The third grave holds two bronze arm-rings, a carved bone flute, and four pieces of worked amber. Spade cuts mark its sides as well.
+PAUSE: Let them interpret or compare these facts. Reaching for the remaining goods provokes the guardian; inspection alone does not.
+
+BRANCH: They examine the broken tool and cloth
+READ: An iron-headed spade lies beside a grave, snapped across its wooden haft. A leather wrist thong hangs from it, stamped with the shape of a tooth. On the lowest standing stone, a strip of gray cloth catches on a rough edge. Part of a stitched anvil remains on the torn corner.
+GM: Give these physical objects. The cloth came from Torsten's cloak; it does not establish who dug the graves. The spade mark matches tools at the pines.
+
+BRANCH: They examine tracks or carvings
+READ: Several sets of boot prints continue down the far side of the ridge. A dragged heel cuts through them toward the pines. Larger footprints circle the graves, descend toward the field, and climb back to the ring.
+READ: Carvings on the stones show people laying bowls beside a body, a row of figures holding clubs, and a flute player beside a mound.
+GM: The pictures are the full find, not a cipher or a hidden magical reward. The boot trail and smoke both lead to the pine camp.
+
+BRANCH: The giant gives a warning
+READ: The giant lifts its club across the grave mouth and stamps once. Loose dirt drops from the turf edge. Its hand tightens around the club as it watches the space between you and the grave.
+PAUSE: Do they stop, withdraw, offer a gesture, or press forward? Give them this response before a warning becomes a fight.
+
+RULE: PHYSICAL EVIDENCE -- reveal by inspection, no forced interpretation
+Two graves: displaced bones; arm-ring impressions and small cleared recesses in their soil. Third grave: opened but UNROBBED, bronze rings, carved bone flute, amber still alongside its bones.
+Broken human-sized spade: leather wrist thong stamped with a tooth mark. Gray cloth on a lower stone: torn corner of an anvil badge. Boot/drag tracks continue toward the pines. Giant tracks circle the graves and descend toward the field, then return.
+Stone carvings, ungated: people laying bowls beside a body; a row of standing figures with clubs; a flute player beside a mound. These are carved pictures, not an unwritten cipher or a promise of magical rewards.
+Comparisons: Standard Guile (0) notices matching objects when both are presented. Under -> match; equal -> match after careful cleaning; over -> shapes remain available, ask players what they compare;20 -> a rubbing tears, objects remain. Plainly fitting broken bronze pieces needs no roll once deliberately tried.
+
+GM: The third grave was opened, not untouched. The gray badge came from a captive crossing the ridge, not proof that the Anvils dug it. The robbers' tool thong and bronze ring provide independent matches at the pines. Preserve inference for the players.
+
+RULE: GEOGRAPHY / GIANT SIGNALS
+Ring 60 feet across; three grave openings 10 feet square. The path skirts the outer stones, 20 feet from the unrobbed grave. The far-side path descends 150 feet over a fifteen-minute walk; the pine camp lies beyond sight of the ring.
+Stay on outer path, weapons lowered, goods untouched -> guardian watches and lets them pass. Drawn weapons alone receive warning if carried at rest; a threatening advance, attack, or taking burial goods triggers initiative.
+Warning read: The giant lifts its club across the grave mouth and stamps once. Loose dirt drops from the turf edge.
+The giant never teleports to the pines or joins that fight. Offering ordinary food can create space for a gesture, not purchase the missing funeral goods. Speech in a language it cannot understand does not auto-persuade it.
+
+BRANCH: They attempt communication or propose a settlement
+Present goods or gestures instead of inventing a shared language. Standard Guile (0) for an uncertain peaceful approach from outside the ring. Under: it attends to the gesture, points to the two robbed graves, then toward the pines. Equal: same response, while keeping them outside club reach. Over: club warning; they can withdraw. Natural 20: a startled club sweep at the soil; withdraw, or roll initiative if they press.
+It accepts actual restoration without persuasion. Another concrete settlement that protects the graves and keeps robbers away can work on Hard Guile (-4), after demonstrated leverage. Clean/critical: it returns to guarding the ring. Equality: it agrees, but burial repairs must be completed before field access. Failure: remains unsettled, without forcing a fight. Natural 20: warning; negotiation closes until something material changes.
+Temporary Calm/Fear alone cannot guarantee tomorrow's harvest. Duration and actual spell rolls still matter. A lasting alternative is valid; verify it with Sela before paying completion. Do not invent immunity to veto PC skills.
+CUE: Peaceful approach succeeded. On failure, use the warning passage instead.
+READ: The giant points to the displaced bones in one grave, then to the other. It turns its hand toward the path descending into the pines.
+GM: The gesture gives physical information; leave its interpretation to the players.
+PAUSE: What do they offer or do next? It accepts actual full restoration without a persuasion roll.
+
+BRANCH: They fight -- optional TL3 boss
+READ: The giant steps over the grave mouth and swings its club down across the path. Soil and stone scatter between the standing stones.
+PAUSE: Roll initiative now; place combatants at their chosen positions. Only attacking, threatening advance, or taking burial goods starts this fight.
+Initiative: all participants roll d20, high first; tied actors reroll. One Major and one Minor each turn; Bonus reactions off-turn, Free actions on-turn. Minor movement 30 feet; melee reach 5 feet. Leaving engagement permits an enemy free attack. Spend a Major on Standard Might shove / Agility slip / Guile feint, then a Minor to move: success avoids the attack; failure still moves but permits it. Standing from Prone costs a Minor (local ruling).
+Basic melee: own Might 18; damage 26, natural 1 deals 52 before DR. On equal TN, the hit lands but the club lodges briefly: the next attack against the giant has Advantage. A miss deals no damage; natural 20 also gives its next attack Disadvantage. These are module complications, not universal rules.
+Groundbreaker Swing | Major | Everyone within 5 feet rolls Standard Agility (0). Failure: Prone and 13 physical damage, DR applies. Resistance including equality avoids both; equality drops a loose held object instead. No attack roll or critical damage multiplier on this save-based move.
+Grief-Quake | Villain Action | End of every second PC turn. Everyone within 20 feet rolls Hard Agility (-4). Failure: Prone and 8 physical shockwave damage, DR applies. A successful save avoids both; equality causes a stumble without Prone. NPC turns do not count. Reset the counter when the action triggers; carry it across rounds. Stagger blocks the next Major, not this separate action; Paralyzed prevents actions while effective.
+Two phase bars, 300 HP each. When the first reaches zero, discard excess from that hit, clear statuses, and start the next at 300. The guardian tears up a standing stone: basic damage 32, critical 64, ignores 2 target DR per hit; phase base DR 10. Penetration is not permanent Sunder. Retain permanent armor-Sunder reductions against the new base of 10. Groundbreaker remains 13; Grief-Quake remains 8.
+Other hits in a multi-hit action can strike the next bar; discard only the breaking hit's overflow. Final bar zero defeats it; the phase gate does not cap final overkill.
+Fight at full strength. It neither surrenders nor delivers scripted mercy. Retreat works if players get clear: it guards the ring rather than pursuing to Whiterun. Resolve movement and status rules, never automatic escape. Bars do not regenerate between return visits without an actual effect.
+At HP 0 or below a PC or ally cannot act. Track negative HP; heal above zero before the end of their next turn or the local death deadline applies. Adjacent ally: Major administer an actual potion (4 or 8 HP) or cast actual healing. Major Standard Guile bandaging pauses the deadline but leaves the patient unconscious; equality consumes cloth, failure leaves the deadline running, natural 20 adds no invented injury. Hirt's Avoid Death resolves first. This is the edition's explicit local downed fallback, not a claimed baseline rule.
+
+BRANCH: First giant bar breaks -- read immediately when the first 300 HP is gone
+READ: The giant drops the club beside the grave and seizes a standing stone with both hands. Turf tears around its base. It pulls the stone free and swings it up across its shoulders. The stone's empty socket opens beside the graves.
+GM: Discard the breaking hit's overflow. Start bar two at 300 HP; clear temporary statuses, retain permanent Sunder. Basic damage32, crit64, ignores2 target DR; base DR10. Groundbreaker13 and quake8 remain unchanged. Continue the actual turn; no free attack for the transformation.
+
+BRANCH: Giant defeated -- final bar zero
+READ: The standing stone drops from the giant's hands and strikes the earth beside the graves. The giant falls across the broken turf. Beyond the ring, smoke continues to rise from the pines.
+GM: If defeated in the first form by an explicit instant-death effect, use the club rather than the stone. There is no loot purse, pick, captive rescue, or pine-camp victory here. Resolve downed allies, then ask where they go.
+PAUSE: Pine camp, farm, restitution, or report? The field threat is removed; the robbers and missing company remain wherever actual play left them.
+
+TRACKERS: giant
+
+RULE: GIANT CARD -- ADEPT TL3 / FIVE-PLAYER HP ADJUSTMENT
+Might 18 | Agility 12 | Magic 8 | Guile 16
+Two bars: 300 HP each (600 total) | DR 14 then 10
+No FP pool specified in source; authored moves cost no FP here.
+Club 26 / crit 52 -> standing stone 32 / crit 64, ignores 2 DR.
+Groundbreaker Major: Standard Agility, all within 5 feet, or Prone + 13 physical.
+Grief-Quake Villain: Hard Agility (-4), all within 20 feet, or Prone + 8 physical.
+No treasure on the giant. Third-grave goods remain burial property. Its death does not recover Hrodulf's money, weapon, or captives.
+
+GM: If Hirt is present, open his full card below; his turns do not advance the villain counter. It is the same companion, not an additional enemy or reward share.
+
+COMPANION: Hirt
+
+EXIT: Guardian avoided -> #pines. Killed -> #pines if chosen, or #ending-giant. Retreated -> #farm for recovery, #pines by the outer path if safe, or #ending-partial.
+
+## pines | 08 -- The Barrow-Pickers | Contact, rescue, and the camp's usable geography
+
+READ: The path descends from the ridge into pines beside the river. Beyond the branches, smoke rises from a coal pit under a cover of turf. A clearing opens about sixty feet across. Canvas hangs above a sorting table in its center. Bronze arm-rings, a carved bone flute, and amber lie across the boards. Two heavy sacks stand beside it, and a chest sits underneath.
+READ: A man in reinforced leather sits beside the table with a Dwarven war-pick across his knees. Four armed diggers work around him: two by the goods on the far side, two beside three captives to your left. Two captives carry sacks at knifepoint. The third sits with one ankle bound. Rope links their wrists to a stake. A rack behind them holds two shortswords and an iron mace.
+READ: The coal pit lies to the table's right. Pine trunks stand around the clearing, each about two feet wide. Beyond its far edge, the ground drops toward the river. The giant's ring remains up on the ridge behind you.
+
+PAUSE: This is the view from the north edge before they reveal themselves. Ask their approach: observe, speak, sneak, withdraw, or attack. Hrodulf speaks only after he actually sees them or they approach openly.
+
+RULE: CAMP LAYOUT -- new staging, source roster preserved
+Clearing 60 feet across. Approach from the ridge at the north edge. Sorting table in the center; Hrodulf beside it. Coal pit 5 feet wide, 10 feet west of the table. Two guards with captives 20 feet east; two sorting goods 20 feet south. All four are already present; no extra patrol spawns.
+Captured weapons rack 10 feet behind captives: two steel shortswords and one iron mace. Gear and armor belong to the Anvils. Loot chest under the table; two burial sacks beside it. Captives' wrists are linked by rope to a stake; they can speak.
+Riverbank 30 feet beyond the south edge: 5-foot drop, knee-deep water. Minor movement 30 feet, half through water or while supporting Eydis; no automatic drowning. Pine trunks 2 feet wide: full cover if they block line of sight; exposed body parts permit ordinary targeting. Overturn table: Major Standard Might (0), equality works noisily. Coals: 2 fire damage per turn in contact, DR applies; leaving ends contact. Shove: Major opposed Might against target's Might or Agility, success pushes 5 feet, ties reroll.
+
+SAY HRODULF, when approached openly: "Another company? Put your weapons down. I've got buyers waiting on this bronze. You're keeping out of my sacks."
+
+PAUSE: Take their response. A refused demand does not mean the PCs automatically attack.
+
+BRANCH: They demand the goods or captives
+HRODULF: "You can take a message to the steward. You can't take my haul."
+Before combat he refuses surrender. PCs choose fight, withdrawal, covert approach, or a genuine profit-sharing proposal. A refused demand does not declare that PCs attack. He orders guards to block access; attacks if they advance threateningly, seize goods, or attack. Failed negotiation never triggers a hostage execution.
+HRODULF, asked about captives: "They came after us. They're working off the trouble."
+HRODULF, shown the matching bronze or spade: "Yes, we dug there. That's where the work was."
+GM: He knows he desecrated graves; his claim about the captives is self-serving, not GM truth.
+
+BRANCH: Speak quietly with a captive
+READ: The captives' wrists are rubbed raw beneath the rope. One looks toward the weapons rack behind the stake as you come close enough to speak.
+TORSTEN: "Cut the rope. Our blades are on that rack."
+RUNA, asked about the attack: "They cut into the tents after dark. Three got away. They should be at the old shepherd's hut downstream."
+EYDIS, asked about her ankle: "Turned it on the ridge. They dragged me the rest of the way. I can walk if someone takes my arm."
+TORSTEN, asked about the cloth: "My cloak caught on a stone crossing the mound."
+RUNA, asked about the goods: "They unloaded the rings here. The spades have the same tooth stamped in the straps."
+They know the raid, captivity, tools, and fallback; they did not witness all four days of giant movement. Answer questions instead of delivering an unsolicited case lecture.
+PAUSE: Let them choose release, questions, distraction, or another approach. Answer one question at a time.
+
+BRANCH: Quiet rescue or theft -- full sequence
+Scout cover before entering. Concealed approach: opposed PC Agility versus guard Guile 12, each own TN; both succeed -> lower die wins; ties reroll; both fail -> remain at the current cover. Only moving/exposed PCs roll, not spectators at a distance. Good distraction gives Advantage; credible permission removes the need to sneak that leg. Hidden cannot be targeted; attacking or spellcasting breaks Hidden, and a successful guard Guile search can find them.
+Winning with exactly PC TN: reach cover, needles rustle; guard checks the nearest tree before further movement. Guard wins: "Who's there? Come out." PCs can try a plausible Hard Guile (-4) bluff, retreat, or fight. Natural 20: a branch snaps at their position; detection, not automatic damage or execution.
+Release with a knife and accessible rope: one Major cuts the stake rope; another frees all three wrists (local rescue costs). By hand: Hard Agility (-4), one Major for the stake, another for wrists. Clean/critical works quietly; equality works but the stake knocks the ground and a guard looks; failure holds, reposition/retry or cut; natural 20 tightens the knot and alerts the nearest guard. Expert Ghost Hand preserves Hidden when interacting; others need concealment/distraction during the work, not blanket automatic failure.
+Rearm: each freed person within 5 feet uses a Minor to draw from the rack; armor is already worn. Torsten and Runa may join if invited. Eydis moves 15 feet per Minor with a helper also spending a Minor; solo 5 feet, or carried 30 feet with the helper's hands occupied. A healing potion restores 8 HP; a meaningful restorative effect can treat the ankle, but she never automatically becomes a third combat unit.
+Exit: another opposed stealth check only when crossing watched ground. A successful covert rescue avoids combat. Goods require separate access at the table/chest; they are not free with captives. Caught rescuers can fight or flee under movement rules. Surprise does not invent attacks outside rolled turns.
+Chest: Standard Guile (0) with lockpick. Clean opens; equality opens noisily; failure breaks pick unless a perk prevents it; natural 20 jams it and makes noise. Hrodulf carries its key; theft is opposed PC Agility versus his Guile 12. Force it: Major Standard Might (0), success/equality opens noisily; failure holds; natural 20 bruises the hand for 1 physical damage, DR applies. No trap.
+
+BRANCH: Inspecting the tools or stock note -- when actually reached
+READ: Spades lean against the sorting table. A tooth shape is stamped into each leather wrist strap. One bronze arm-ring on the table ends in a jagged break. A folded stock note rests beside the goods.
+GM: Hand over the stock note below if taken/read. If the players deliberately fit the field fragment to this ring, give the next passage without a roll.
+CUE: They actually fit the field fragment against the broken arm-ring.
+READ: The broken edges fit together. The worked pattern continues across the join.
+PAUSE: What do they do with the evidence? The spade mark, fitted ring, stock note, and captive testimony are independent leads.
+
+BRANCH: Rope release succeeds -- after both release actions
+READ: The wrist ropes fall away from the captives. Torsten rubs his hands, and Runa looks toward the weapons rack. Eydis holds her injured ankle close to the ground.
+GM: Use only for alive, conscious captives. For any unconscious patient, describe their actual position and resolve the downed deadline instead. A cut rope does not wake anyone.
+PAUSE: Do they rearm, support Eydis, leave, or invite Torsten and Runa to fight? No friendly extra attacks appear before their turns.
+
+BRANCH: Profit-sharing before combat
+READ: Hrodulf lays a hand across the bronze rings on the table. He looks from your weapons toward the ridge path.
+HRODULF: "A third of the goods. Keep that giant off our backs and help us get the sacks out. The workers can go when we're packed."
+PAUSE: Accept, negotiate, reject, or withdraw? Record the actual objects and release terms before the deal advances.
+A credible complicity offer gets a deal without a roll; an uncertain bluff uses Hard Guile (-4). Under/critical accepted; equality accepted but PCs must demonstrate field access before the workers are released; failure leaves him guarding his property; natural 20 makes him order them out, they choose withdrawal or pressing.
+This betrays the burial owners; it is not precombat surrender. Hrodulf calls a third of the relic take 1,333 gold total, quoting the projected complete three-grave lot; the third grave is still unrobbed. That is his asking valuation, not a guaranteed sale of the two sacks he actually has. Default offered objects: the bone flute, one bronze ring (the broken one), and three amber pieces. Players may negotiate a different physical division. He keeps the cash chest and war-pick under this deal. Captives are released once packing/escort terms are met; PCs may renegotiate rather than assume a rescue. Field safety still needs the guardian killed or another lasting arrangement. Temporary spells do not cover an entire harvest by fiat.
+
+HANDOUT HRODULF'S STOCK NOTE: HEARTHFELD RIDGE -- TWO LOADS LIFTED
+Bronze arm-rings, two matched sets. Carved bone flute. Worked amber.
+Third pit opened; goods left when the giants returned.
+Solitude buyers: quote four thousand for the complete three-pit lot.
+Keep travel money separate. Workers' blades at the east rack.
+
+GM: The note quotes expected buyer value, not guaranteed cash. Tooth-marked spades stand beside the table; a stolen arm-ring fits the field fragment. The two stolen sacks contain four large bronze rings, one bone flute, and eight amber pieces. The third grave retains a flute, two rings, and four amber pieces. Restoration means returning both stolen sacks and repairing disturbed bones/turf. These exact counts are local inventory design; an incomplete haul cannot be treated as full restitution.
+
+EXIT: Armed confrontation -> #reckoning. Successful rescue/theft/deal or withdrawal -> #settlement for actual field-state routing. Giant stays at #ridge throughout.
+
+## reckoning | 09 -- The Bonepicker's reckoning | The easier encounter, with an actual surrender offer
+
+GM: Start only when actual player actions bring combat. Read the active-roster variant below if any digger is dead, captured, absent, or already routed; never restore a thinned crew to four.
+READ: Hrodulf rises beside the sorting table with the war-pick in his hand. The four diggers reach for their swords: two near the captives, two beyond the table. One kicks a burial sack under the canvas. The weapons rack stands behind the captive stake, and the coal pit glows beside the table.
+
+PAUSE: Roll initiative and use their actual positions. The bound Anvils can act only after release and rearming. Hirt, if present, uses his full card below.
+
+BRANCH: Combat begins with Hrodulf's crew already thinned
+READ: Hrodulf plants his boots beside the sorting table and raises the war-pick. He turns toward the threat to his haul.
+GM: State the actual living, active guards and their current positions out loud. Use only those models; dead, fled, or bound diggers do not reappear. Roll initiative with current HP and resources.
+
+RULE: COMBAT AT THE PINES
+Initiative d20 high first; tied actors reroll. Each turn one Major and one Minor; Bonus reactions off-turn, Free actions on-turn. Minor movement 30 feet, reach 5 feet, Prone stand Minor. Leaving engagement permits a free enemy attack. Major Standard Might shove / Agility slip / Guile feint, then Minor move: success avoids it; failure still moves but takes the free attack.
+Melee uses Might, bows Agility, spells Magic and their actual FP costs. Damage = max(0, total minus effective DR), per hit. Add flats first, multiply all multipliers. Natural 1 doubles attack damage, not save-based area damage. Equal TN lands with a complication: Hrodulf/minion becomes Exposed (next attack against them has Advantage). Natural 20 misses and gives their next attack Disadvantage. Flanking grants no invented extra attack; real distraction may justify Advantage.
+Sunder Armor: Major melee attack while engaged. Success deals no damage, permanently reduces DR by 1; natural 1 also deals 1 damage; natural 20 gives the next attack Disadvantage. War-pick penetration ignores 2 DR for that hit only. Dodge: Minor, 2 FP, next enemy attack Disadvantage. Brace: Minor, actual shield bonus against next hit (ordinary shield 2). Drinking/administering a potion is a Major here: the players guide's explicit action takes precedence over Gear's generic Minor statement. Healing potion 8 HP; Minor Healing 4 HP. Only actual carried potions exist.
+Hrodulf has no Villain Actions or phase bars. Four minions fight in pairs unless disrupted. At two or fewer active, survivors withdraw using movement rules. Hrodulf protects the haul and may use a Major dirt throw instead of damaging a target.
+Coals deal 2 fire per turn in contact, ordinary DR applies. Major shove: opposed Might against target's Might or Agility, ties reroll; success pushes 5 feet. Canvas burns only if actually ignited; captives can be moved instead of scripted burned.
+
+TRACKERS: pines
+
+RULE: HRODULF -- ADEPT TL2 / FIVE-PLAYER HP ADJUSTMENT
+Might 17 | Agility 15 | Magic 8 | Guile 12
+HP 200 | DR 11 | No source FP pool; authored dirt move costs no FP.
+War-Pick | Major | Melee 5 feet | Might 17 | 20 physical, crit 40; ignores 2 target DR per hit.
+Bury the Lead | Major | Range 20 feet (local) | Target Hard Agility (-4) or Blinded: Disadvantage on attacks until end of their next turn. Save including equality resists; equality wipes dirt from the face without mechanical blindness. No damage; this thrown dirt cloud uses resistance rather than an additional attack roll.
+At 66 HP or less (about a third), make the offer below once. He honors accepted terms if PCs stop attacking; defends himself if betrayed. If killed before offering, no forced surrender cutscene.
+
+RULE: BARROW-PICKERS -- FOUR / ORIGINAL NUMBERS
+Each: M16 | A14 | Magic8 | G12 | HP70 | DR7
+No source FP pool; basic actions cost no FP.
+Major melee 13 physical, crit 26. Minor move; brace only with an actual shield.
+Flee at two or fewer active. Their scaled 13 is not loot weapon base: recovered Steel Sword 6, Finesse (+2 base on crit before x2); studded armor DR1, +1 maximum HP when worn. No extra purses outside the defined loot budget.
+
+RULE: FREED GRAY ANVILS -- AT MOST TWO, ONLY IF RELEASED AND REARMED
+Torsten and Runa, each: M16 | A14 | Magic8 | G12 | HP70 | DR7
+No source FP pool; basic actions cost no FP.
+Major melee 13 physical, crit 26. Minor movement 30 feet / draw weapon / brace if a shield is provided. No extra abilities or combat buffs. Eydis requires rescue/support; she is not a third fighter.
+They join if invited, fight by the same rules as minions, and may withdraw if overrun. Apply actual enemy damage; no NPC immortality. Their gear remains their own after the fight.
+Eydis, if caught in harm's way: HP 70 / DR 7, same M16/A14/Magic8/G12 array (new noncombatant contingency). Her stated ankle movement still applies. She seeks cover or accepts help rather than becoming a third attack unit. The other three Anvils use the same contingency only if actually endangered; they remain outside the ordinary fight roster.
+
+COMPANION: Hirt
+
+BRANCH: Hrodulf reaches 66 HP or less -- split offer
+READ: Hrodulf backs against the table. He lowers the pickhead toward the ground and holds his free hand out.
+SAY HRODULF: "Enough. A third of the goods. Take your people. Let us walk out with the rest."
+PAUSE: Let the PCs accept, counteroffer, refuse, or keep attacking. Time and actions stay at the actual point in combat.
+Pause for PC response. Acceptance stops attacks while the deal is observed: all three captives released now; default offered objects are the bone flute, one bronze ring (the broken one), and three amber pieces, unless the PCs negotiate another division. Hrodulf leaves with the remaining goods and cash. His nominal 1,333-gold valuation comes from the prospective complete three-grave buyer quote; it is not cash or a guaranteed sale. Counteroffer the entire burial haul and cash: Hard Guile (-4), only with credible leverage such as fleeing guards, armed captives, or blocked escape. Clean/critical: he abandons the haul for free departure. Equality: abandons goods and chest but keeps the pick. Failure: original third offer remains. Natural 20: he ends negotiation and tries to retreat on his turn. Dialogue gives no invulnerability.
+Refusal: HRODULF: "Then come and take it." Resume with current HP and already-spent actions. No reset, second phase, or extra minions.
+Captured: can be disarmed, tied with actual rope, and escorted to Whiterun. No automatic execution. Escaped with haul: partial outcome, pursue under movement rules or report honestly. Dead: loot only what is actually left.
+
+BRANCH: Diggers flee -- two or fewer remain active
+READ: The surviving diggers turn toward the trees with their swords still in hand.
+GM: Resolve withdrawal on their actual turns, movement30ft per Minor and engaged free attacks as usual. They do not vanish. Hrodulf still protects the haul; the giant stays on the ridge.
+
+BRANCH: Hrodulf falls or yields the whole camp
+READ: The sorting table stands under its canvas beside the coal pit. The burial sacks and locked chest remain where they were left. Rope runs from the captive stake toward the people bound there.
+GM: Read only objects still present; if the wrist ropes were already cut, omit the last sentence. State Hrodulf's actual condition: dead, downed, tied, surrendered, or escaped. Winning does not cut restraints or grant a free heal. Resolve dying actors before loot; continue at #settlement.
+
+RULE: LOCAL DOWNED / RESCUE RULING FOR THIS EDITION
+Track HP below zero. At 0 or below, an actor collapses and cannot act. At the end of their NEXT turn they die unless healed above zero; tell the table the exact deadline. An ally within 5 feet can use a Major to administer an actual 8/4 HP potion or cast actual healing; the negative deficit must be overcome. Major Standard Guile (0) bandaging stabilizes and pauses the deadline, but leaves the patient unconscious. Equality consumes cloth; failure leaves the deadline unchanged; natural 20 adds no invented damage. Explicit instant-death effects override this. Hirt's Avoid Death resolves first.
+This is an explicit module fallback where the baseline guides omit a general downed procedure, not a claim of universal canon.
+
+EXIT: Fight won / deal / rescue / retreated -> #settlement for actual field-state routing. Party defeated -> #ending-defeat.
+
+## settlement | 10 -- What remains | Actual treasure, the six people, and field safety
+
+RULE: CHECK THE PEOPLE BEFORE READING THE AFTERMATH
+Carry forward each Anvil's actual HP, consciousness, restraints, injuries, and location. Winning the fight frees no wrists and restores no HP. Resolve any pending downed deadline before looting: at 0 or below, death occurs at the end of the patient's next turn unless healing raises HP above zero. An adjacent ally uses a Major for an actual potion or healing spell; Major Standard Guile (0) bandaging pauses the deadline but leaves the patient unconscious. Equality consumes cloth, failure leaves the deadline running, natural 20 adds no injury. Dead actors remain dead.
+If captives are still tied: with a knife, one Major cuts the stake rope and another frees all three wrists. By hand, each step is a Major Hard Agility (-4): clean/critical opens, equality opens noisily, failure holds, natural 20 tightens the knot and alerts any remaining nearby guard. Released unconscious people need carrying; an injured Eydis still needs support unless her ankle was treated. Players choose whether to recover bodies. Report actual rescued, dead, missing, and still-captive people separately.
+
+BRANCH: The robbers are defeated or surrender the whole haul
+READ: The sorting table stands beneath its canvas. Bronze rings and amber lie across the boards. Two burial sacks rest beside it, with the trade chest underneath. The coal pit settles beneath a skin of ash.
+GM: Read only goods actually left in camp. If Hrodulf escaped with any, omit those objects. Check the captives' actual condition before proceeding.
+Read the next sentence only if the wrist ropes were cut:
+READ: Cut wrist ropes lie around the stake.
+Use Torsten's line only if he is alive, conscious, free, and present, and Eydis is alive and needs walking support. Otherwise omit it.
+TORSTEN: "Eydis needs an arm. We'll take our things and walk back with you."
+Use Runa's line only if she is alive, conscious, free, and present, and the escapees are still awaiting word at the hut. Otherwise omit it.
+RUNA: "The others will be at the hut. We need to tell them it's over."
+PAUSE: First resolve anyone dying. Then ask who frees restraints, supports the injured, collects goods, or sends word downstream. The fight ending does none of those things automatically.
+Hrodulf dead/captured/fled empty-handed: search for accessible goods and money; fight completion does not teleport them into inventory. If survivors still hold gear, secure or negotiate it first. Bound robbers are not mandatory kill targets.
+
+BRANCH: They freed captives covertly
+READ: The sorting canvas disappears between the pine trunks behind you. Smoke still rises through the branches. Ahead, the ridge path climbs toward the standing stones, while the river runs toward the old shepherd's hut.
+Read the next sentence only if Eydis is conscious and standing, with the other rescued Anvils present beside her. If anyone is carried, absent, or dead, describe their actual position instead.
+READ: Eydis braces one foot against a root while the other Anvils wait beside her.
+Use Eydis's line only if she is alive, conscious, free, and present.
+EYDIS: "Back to the farm. Please."
+PAUSE: Do they return with the rescued people, send an escort, seek the escapees, or go back for the goods? Use actual whereabouts and restraints; no money appears on the escape path.
+If goods remain in camp and a living guardian still threatens the field, the field is unsettled. Captives can return with one helper while rescuers choose another attempt, giant fight, lasting settlement, or honest partial report. No treasure appears along the escape path.
+
+BRANCH: They accepted the split
+READ: Hrodulf draws a line across the goods on the table with the pick's haft.
+Read the next sentence only if surviving crew are present and able to lift the sacks:
+READ: His crew lifts the sacks on his side of it.
+HRODULF: "Your share stays here. We're taking ours."
+PAUSE: Confirm exactly which objects and people they received before anyone departs. The cash chest and war-pick remain his unless separately negotiated.
+Accepted terms govern which captives/goods leave. No automatic full money or weapon reward. A living guardian continues dusk searches only while the field remains unsecured. In that situation, returning only a third makes it point to the robbed graves and continue searching; partial restitution does not settle the full theft.
+
+BRANCH: Opening and counting the full recovered burial sacks
+CUE: PCs have secured both sacks and choose to open them.
+READ: The two sacks hold four large bronze arm-rings, a carved bone flute, and eight pieces of worked amber. Soil clings to the rings and gathers in the sacks' seams. The broken ring's edge is among them.
+GM: Each sack weighs30lb. These objects are burial goods, distinct from Hrodulf's trade coin. The third grave still holds its own two rings, flute, and four amber pieces. Give only the inventory actually recovered if a deal or escape removed some.
+PAUSE: Keep, restore, sell later, or divide? The players choose. Sale value is not spendable coin until an actual sale.
+
+BRANCH: Searching Hrodulf and opening the trade chest
+CUE: Hrodulf is actually searchable and the chest was opened by key, successful lockpicking, or force. His key and purse stay with him if he escaped with them.
+READ: The trade chest holds three thousand seven hundred septims. Hrodulf's purse holds another three hundred. Beside his belongings is the Dwarven war-pick, with its metal head worked into a narrow point.
+GM: Read only items obtained. Coin total4,000party,800each for five PCs; purse already included. Pick player base8, one-handed Might, ignores2DR per hit; no permanent Sunder or20base. Opening: key on Hrodulf; Standard Guile(0) lockpick, equality noisy, failure breaks pick unless perk,20jams/noise; force Major Standard Might(0), success/equality noisy, failure holds,20handbruise1physicalDRapplies. The chest has no trap.
+PAUSE: Record actual recovered coin and pick ownership. Do not count surrendered, escaped, or inaccessible treasure.
+
+BRANCH: Returning to the escapees' hut
+CUE: Bersi, Hakon, and Leif are still at the hut, alive. If they already joined Sela, resolve the reunion at the farmhouse instead.
+READ: The shepherd's hut stands beside the river. Someone lifts the bar from its door as the company's names are called. Bersi, Hakon, and Leif come to the doorway with their weapons still in hand.
+GM: State which companions actually came back with the PCs. Never read an all-six reunion if someone died, remains captive, or is missing. Surviving Anvils can collect their packs after the route is safe; they require food, transport, and any actual healing, not a free reset.
+PAUSE: Let the players give the news and arrange the return. These three remain outside the combat roster.
+
+RULE: LOOT BUDGET -- COUNT EACH SOURCE ONCE
+Full robber coin: 4,000 total for tonight's five PCs, 800 each. NPCs joining never change it.
+Hrodulf's 300-gold purse is INSIDE that total. Locked trade chest: 3,700. This newly authored liquid trade fund finances the antiquities business; relic value is separate. Coin is not marked as mercenary property. Recovered from defeated/surrendered robbers, it is incidental spoils; no automatic confiscation or sale.
+Full acquisition: 200 advance + 200 completion + 800 robber coin = 1,200 per PC. There is no extra 1,200 quest payout. The mercenaries' 120 personal coin is recognizable stolen property if taken, never the planned reward.
+War-Pick, if obtained: base damage 8, one-handed Might, ignores 2 DR per hit. No charges, free permanent Sunder, or 20-base player weapon. Hrodulf's 20 is a scaled NPC profile. Third-grave goods remain burial property.
+Split: nominal 1,333 gold TOTAL relic value, not cash. No sale occurs until buyers and terms actually exist in play. A 4,000-gold collector quotation is not cash plus another reward. Kept relics must be transacted; returned objects cannot also be sold.
+AP: 1 each when field safety is completed by any actual method. Rescue alone or a failed attempt awards no automatic completion AP. Both fights are still one adventure AP, not one per boss. Any extra milestone is a separate explicit GM award.
+
+GM: Logistics: two burial sacks, 30 pounds each; empty the chest into existing bags. An Anvil ally can carry a sack if asked only while free, conscious, and physically able. Ordinary carrying needs no roll; state occupied hands if carrying conflicts with combat gear. Eydis needs an arm or seat while her ankle injury persists; unconscious people need carrying. Sela can lend a handcart on request, not an invented horse. Retrieve escapees at the hut one mile downstream if they remain there; surviving, able crew can return for packs once safe. Account for all six by actual whereabouts and fate, not an automatic living reunion.
+
+BRANCH: Return goods with guardian alive
+Only read after PCs choose restitution and place both sacks outside club reach with weapons lowered. The guardian lets them withdraw and replaces the goods itself. Players may offer help; prep never scripts their burial actions.
+READ: At the ring, the giant watches the two sacks from beside its club. It crouches and opens them. It lifts the bronze rings into the graves, sets the flute beside the bones, and gathers the amber between two fingers. It draws the displaced bones together and pulls the turf back over the openings.
+READ: The giant crosses to the tallest stone and sits against it. The path back to Hearthfeld runs down from the ring beside the farm's north field.
+PAUSE: Let the PCs respond or leave. The complete return has settled the theft; verify field access with Sela before the completion payment.
+Actual restoration completes the peaceful settlement. The guardian stays at the ridge and ceases field searches. Returned goods are not sold or counted as wealth. Follow with Sela's field confirmation before the court report.
+
+BRANCH: Return goods with guardian dead
+Only read if PCs choose to return goods. Never use the living-giant restoration narration after its death.
+READ: Open grave mouths lie between the standing stones. The ironwood club rests beside the fallen giant. Square turf cuts mark the edges of the pits.
+PAUSE: Ask what work they choose to do. Returning the goods, repairing graves, or burying the giant is their action, not a narrated automatic ceremony.
+Players choose the burial work; restitution does not undo the killing. The field is already clear of the giant threat. Burying the giant needs an actual plan and time, not an automatic reward prerequisite. Recovered robber coin stays separate from funeral objects.
+
+BRANCH: Keep the goods or propose another arrangement
+Guardian alive: theft still unsettled, no automatic completion pay. Guardian killed: the field can be safe with goods kept, per the original module. This does not spawn a second giant revenge encounter.
+Effective alternatives such as a protected route/boundary or lasting relocation are valid if they do not move the threat onto another farm. Use actual skills, spells, and costs. A proposal is not proof: require observed field access and credible harvest coverage. Hard Guile (-4), after concrete leverage, for an uncertain lasting pact: clean/critical works; equality requires completed burial repairs; failure leaves searches ongoing; natural 20 prompts warning/withdrawal. No NPC supplies a puzzle solution automatically.
+PAUSE: Get their concrete plan. A killed guardian secures the field even if they keep the goods. A living unsettled guardian still searches; use Sela's verification and the corresponding ending.
+
+EXIT: Restored alive -> #ending-restored. Killed -> #ending-giant. Lasting alternative -> #ending-alternative. Rescue/deal/withdrawal with field still unknown or unsafe -> #ending-partial. Reward summary -> #rewards.
+
+## ending-restored | 11A -- The quiet harvest | Full peaceful close, or restoration without recovered money
+
+READ: At Hearthfeld, Sela opens the north-field gate. Her older son carries a sickle past the crushed barley to the stalks still standing. He gathers a handful and begins cutting. Above the farm, the giant sits inside the ring of stones.
+SAY SELA: "He's stayed there since you brought the sacks back. We can cut the rest. Thank you."
+
+PAUSE: Take any final action at the farm and account for the six Anvils. Then, when the PCs choose to return to Whiterun, read the report below.
+
+GM: With all goods accepted, allow an hour at the farm if needed to observe work. Report one giant at the burial ring and one headed west. An Anvil spokesman may corroborate; rescue is not a hidden payment gate.
+
+CUE: They return to Dragonsreach and report the verified safe field.
+READ: Back at Dragonsreach, Proventus opens the Hearthfeld page in his ledger. He checks the field entry, opens the drawer beneath it, and lays the completion purses on the table.
+SAY PROVENTUS: "Sela can harvest? Good. Two hundred apiece. Now tell me what happened to the Anvils."
+
+PAUSE: Take their actual report of all six people. Use the appropriate response below; field pay is already earned regardless of an honestly incomplete Anvil account.
+
+BRANCH: All six Anvils have returned alive
+Torsten speaks only if conscious and present at the report. Otherwise the PCs give their account; unconscious survivors remain unconscious until actually revived. Proventus's next line requires confirmation that all six returned alive.
+TORSTEN: "Three of us were held in the pines. The others got out. They brought us home."
+PROVENTUS: "I'll enter all six returned."
+READ: Proventus adds the six names to the returned-company entry and closes that page.
+Contract 400 each; with full robber coin recovered, total 1,200 each. Pick only if obtained. One AP each. Sela and the Anvils remember their help; no instant fame equal to the Lanterns.
+
+BRANCH: Some Anvils are still missing or died in actual play
+PROVENTUS: "Give me the names. I'll send word to their families."
+PAUSE: Record each actual fate and last known location. Missing and dead are different entries; neither cancels earned field pay.
+Report actual fates. Verified field completion still pays 200 each. Rescue consequences matter separately. If money remains in camp, total is only 400 each; no invented top-up to 1,200.
+
+EXIT: #rewards -- close episode, conflicting Lantern reports remain.
+
+## ending-giant | 11B -- The giant is dead | Giant-only, both fights, or goods kept
+
+READ: Sela walks between the broken barley rows and looks up toward the standing stones. Her sons follow with their sickles, then turn toward the remaining stalks. The path to the ridge runs beside the field they are about to cut.
+SAY SELA: "The other one went west. If this one's dead, we can get to work."
+
+PAUSE: Let the PCs give the actual account of the giant and their next move. Read the steward's report after they return to Whiterun.
+
+GM: Verify the remaining guardian is removed. The original permits giant-only completion while Hrodulf and captives remain unresolved. Never use the living giant's amber-sorting narration here.
+
+CUE: PCs return to Dragonsreach to report verified field safety.
+READ: At Dragonsreach, Proventus opens his ledger to Hearthfeld. He puts a mark beside the field entry and sets the completion purses beside the names of your company.
+SAY PROVENTUS: "The field is clear. That's the balance. What did you find of the six I sent?"
+
+PAUSE: Take their Anvil report. Giant-only success is valid; do not invent a rescue or the camp loot.
+
+BRANCH: They fought only the giant
+PROVENTUS, to an incomplete report: "Then the Anvils are still an open matter. Give me the camp's location."
+Advance 200 + completion 200 = 400 each; one AP. No robber coin or War-Pick on the giant. Robbers remain in the pines; no mandatory second fight after PCs choose to report.
+
+BRANCH: They also defeated robbers and recovered their money
+Report actual rescue and loot. Robber coin 800 each + contract 400 each = 1,200 each; one AP. Retain spent resources and actual casualties; no free full heal between encounters. Kept burial goods leave desecration unrepaired, but do not void verified field pay. Sale value is not cash until sold.
+
+BRANCH: They accepted Hrodulf's split after killing the giant
+Field contract valid. Actual terms determine captive release; the steward does not automatically learn a hidden bargain. Earn 400 each cash, plus the nominal 1,333-total relic share if received; one AP. No full chest or pick unless separately negotiated/taken.
+
+EXIT: #rewards -- close without retroactively rewriting the moral choice.
+
+## ending-alternative | 11C -- Terms kept | A player-built lasting field settlement
+
+READ: Sela stands by the gate with her sons and their cutting tools. She looks from the barley to the ridge, then back to the route you have arranged for the workers.
+SAY SELA: "Show me where we can work. And tell me how long this will hold."
+
+PAUSE: Have the PCs demonstrate their actual lasting arrangement. The workers begin only after it is shown safe; do not narrate an unproven plan working.
+
+GM: Ask PCs to show the lasting arrangement. Temporary crowd control or merely saying "we made a deal" does not establish coverage. Verify access and credible protection for roughly three working days of cutting and gathering; the PCs need not sit through that work to collect the balance. Sela prompts verification without dictating a solution. If it fails, use the partial ending. Earlier trampling does not reduce agreed completion pay.
+
+CUE: The arrangement has actually made field access safe for the harvest, and the PCs have returned to report.
+READ: At Dragonsreach, Proventus checks the description of the field arrangement against his Hearthfeld entry. He marks the job complete and counts out the balance.
+SAY PROVENTUS: "She's cutting the crop. I'll take that. Here's the rest."
+
+PAUSE: Take the separate Anvil account and any final remarks. Award actual treasure and one field-completion AP, once.
+
+GM: Contract 400 each, actual recovered treasure only, one AP once. The guardian may remain at the ring under terms. Claim death or restored goods only if true. Report the Anvils separately.
+
+EXIT: #rewards.
+
+## ending-partial | 11D -- People saved, field unresolved | Rescue, bargain, retreat, or truthful partial report
+
+GM: Use this ending only while field access remains unknown or unsafe. If the field is already secured, use #ending-giant, #ending-restored, or #ending-alternative according to the actual method, even after retreating from the camp. A camp setback does not cancel earned field completion or its one AP.
+
+READ: Sela stands at the north-field gate. Her sons' sickles hang from the fence beside her. The giant's tracks cut through the barley toward the ridge. She looks at the field, then at you.
+SAY SELA: "Can we go into the field tonight?"
+
+PAUSE: Ask for their actual answer. A rescue or recovered goods alone does not prove the field is safe. If it is already secured, use a successful ending instead.
+
+GM: If captives were rescued, she may first say, "You got them out." If unknown or still searched by the giant, hold completion. Possessing the haul does not restore it to the graves. Evidence can help the next crew without becoming a false victory.
+
+CUE: They choose to return and make an incomplete report rather than another attempt.
+READ: At Dragonsreach, Proventus writes your findings beneath the Hearthfeld entry. He sets his quill across the page, beside the unfinished field column.
+SAY PROVENTUS: "I'll record what you've found. The balance waits until she can harvest."
+
+PAUSE: Another attempt, or end the episode with what was actually accomplished? The advance remains earned; there is no forced second trip.
+
+BRANCH: They choose another attempt
+No repayment of advance. Return with actual HP, FP, enemy HP, observed field damage, and only earned rest benefits. An unsettled evening search can trample additional standing crop along its actual route; there is no automatic total harvest loss. If Hrodulf was openly warned and gets an overnight delay, he may pack and leave; show his packing before the players deliberately wait. No offscreen hostage killing or erased indispensable clue.
+Restoration/lasting pact -> #ridge; robbers -> #pines; recovery -> #farm. Preserve choice.
+
+BRANCH: They end the episode here
+Earn 200 each advance plus actual loot, not completion or automatic AP. Freed people survive according to actual events; Sela's harvest remains at risk. Proventus may hire another crew after the episode. No dictated B-team future, mandatory revenge plot, or financial campaign.
+
+EXIT: Reattempt -> #farm, #ridge, or #pines according to the chosen plan. Finished -> #rewards.
+
+## ending-withdraw | 11E -- Work declined | A legitimate unsuccessful close
+
+CUE: They decline the steward's contract in person. If they refused the guard's invitation, end at that actual scene instead.
+READ: Proventus gathers the unclaimed advance purses back into the drawer. He puts the contract sheet beneath his ledger and takes up his quill.
+SAY PROVENTUS: "I'll find another company."
+
+PAUSE: Take final reactions. If the job was accepted and later abandoned, use the actual-field report instead of this unaccepted-contract passage.
+
+GM: If no contract was reached, use the actual court/road outcome instead of this steward scene. No advance, treasure, or AP for declining. If accepted then abandoned, the earned 200 advance each stands; report at #settlement using the actual field state. New court violence still has consequences; never force capture to salvage the intro.
+
+EXIT: #rewards with actual zero/advance-only acquisition. Do not read a victory ending.
+
+## ending-defeat | 11F -- Overrun | Rescue deadlines, retreat, and capture without a scripted miracle
+
+GM: Resolve downed deadlines first. Track negative HP at zero or below; healing must raise it above zero before end of the patient's next turn. An adjacent ally uses a Major for an actual 4/8 HP potion or healing spell. Major Standard Guile bandaging pauses the deadline, unconscious; equality consumes cloth, failure leaves it running, natural 20 invents no extra injury. Hirt's Avoid Death resolves first. No automatic NPC revival.
+
+BRANCH: Hrodulf wins and survivors surrender
+READ: Hrodulf plants the pickhead beside the sorting table. The captive stake stands beside the weapons rack, its ropes running across the ground.
+CUE: A surviving guard is conscious, present, and able to gather the weapons.
+READ: A guard gathers the dropped weapons into a sack.
+CUE: An able guard remains to carry out the order.
+HRODULF: "The living ones work. Tie them by the stake."
+CUE: Hrodulf is alone, without an able guard. Use this line INSTEAD of the order above.
+HRODULF: "The living ones work."
+GM: Hrodulf must gather weapons and tie captives himself with available rope and actual actions; no crew appear.
+PAUSE: Take their response. Resolve an attempt to resist or escape at its actual point, not after automatically tying them.
+He takes living captives for labor. Retain actual deaths/injuries. Knife release: Major cut stake rope, second Major free wrists. By hand: Hard Agility (-4) per step; equality opens noisily, failure holds, natural 20 alerts an actual nearby watcher. Watched escape: opposed watcher's Guile 12 (guard or Hrodulf) versus PC Agility, each own TN; lower successful die wins, ties reroll, both fail -> current position. Winning equality reaches cover noisily; losing means discovery. An unwatched route needs no opposed stealth check. Play breakout with the existing camp roster/resources, or end captured and resume another night. No automatic escape, AP, or completion pay.
+
+BRANCH: They flee the giant or the pines
+GM: Read this only after they have actually moved clear; do not narrate automatic successful escape. Choose the matching location.
+CUE: Clear of the giant's ring.
+READ: The path slopes back toward Hearthfeld. Above it, the giant stands inside the ring, its weapon beside the graves. The farmhouse and north-field gate lie below you.
+CUE: Clear of the pine camp.
+READ: Pine trunks close around the path behind you. The sorting canvas lies back through the trees, with smoke rising over it. The ridge path and the river route lead away from the clearing.
+PAUSE: Farm for recovery, another attempt, or report? Carry only the people and items actually brought out.
+Major Standard Might shove / Agility slip / Guile feint, then Minor movement 30 feet: success avoids the engaged free attack; failure still moves but permits it. Eydis supported moves 15 feet, carried 30 with occupied hands. Giant stops once the ring is clear; robbers protect the haul instead of chasing to Whiterun. Resolve ranges/movement until truly clear.
+Recover at farm: Short Rest one hour, half maximum HP/FP rounded down, field DR repair max2. Secure Long Rest eight hours: full HP/FP, once-per-adventure refresh. Rest never revives the dead. Reattempt or report through #settlement using the actual field state. Losing the camp fight does not undo secured field access; treasure requires actual recovery.
+
+EXIT: Escape -> #farm for recovery or #settlement for actual field-state routing. Capture -> breakout or resume next session. Death -> actual table consequence; never read success.
+
+## rewards | 12 -- Close the ledger | Session acquisition, not a banking campaign
+
+GM: State the actual numbers from the card below to the players, including which objects they kept and who returned. Do not substitute the full-success total for partial loot. Then read the matching close.
+
+BRANCH: Job completed -- last spoken beat
+READ: In Whiterun, the Hearthfeld entry has been closed. Your company has work to its own name. The reports of the Obsidian Lanterns still point in different directions.
+PAUSE: Ask each player for one final action or reaction. State one completion AP each, the actual total gold acquired, and any retained loot. End the episode here.
+
+BRANCH: Job unresolved or declined -- last spoken beat
+READ: At Dragonsreach, the Hearthfeld entry remains on the steward's page. Beyond Whiterun, the road runs south toward the farm and its ridge.
+PAUSE: Ask each player for one final action or reaction. State the actual advance and loot retained, without completion pay or automatic AP. Captured characters end at their actual camp scene instead of this Whiterun close.
+
+RULE: QUICK PAYOUT AUDIT
+Full restoration/robber recovery: 400 contract + 800 recovered coin = 1,200 gold per PC.
+Giant only: 400 per PC. Both encounters with full coin: 1,200 per PC.
+Covert rescue only: 200 advance per PC; completion only after actual field safety.
+Bargain with field secured: 400 cash per PC + nominal 1,333 TOTAL relic share if received; no automatic sale.
+Restoration without robber money: 400 per PC; no invented top-up.
+Partial/withdraw with field unresolved after acceptance: 200 advance each + actual loot. Field secured: completion totals above still apply. Declined contract: zero.
+Robber purse 300 already INSIDE the 800 x roster total. Anvil personal 120 is NOT planned loot. Hirt/allies receive no PC shares.
+War-Pick base 8, ignores 2 DR per hit, only if obtained. One AP each for completed field safety; one adventure total.
+
+GM: Ask each player for one short final action or reaction; never script backstory conclusions. End with the actual local result and unresolved conflicting Lantern reports. Episode wealth may fund modest gear/downtime; the next anthology again starts broke by the stated format. Keep earned gear and history, without an ongoing account-management game.
+
+EXIT: Session finished. Export the session notes before closing the browser.
+
+## appendix | 13 -- Sources and authored decisions | Preparation reference, outside the live run
+
+RULE: CHECKED SOURCE REGISTER -- actual quotation + file and physical line
+oneshots/what the giants guard.rtf:8: "4-5 players, Adept Tier (~8 AP each)."
+Same:22: "Two giants moved on it four nights ago. Trampled half the north field. I sent six sellswords out Tuesday."
+Same:24: "I want the field safe and the giants gone from it. How you manage that is your business."
+Same:55: "It stays at the ring" and "the giant is not present at the Barrow-Pickers' camp".
+Same:67-69: "Four of his crew, plus three of the missing Gray Anvils -- alive, disarmed"; "adding two allies".
+Same:59: "HP: 540 ... DR: 14 ... Damage: 26"; "2 bars, 270 HP each"; damage32, ignores2DR, DR10 onbreak.
+Same:78: "HP: 175 ... DR: 11 ... Damage: 20";81: "HP: 70 ... DR: 7 ... Damage: 13".
+Same:79: "Below roughly a third of his HP, he offers to split the grave-goods".
+Same:92: "Dwarven War-Pick (Damage 8, Sunder: ignores 2 pts of target DR)".
+Same:102: "He'll cut them in for a third of the take".
+players guide:799: "Major Actions: Attacking an enemy, Casting a spell, Drinking a potion."
+players guide:819: "Sunder Armor (Melee only)(Major Action)"; success deals no damage, permanently DR-1.
+Toryggs legacy/legendary difficulty, Rule of Phases: "Damage never carries over between phases"; "clears all status effects".
+GM Guide/Main Guide, Opposed Checks: "If both succeed, the one who rolled lower ... wins."
+Gear, Consumables, and the forge, Potions: Minor Healing 4 HP, Healing 8 HP. Generic potion Minor conflicts with players guide Major; this edition explicitly uses Major. Original files unchanged.
+Toryggs legacy/Npcs/Hirt: complete sheet inlined in both encounters. Giant, elite, and allied source blocks omit FP pools; basic/custom moves cost no FP here, with no extra resource abilities invented.
+scratch/B TEAM - WHITERUN ARRIVAL (working).txt: existing approved opening structure and audited court dialogue. Superseded financial exception replaced by user's explicit anthology reset.
+GM conversation: played B-team events override the False Flags plan; Balgruuf knows the real Lanterns; writ lost; smoke break bridges time skip; no wealth campaign; 1,200 is the session total.
+
+RULE: NEW DESIGN -- implementation choices, NOT retrieved past events
+2026-10-12 emergency table repair: complete spoken scene-setting, condition-labelled evidence delivery, NPC dialogue inside blue beats, explicit player pauses, encounter transformations, loot/restitution/report sequences, and branch-specific closes. Existing rules and financial outcomes retained. New connective narration is preparation, not a claim of played events.
+2026-10-12 five-player rebalance: guardian 600 HP in two 300 bars; Hrodulf 200 HP, offer at 66. Original RTF numbers remain quoted above as source history. No other encounter stats or rosters increased.
+Second giant departed west with mammoths, witnessed by Sela; dusk searches explain the field threat. Original source supplies historical two/current one, not the departure.
+2026-10-12 harvest correction approved by GM: continued evening trampling supplies urgency; no crop-expiry timer or late-pay deduction. Roughly three working days is harvest duration after safe access, with the farm's usual harvest help, not a deadline before all barley is lost.
+Raid, six Anvil names, escapees' hut, ankle injury, exact inventories/handouts, matching tools/bronze, camp dimensions and staging.
+Ten-day court review, two-night detention/release, 100/25 episode allowance, ordinary 20-gold delivery within montage. Local prep, not Skyrim law or past played events.
+200 + 200 contract PER PC; trade cash 800 x PC roster, including 300 purse. Allocates the 1,200 session target without selling restored burial property.
+Minor movement 30 feet, Prone stand Minor, opposed ties reroll, two Major release steps, dirt throw range 20 feet, attack complications, local downed/bandaging procedure. Explicit local rulings for checked gaps.
+Court guard/Irileth contingency profiles are emergency encounter design, not canonical advancement builds. No plot armor or forced capture.
+One AP field-safety milestone; no automatic rescue-only completion. Incomplete Anvil account remains compatible with original giant-only pay.
+
+RULE: DIALOGUE AUDIT -- WRITING GUIDE IX0-8 / TABLE EDITION
+0 PASS: narration shows physical documents, soil, tools, goods, hands, and movement; motives stay in GM notes.
+1 PASS: offers retain meaning; surrender follows the sourced HP threshold, not a sincerity-reversing stinger.
+2 PASS: court seeks testimony, farmer access, captives release, robber the haul; no sermons.
+3 PASS: no comments on story structure, dramatic stakes, or the scene's cleverness.
+4 PASS: speakable lines pause for PC response; no editorial interruptions of NPC delivery.
+5 PASS: no negation-first reversals or mic-drop epigrams; practical requests replace the original taunt.
+6 PASS: Balgruuf's recognition is established; no invented legend or court knowledge of Delphine's capture.
+7 PASS: lines obtain lodging, testimony, work, field access, release, terms, or departure; no lectures on PC expertise.
+8 PASS: no line explains why it is being said; delivery purpose stays GM-only.
+
+GM: Original source prose, annotations, and development history are preserved in their original files. This table edition resolves their gaps for the requested run; it does not alter recorded campaign history, THE WEB, or the original RTF.

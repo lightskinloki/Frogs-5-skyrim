@@ -1599,10 +1599,32 @@ LOCKED DESIGN (GM-confirmed, ready to write into the four docs)
 =====================================================================
 7. THE DAMAGE-CEILING CALIBRATION (the math pass that validated everything above) [LOCKED]
 =====================================================================
-THE STACKING LAW (settled after real confusion — this is why it's written down):
-Multipliers MULTIPLY together. The authority is legendary difficulty's own "Formula of
-Pain" worked examples ("11 Base x 3 Sneak x 2 Crit = 66"). Add all flats first, then
-multiply all multipliers. There is no additive-multiplier convention in this system.
+THE STACKING LAW — THE ADDITIVE MULTIPLIER LAW [SETTLED 2026-10-27; this is the
+system's FOUNDATION, not a convention bolted onto it. Written down because it was
+mis-stated twice — once at the table, once in this very file.]:
+Add ALL flats first to build the Base Hit, then ADD the multipliers together into ONE
+Total Multiplier and apply it once. A Critical Hit is one x2 step; each multiplier past
+the first adds only its own step (its multiple minus 1). x2 + x2 = x3, never x4.
+Applying a multiplier to an already-multiplied total is the exponential error this law
+exists to prevent. Authority: legendary difficulty's Formula of Pain worked examples,
+now additive throughout ("11 Base, Sneak x3, Crit x2 = x4 Total = 44").
+
+WHY THIS LAW EXISTS — THE KYBOH INCIDENT [the record of it, so it cannot be re-litigated
+by a plausible-sounding doc line]: Ch.11, the Kynesgrove/Sahloknir fight (the resurrection
+itself is Ch.10; the "impossible punch" and the disputed damage number are Ch.11 — the
+failure was never the formula, it was the arithmetic). Kyboh at Adept tier. Claw base
+4 (2 +1 per tier), legal ceiling for his build roughly 50-80 damage on a stacked hit. He
+reported ~320 damage and would not show the math. 320 is illegal under EITHER formula —
+it needs x20 or more, i.e. four to five CHAINED multipliers on a 4-damage claw — so the
+failure was never the formula. It was two separate things:
+  (1) CHAINING: re-applying each multiplier to the running total instead of to the base.
+  (2) UNVERIFIED ACCOUNTING: more multiplier sources claimed than the character held,
+      with the math refused on request.
+Both are closed by the law above. A claimed number that cannot be reconstructed from the
+base hit upward is a REFUSED AUDIT — and at this table the ruling is the audit, not the
+number. (The remembered end-game ceiling — nobody does more than ~400 in a turn at max —
+holds under additive, and only makes sense as an additive number: under multiplicative a
+four-multiplier end-game build is 1,100+ per hit.)
 
 THE PHANTOM x2 (root cause of the session's confusion, now exorcised): the "x2 damage
 item" in legendary difficulty's examples is KYBOH'S TITAN GLOVES — a unique artifact
@@ -1614,10 +1636,13 @@ GM-granted, never commissionable. All ceiling math below excludes them.
 MAXIMUM SINGLE-HIT CEILINGS (all crits on smithing, two strike enchants where legal —
 Incinerate 12 + Icy Spear 10 per the SPELL LIST values, which are authoritative):
   ASSASSIN (Glass Dagger — its x4 sneak beats Daedric's higher base):
-    8 + 15 smith + 3 PA + 22 enchants = 48 base x4 sneak-crit = 192/hit
+    8 + 15 smith + 3 PA + 22 enchants = 48 base x4 = 192/hit. [The x4 was ALREADY the
+    additive sum: sneak x3 gives +2, crit x2 gives +1. UNCHANGED by the additive law.]
   ARCHER (Dragonbone Crossbow, bow + arrow enchants stack per GM ruling):
-    20 + 18 smith + 22 bow + 12 arrow = 72 base x2 sneak-crit x2 Bullseye = 288/hit
-    (+ Breaching ignores 3 DR)
+    20 + 18 smith + 22 bow + 12 arrow = 72 base; sneak x2 (+1) + Bullseye x2 (+1) = x3
+    Total = 216/hit (+ Breaching ignores 3 DR). WAS 288 when the two x2s were multiplied
+    into x4. THIS IS THE ONLY CEILING THE ADDITIVE LAW MOVES, and it moves it DOWN —
+    which is the point: two multipliers on one hit is a 25% trim, not a doubling.
   MAGE (Fire Storm + Master Robes, Overcharged 2 held turns):
     33 base x4 charge = 132 RAW (AOE spells cannot crit per legendary difficulty's own
     clarification; if a table allows the CAST roll to crit an AOE: 264)
@@ -1636,13 +1661,58 @@ OPEN GM RULINGS (log, decide at leisure):
   b) Rage-Finesse chain: does Berserker Rage's "attacks are considered Critical
      Successes" trigger the Greatsword's free-attack rider, or only a natural 1? If yes,
      Orc greatsword = strongest sustained melee in the system. UNDECIDED.
+  c) MULTIPLIER CAP — RESOLVED 2026-10-27: NO SEPARATE CAP. The additive law IS the cap.
+     Each multiplier past the first adds only +1, so even four stacked sources reach x5 —
+     not the x16 they'd reach multiplied — and nothing can spike the way the chained
+     exploit did. A cap at TWO was considered and explicitly REJECTED by the GM as too
+     small for this table, and no other cap is needed on top of the law.
+     CONSEQUENCE FOR LOOT DESIGN (the useful part): under additive, each additional
+     "doubles damage" artifact is worth less than the last — +100% at the first
+     multiplier, +50% at the second, +33% at the third — because they add as steps instead
+     of multiplying. Hand the remaining sovereign/artifact items out knowing that, and
+     design them for the THING they do (a Sunder, a return, a self-revive, a save) rather
+     than for a raw damage doubling, which is now the weakest thing an artifact can do.
 
-NEW STALE-VALUE FINDINGS (fix in the apply pass):
-  - Main Guide's enchanting examples cite PRE-REBUILD spell damages: "Flames - 1"
-    (Spell list: 3), "Fireball - 5" (list: 9), "Incinerate - 8" (list: 12). Spell list
-    wins per Main Guide's own Golden Rule ("Use the Spell List to determine damage").
-  - players guide's Scroll Dual Cast example says "Fire Storm (25 FP)" — Spell list says
-    18 FP. Fix to 18.
+THE THREE CLAUSES — SETTLED 2026-10-28 BY DEBATE BOARD [FINAL; board: scratch/debates/
+multiplier_law.md, four models, five passes, unanimous additive — nobody argued for going
+back to multiplicative]:
+  (1) VULNERABILITY INSIDE THE SUM: an enemy's damage vulnerability is one STEP in the
+      Total Multiplier, never a multiplier on the total. Frost troll fire crit = x3, not x4.
+  (2) SIZING METHOD: a new enemy's HP/DR is set against the party's MEASURED damage per
+      round from play records, never against a theoretical maximum spike. Uncommitted
+      numbers (the 2,000 HP boss, Alduin) are derived when the enemy is built — not before.
+  (3) SHOW YOUR MATH on any Critical Success carrying a second multiplier — the Kyboh
+      rule, now with a trigger instead of a hope.
+  glm's three-doubling-artifacts-per-party cap was argued in pass 2 and WITHDRAWN in pass 3
+  (the +50/+33/+25 ladder already prices each further doubling down; clause 2 absorbs any
+  frequency drift where it lands). NO CAP. The law is permanent canon.
+
+SETTLED 2026-10-27, CONSEQUENCE FOR THE LIVE FIGHT (choice gate 3, Gaelen + Jasper — the fight is STILL IN PROGRESS, so this is standing guidance, not a post-mortem):
+NO printed number in this room changes. Under additive, a hit with ZERO or ONE multiplier is identical math to
+the old reading — x2 is x2 — and only TWO-or-more-multiplier hits diverge. Jasper carries no
+damage vulnerability and the party's only damage multiplier is Saijah's greatbow (dragons
+only), so tonight's damage, Jasper's 1,000 HP, and the ritual anchors are unchanged.
+The one place in this gate the law CAN bite is the Dagon-warped frost troll, whose fire
+damage is DOUBLED in every bar: a fire CRIT there is two multipliers, so x3 (additive)
+instead of x4. That is the 25% trim the law is designed to make, and it is the only such
+composite on the mountain.
+
+WAYS A SECOND MULTIPLIER CAN STILL ENTER THE UNDERCROFT (resolve additively, mid-fight):
+  - A PRONE target: "any attack that hits a prone creature is an automatic critical" is one
+    x2 STEP. Pair that with a Sneak x3 and the hit is x4; pair it with a x2 artifact and it
+    is x3 — never x6, never two x2s becoming a x4.
+  - BERSERKER RAGE: "all successful melee attacks are automatically Critical Successes" for
+    3 rounds is that same single step, and it adds to any other step on the same hit.
+  - Either case fires clause 3 on the spot: the player declares Base Hit, every step, the
+    Total Multiplier, then DR — before the number lands.
+
+STALE-VALUE FINDINGS — RE-CHECKED 2026-10-27, BOTH ALREADY CORRECT IN FILE (do not re-fix):
+  - Main Guide's enchanting examples now read Flames - 3 / Fireball - 9 / Incinerate - 12,
+    matching the Spell List.
+  - players guide's Scroll Dual Cast example now reads "Fire Storm (18 FP, per the Spell
+    List)".
+  Verified by reading both files, not by trusting this note. An older copy of this block
+  said 1/5/8 and 25 FP; that copy is out of date.
 
 =====================================================================
 NEXT STEPS
@@ -1655,7 +1725,8 @@ NEXT STEPS
   to it — two copies is how the drift happened) + legendary-difficulty folded to baseline
   + dragon AP rule + stale-value fixes across: GM Guide/Main Guide, GM Guide/Reference
   tables, players guide, Toryggs legacy/legendary difficulty, AI_README mechanics section.
-- Called Shot Menu: align its Impossible/Mythic rungs to the unified ladder (-14/-20).
+- Called Shot Menu: DONE — players guide now reads Hard -4 / Very Hard -6 / Nearly
+  Impossible -8 / Impossible -14 / Mythic -20, matching the one true ladder.
 - FP-COST VERIFICATION PASS [DONE, July 2026]: spell costs internally consistent by tier
   (Novice 1-3 / Apprentice 3-5 / Adept 6-8 / Expert 9-10 / Master 15-25); perk costs
   consistent (2-3 FP low-tier actives, 9 FP Master combat actives, 15 FP defensive
@@ -1665,9 +1736,17 @@ NEXT STEPS
   NOTED, defensible as-is: Augmentation's cost table (3/6/8/12) prices upcasting slightly
   below true higher-tier spell costs — intentional-looking (an augmented low spell is
   weaker than the real thing) UNLESS Amplify can be taken multiple times in one cast.
-  OPEN GM RULING (c): can the SAME Augment (e.g., Amplify) be applied more than once to
-  a single cast? If yes, augmented Flames at Expert power ~matches Incinerate for 1 less
-  FP — cap it or price it; if no, all costs are fine as written.
+  RESOLVED 2026-10-27 (GM): YES — the same Augment may be repeated; each copy spends a
+  tier jump and the tax prices it, so no separate cap is needed. Amplify is a FLAT inside
+  the Base Hit, never a multiplier, and it scales with the spell under Dual Casting /
+  Mage Armor. Ceiling check: 4x Amplify Ebonyflesh + Mage Armor + Dragonhide = DR 50,
+  exactly the max-sustained-DR anchor; 4x Amplify Incinerate = 24 + Burning, still under
+  Fire Storm's 30 for 18 FP. Written into players guide (Arcane Augmentation > Repeats)
+  and Reference tables (THE STACKING LAW).
+  STILL OPEN, SEPARATE AND NOT CHANGED: the same section's cost table says Total FP 3/6/8/12
+  while its prose says "standard cost of the target rank plus 1 FP per step" — those two
+  disagree at Expert (table 8, band 9-10) and Master (table 12, band 15-25). Table is what
+  the table actually charges; flagging the mismatch, not re-pricing it.
 - CODEX APP AUDIT [DONE, July 2026]: app was largely AHEAD of the docs (spell damages,
   gear damages, perk names, Fire Storm 18 FP all already correct). Fixed in app:
   enemies.ts fully recalibrated to the consolidated monster table (Elder Dragon = first

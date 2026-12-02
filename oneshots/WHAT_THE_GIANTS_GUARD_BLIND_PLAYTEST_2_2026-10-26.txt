@@ -1,0 +1,214 @@
+WHAT THE GIANTS GUARD — SECOND BLIND ADVERSARIAL PLAYTEST
+2026-10-26
+TEST RECORD ONLY — NOT CAMPAIGN CANON
+
+VERDICT
+The blind players found and followed the investigation without a solution
+being dictated to them. A conditional, noncombat official-help branch
+reached restoration, safe harvest, reporting, and contract payment.
+
+This is NOT an unconditional end-to-end mechanical pass. The primary run
+reached an uncertain negotiation whose die cannot be resolved from the
+available PC data. The completed continuation explicitly assumes that
+negotiation failed. Neither combat nor every alternative ending was played.
+
+No runsheet/source module was edited during this test.
+
+TEST SETUP AND ISOLATION
+Five fresh agents with distinct prompts: bold/impatient, practical rescuer,
+skeptical investigator, profit-minded opportunist, and inventive mage.
+Their only campaign reference was:
+oneshots/recordings/2026-10-12-oneshot-recovered/full_live_transcript.txt
+All five confirmed reading that complete file and no other campaign file.
+None read the runsheet, even for exit feedback.
+
+The GM's sole adventure reference was:
+oneshots/WHAT_THE_GIANTS_GUARD_CONTINUATION_RUNSHEET.html
+No underlying module, lore reference, or rules document was used to fill a
+fiction/mechanics gap in play. Operating instructions were read separately.
+
+Frozen HTML SHA256, checked again at the end:
+4D8775DA94625BF6682DDF4B7376EEDA9E31703FCDE90AC0EEDE079FB4FE4E4B
+
+There was one shared party, with five player perspectives, not five
+independent campaigns. Their behavior was comparatively cautious and
+cooperative. Distinct role prompts did not make them human players or
+guarantee exhaustive adversarial coverage.
+
+WHAT HAPPENED
+1. All five withdrew from the raised-club confrontation. The earlier
+   successful Hidden escape was retained. Nobody was forced into a fight.
+2. The visible graves, missing spaces, tools, tracks, and the giant's
+   gestures led them to suspect theft and follow the trail to the pine camp.
+3. They approached openly, questioned Hrodulf, and bought release of the
+   three Anvils for 100 from the known 120 company coins.
+4. They told the captives about their dead comrades. Runa's testimony
+   established the night raid and her direct knowledge of the sacks.
+5. They reunited Sela and her boy at the farm and inspected the field.
+6. A proposed wait until dusk was abandoned after the GM gave the printed
+   warning that the packing crew could leave. They chose to return to camp.
+   They did NOT actually observe the dusk route.
+7. Sela's eyewitness information and Hrodulf's admission developed their
+   theft theory. They obtained supervised inspection of the stock record.
+8. Conrad, the profit-minded PC, and Midora offered a combined 500 from
+   future completion pay for the relics. No imaginary current cash was added.
+9. The printed Hard Guile(-4) check reached the PC-data limit below.
+10. Under an explicitly hypothetical FAILURE continuation, they returned
+    with Torsten to ask Proventus for official help, reported honestly,
+    and received a limited escort through live GM adjudication.
+11. Hrodulf's crew was allowed to depart during the hours spent travelling.
+    The escorted party encountered them on the trade route rather than
+    finding the camp frozen in time.
+12. Hrodulf voluntarily cooperated with the official inquiry. Guards
+    secured the two sacks; cash, pick, and chest did not become party loot.
+13. The party requested supervised return, carried the two sacks back,
+    left them outside the ring, and stepped away. The printed full
+    restoration scene followed.
+14. They helped Torsten recover the three dead Anvils, showed Sela the safe
+    crop, and reported the exposed pit instead of silently erasing it.
+15. They returned for completion pay. Conrad explicitly chose to give his
+    whole 200 share to Torsten; an additional trip/delivery was resolved
+    only after that declaration. Midora reserved 20 but did not deliver it.
+
+PRIMARY-RUN CHECK THAT REMAINS UNRESOLVED
+The precommitted first d20 result was 3. The check is Hard Guile(-4), using
+Conrad's OWN stat:
+- Guile8 or higher: success.
+- Guile7: equality / complication.
+- Guile6 or lower: failure.
+No PC Guile was safely attributable to Conrad in the transcript. Rechecking
+ambiguous roll utterances did not turn them into a character sheet.
+A user question was sent; no answer arrived before the test concluded.
+The seed die sequence and first result are retained in the full log.
+
+The test did not invent Guile16, grant an automatic success, secretly
+choose a failure, or apply the conditional ending to campaign canon.
+Actual sheets are table inputs. Their absence limits this simulation; it
+does not by itself establish a missing module rule.
+
+WHAT THE RUNSHEET SUPPORTED
+Source: HTML #pickup, line26:
+"Every essential clue below has its own visible spoken beat."
+The players developed their burial/theft theory from observable clues.
+The GM did not tell them to return the relics as their required solution.
+
+Source: HTML #restoration, line34:
+"The guardian recognizes its actual grave goods without a persuasion roll."
+Returning both sacks, leaving space, and standing back activated the
+existing restoration outcome. No new giant language, farming contract,
+translator, blessing, or extra guardian was needed.
+
+Source: HTML #report, line34:
+"Returning for official help is a valid player solution, not an adventure
+failure or an order to replay the camp."
+This supported the unexpected return as a valid direction rather than a
+reason to end the test or force combat.
+
+Source: same section:
+"Guard numbers, departure time, an escort order, and a medical service
+have not been established. Set and state any such commitment at the table
+before advancing time or relying on it; record the new decision."
+Accordingly, the official-help route below is compatible GM improvisation,
+not a claim that those exact events were already scripted.
+
+LIVE GM RULINGS — NOT PREWRITTEN OUTCOMES
+The run required these new decisions:
+- An optional labor exchange: packing two loads for the prisoners'
+  release. Offered, not accepted; no guaranteed unlimited giant labor.
+- Permission to inspect the stock record under supervision.
+- Torsten volunteering to accompany the report.
+- Proventus providing two guards for a limited recovery/inquiry, and
+  separately arranging assessment/transport for Eydis.
+- The robbers leaving during the travel interval, the meeting on the
+  trade route, and a stated encounter distance.
+- Hrodulf choosing voluntary inspection/cooperation with the guards.
+- Splitting the escort between official inquiry and witnessed restitution.
+- Physical staging for reaching/carrying the three mercenary bodies and
+  resolving later declared travel/delivery.
+
+None required opening another campaign reference. However, they DID require
+GM decisions beyond literal prewritten dialogue. Under a strict "only
+prewritten outcomes, zero new adjudication" interpretation, this route
+would stop at the official-help request. Under the user's clarified
+standard of a well-supported improvised ending, this is a supported route.
+Its successful outcome depends especially on the voluntary NPC choices.
+It does not prove every official response, pursuit, or resistance outcome.
+
+The guard count is not a promise of automatic victory. No guard combat
+stats are supplied in the HTML. No guard fought in this run. A combat
+involving those improvised guards cannot be certified from this test.
+
+GM DELIVERY ERRORS — DO NOT MISLABEL AS MISSING PREPARATION
+1. I briefly called the camp loads "burial loads" before their origin was
+   established. The next message corrected that shorthand. It was not a
+   confession from Hrodulf and should not be used as proof.
+2. Torsten's purse reaction was delayed after the party disclosed spending
+   the Anvil coins. The source already supplies that reaction. It should
+   have fired at the disclosure, not several rounds afterward.
+3. I said Torsten identified the three bodies without speaking their
+   names. Two agents accurately said they still lacked those names.
+   A final explicit clarification supplied Bersi, Hakon, and Leif.
+   This is exactly why "the NPC tells you" is not equivalent to giving
+   the table the actual information.
+4. The initial 100-gold ransom is a prepared price; its spoken presentation
+   was live delivery. It was not a second cash pool or additional loot.
+
+GM-SUPPLIED RESOLUTIONS THAT WERE APPROPRIATE
+Players noted that the GM confirmed the lasting end of the giant's
+searches and harvest safety. That is the printed consequence of completed
+restoration, not a deduction stolen from the players. They had already
+chosen to test the field and watch the giant.
+Similarly, guards' commitments and Hrodulf's decisions are NPC/world
+adjudication. They must not be confused with the players' earlier inference.
+
+FINAL STATE — CONDITIONAL BRANCH ONLY
+- Three living Anvils rescued; three dead recovered to the farmhouse.
+- Sela and both sons reunited, harvesting safe standing crop.
+- Both stolen sacks returned; guardian alive at the restored graves.
+- Other giant departed with the western herd; no reinforcement invented.
+- Hrodulf cooperating with inquiry; no completed trial or conviction.
+- Robber cash/pick/chest not awarded to the PCs.
+- Eydis still injured; transport/treatment request not resolved as a cure.
+- Pit exposed and warned about. Filling was proposed but not completed.
+- Four ammunition pieces in pit, two on approach: all six unrecovered.
+- Borrowed marked cloaks returned for the Anvils; no duplicated sale loot.
+- 100 company coins spent on ransom; remaining20 returned.
+- 200 completion gold and one AP earned per PC once. Advance200 was
+  already paid last session. No second advance or extra AP.
+- Conrad's full200 completion share delivered to Torsten after his
+  explicit final-action declaration. It was voluntary, not a forced fine.
+- Midora's20 reserved but delivery unresolved.
+- Failed hypothetical500 purchase created no payment obligation.
+- No new main-party location, Thalmor clearance, or world-state reset.
+
+OTHER OBSERVATION — PRESENTATION, NOT A PLAYTHROUGH BLOCKER
+HTML #reference, line34 contains a malformed source quotation rendered as
+a blue read-aloud with speaker "HP:" and the Dwarven War-Pick description.
+That is a renderer/classification defect inside the verification appendix,
+not an actual character's speech. It was not used during this route.
+No HTML correction was authorized or applied in this review turn.
+
+COVERAGE AND LIMITS
+EXERCISED: withdrawal; physical clues; camp approach; full prisoner ransom;
+captivity testimony; family reunion; field inspection; time-pressure
+warning; documentary evidence; negotiation proposal; hypothetical failed
+negotiation; official-help request; mobile robbers; voluntary recovery;
+full restitution; harvesting; honest partial and completed reports;
+payment; leftover traps/property; survivor/dead state distinctions.
+
+NOT EXERCISED: actual resolution of the initial PC roll; combat; stealth
+rescue/theft; hostile pursuit; guard combat; guardian death; partial
+restitution; bargaining success/equality/natural20; dishonest report;
+partial ending as the final outcome; three full days of physical harvest.
+No combat/FP balance or all-endings certification is made.
+
+NEXT USE
+The completed peaceful line has no demonstrated investigation dead end.
+Use actual player sheets and positions at the table. The official-help
+section supports improvisation but does not prescribe one inevitable
+surrender. Retain real time, goods, witnesses, and NPC choices.
+
+The full companion log contains every GM message and agent response,
+including conditional labels, live decisions, and delivery corrections.
+No simulated action has been entered as actual campaign history.
+

@@ -1,0 +1,132 @@
+WHAT THE GIANTS GUARD -- CONTINUATION REVIEW
+26 October 2026 / five players
+
+SCOPE
+New standalone continuation, thirteen sections00-12. Original RTF, old source,
+old HTML and compatibility HTML preserved by hash checks in the builder.
+This is a textual route review plus browser regression, not simulated player
+decisions or a claim the episode has already been played.
+
+SPOKEN-LAYER / STORY ROUTE WALK
+
+1. They stand down without asking questions.
+01 stopping the display + withdrawing produces the boundary response.
+02 gives bones, remaining goods, robbed spaces, broken spade, path/smoke in
+separate blue beats. No roll or optional question gates those observations.
+04 presents restrained Anvils and matching grave goods before player pause.
+
+2. They retreat without investigating the ring.
+01 requires actual withdrawal, then03. At farm/river they observe smoke;
+the river path reaches the camp's south edge. No retroactive claim that they
+learned the burial evidence. At06 the readable stock note explicitly names
+the graves, so the investigation can still be completed from that route.
+
+3. They repeat pictures, or propose farming again.
+02 preserves recognition of the original drawing, without granting language.
+No roll makes the giant understand agriculture or a rewritten religion.
+Physical grave/object gestures can obtain observable responses.
+
+4. They choose the giant fight.
+01 prints its actual full card, action economy, villain timing, transformation,
+downed procedure, retreat, and existing five-player numbers. Death gives no
+robber loot.02/04 remain available;11 supports giant-only field completion.
+
+5. They use the trap.
+01 preserves actual distant placement/resources. Pit fall/climb/rope have
+declared local procedures. Already accepted Rune triggers remain accepted;
+the spell's6shock/6FP reference is included. No retroactive recasting cost.
+Trapping alone is not invented three-day safety;09 evaluates an actual plan.
+
+6. They sneak, are detected, or fail a roll.
+04 supplies lookout/guard/carrier/sorter routine and fixed geometry.
+05 only contests watched movement; actual discovery produces a spoken demand,
+with social response/withdrawal/combat still possible. No automatic execution.
+Accessible notes/objects remain readable after an access setback.
+
+7. They contact/rescue survivors.
+05 has recognition, requests, bad-news reaction, release/rearm/support costs,
+and actual exit. Three dead remain dead; three proposed captive identities
+are not doubled at the hut. Rescue does not automatically transfer bags/coin.
+
+8. They show company belongings or their purse theft is discovered.
+05 recognition requires visible property. Hidden purses are not automatically
+known. An actual ownership request can be met, refused, bargained over, or
+evaded. It does not automatically turn survivors hostile or void field pay.
+
+9. They negotiate and never fight.
+07 provides offers for goods, release, complicity and departure; leverage
+and success/equality/failure/catastrophe results are defined. A failed check
+does not itself roll initiative. Actual whole-haul surrender is respected;
+cash/pick transfer only if actually included in the achieved terms.
+
+10. They accept Hrodulf's share or buy only the prisoners.
+07/06 identify exact objects, not a fictitious cash reward.09 distinguishes
+partial restitution, field threat, people rescued, and actual acquired cash.
+11 supports a partial report or completion by a separate actual field solution.
+
+11. Camp combat with fewer guards / armed allies / casualties.
+08 retains the actual roster; no replaced guards. At most two released,
+rearmed, invited combat allies. Offer66HP, two-or-fewer-crew retreat, local
+terrain and downed handling printed. Captive and aftermath readings carry
+alive/conscious/free/present conditions. No fight-ending auto-heal.
+
+12. They lose, retreat, or surrender.
+08 resolves actual movement/death deadlines/restraint actions. Captured
+weapons go to the existing rack only when collected; breakout uses actual
+watchers/ropes. No new rescuing NPC, automatic escape, or completion award.
+03 recovery exists, preserving resources and dead actors.
+
+13. They restore the goods with guardian alive.
+09 requires actual possession/return of both stolen sacks. The giant handles
+objects and closes burials in the blue text; that ends the searches.10 shows
+safe cutting, then11 pays only the balance. Returned relics are not sold too.
+
+14. They kill it, keep goods, relocate it, or leave things unresolved.
+09 separates these actual states.10 has separate living-at-stones,
+relocated/alternative, killed, and unsafe outcomes. No relocated giant is
+narrated sitting at the stones.11 preserves completed field pay even with
+missing men or a camp setback; incomplete access defers balance.
+
+15. Reward accounting and close.
+11:200 advance already paid +200 balance +800 share of4,000 =1200 episode
+total. Tonight's new cash1000 each on full recovery, not a second advance.
+Purse300 is inside4,000, relic quotation is not cash, personal Anvil120 is
+outside the reward budget, one AP once for this adventure across both nights.
+Written completed/unfinished closes and final player actions both present.
+
+WORLD / CHARACTER CHECKS
+Human grave robbers and existing Solitude buyers remain local actors.
+Route-account staging reflects existing Falkreath disruption without a new
+faction link, arrest, customs law, or precise unverified main-party timeline.
+Whiterun clearance does not clear Thalmor interest. No patrol added.
+Second giant preserved as western departing herd giant, not a surprise boss.
+Sela's family locations and Anvil identity allocation are labelled new prep.
+No body is granted Speak with Dead, living memories, or the ally stat block.
+
+CORRECTIONS FOUND DURING BUILD REVIEW
+Kept a previously allowed Rune trigger instead of invalidating the trap.
+Included Spell list's actual non-boss clarification and labelled reduced
+guardian Fear/Calm effects as new local adjudication.
+Moved casualty/presence requirements ahead of survivor read-alouds.
+Added a separate field ending for relocation/other demonstrated arrangements.
+Kept spell cards at combat/scouting use points, rather than external links.
+
+BROWSER VERIFICATION
+Run test_giants_continuation.cjs against the built HTML in isolated Edge:
+- thirteen sections, valid anchors, no external runtime assets;
+- required blue-layer facts present and outside collapsed panels;
+- no GM/CUE/RULE labels leaked into spoken blocks;
+- desktop1440x1000 and mobile390x844: no horizontal overflow;
+- phase overflow and DR transition,66HP offer, five-turn counter carry;
+- reload persistence, reset cancellation, export/import round trip;
+- own-stat difficulty/advantage, natural1/20 interpretation;
+- handout copy/fallback, blocked-storage warning, no browser errors.
+Screenshots visually inspected for blue/read/STOP/GM hierarchy and mobile wrap.
+
+REMAINING HONEST LIMITS
+Real player HP/FP, precise unsaved token positions, chosen perks, current spell
+durations and inventory remain their actual sheets/table state. The source
+does not invent replacements for those records. The known successful Hidden
+reaction is preserved and not rerolled.
+New preparation is GM-editable. Browser tests validate the document and tools,
+not every possible unanticipated player plan. No commit or push performed.

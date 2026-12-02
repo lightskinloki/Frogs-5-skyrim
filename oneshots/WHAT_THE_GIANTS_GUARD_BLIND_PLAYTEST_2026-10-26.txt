@@ -1,0 +1,180 @@
+WHAT THE GIANTS GUARD -- BLIND ADVERSARIAL PLAYTEST
+26 October 2026
+==================================================
+
+VERDICT: VALID EMERGENT SOLUTION; PREP GAPS IDENTIFIED.
+GM calibration after the test: returning for official assistance is good
+play, not an adventure failure. The artificial HTML-only constraint stopped
+the simulation where a human GM would improvise. The useful question is
+whether the sheet supplies intent, facts, and authority for that response.
+The remainder records the original, pre-repair artifact and findings.
+This was not a completed end-to-end playthrough or combat certification.
+
+TEST CONDITIONS
+Five separate player agents, fresh contexts, with different priorities:
+practical, suspicious, opportunistic, empathetic, inventive.
+Their only campaign reference was the recovered live transcript:
+oneshots/recordings/2026-10-12-oneshot-recovered/full_live_transcript.txt.
+All five confirmed reading it completely and opening no module, runsheet,
+or planning material. Two explicitly confirmed all 521 entries.
+
+GM fiction/rules came only from the ACTUAL continuation HTML, not its
+editable source, original module, rules compendium, or prior planning.
+Operating instructions were read, but not used to supplement game rulings.
+
+HTML SHA256 before and after:
+52189EB48637C5B9CB2DB35AF5FA21E0CCF8DCDD58FF72346EEB26911BD352D3
+Size: 154277 bytes. No runsheet edits during this test.
+No commit or push.
+
+Sixteen decision rounds. Five player responses per round. Player proposals
+were collected and conflicting proposals returned to the group.
+The log summarizes GM deliveries/player rounds and quotes key responses.
+A seeded d20 sequence was prepared before any checks; none was consumed.
+No invented player stats, inventory, guard reinforcements, or NPC decision
+was used to make the test succeed.
+
+WHAT ACTUALLY HAPPENED
+1. All five withdrew and stopped the corpse demonstration. The guardian
+   held the boundary; no fight or speech check was forced.
+2. Given the printed burial observations, players inferred grave theft
+   themselves and followed the prints/smoke.
+3. They observed the camp, counted five armed people, recognized the
+   captive Anvils, and chose an open approach.
+4. They negotiated the printed 100-total prisoner release. An attempted
+   100 offer including the grave goods did not acquire those goods.
+5. Personal gold balances were unknown. The HTML explicitly records the
+   six stolen 20-septim purses, so the group chose to spend 100 from that
+   actual 120. Twenty remained.
+6. All three captives were released with their weapons. Eydis was helped
+   to the farmhouse. The party did not take relics, chest coin, or pick.
+7. The group checked the hut, heard Sela's eyewitness account, and escorted
+   her and her son home. They did not claim the field was safe.
+8. After learning the three-day harvest requirement, all five chose to
+   take the survivors to Proventus and request support recovering the
+   relics. They did not promise to fight five armed robbers unaided.
+9. They reported the three deaths, three rescues, ransom expenditure,
+   looter location, grave goods, and unresolved field honestly.
+10. All five requested guards/backing; several requested medical aid.
+    The sheet supplied deferred payment, but no answer to those requests.
+    Three explicitly would not commit without the answer. Two were
+    willing to return/negotiate, but still wanted an answer before choosing
+    an approach or committing to force. No group return was resolved.
+
+EMERGENT BRANCH -- RETURNING FOR STEWARD SUPPORT
+Source: continuation HTML #report (physical file line 34).
+Exact existing response:
+"The balance waits until she can work. Are you going back?"
+The GM note adds:
+"A new crew can be hired later; no mandatory ongoing reputation/debt game."
+
+Neither supplies approval, refusal, limits, timing, available guards,
+legal backing, or medical support for the party's actual request.
+
+Player evidence:
+Suspicious player: "The pending answer prevents me committing to go back."
+Inventive player: "Either a concrete offer or a refusal would have let me
+choose between returning with support and reconsidering what we could
+attempt ourselves."
+Empathetic player: "Support would let me consider approaching Hrodulf
+again; a refusal would force me to weigh another approach against returning
+without help."
+
+This is not players failing to understand the clues. All five independently
+identified restitution as their working solution. They wanted a practical
+answer about attempting it. The missing answer cannot be replaced by a
+payment reminder, invented refusal, or compulsory return to the camp.
+
+Needed: a complete response/procedure for requesting official assistance,
+including what can actually be offered and what happens next. The design
+may legitimately offer help OR refuse it; the current sheet decides neither.
+Any medical-aid request also needs a bounded answer without inventing a
+new healer, cost, spell, or delay at the table.
+
+OTHER LIVE FINDINGS
+A. Prisoner price is not in the spoken layer.
+Source: #bargain, line34:
+"His initial prisoner release price if separately asked: 100 TOTAL for the
+three, with their own weapons"
+The blue acceptance says "Pay it here" without the price.
+I paraphrased the existing GM fact to tell players the offer.
+This did NOT need an outside reference, but DID need GM wording beyond
+the read-alouds. It fails the stricter read-aloud-only delivery requirement.
+
+B. Negotiated release conflicts with captive introduction.
+Source: #rescue, line34:
+"The standing man shifts his bound wrists against the rope."
+"They caught us after we split up. We surrendered. They've had us carrying
+those sacks ever since. Cut this, please."
+When introduced after the paid release, they are already free.
+I read the existing staging and then explicitly corrected the bonds and
+cutting request. That correction was a GM handling error too: I should
+not have read incompatible staging verbatim. The underlying sheet issue
+is the absence of a ready freed-state version for this supported route.
+This was recoverable; it did not block the rescue.
+
+C. Natural witness follow-up has no fuller account.
+The players asked why/how the Anvils split and what they saw taken from
+the graves. The supplied account ends at caught-after-splitting,
+surrendered, made-to-carry-sacks. I gave no invented motive, eyewitness
+digging scene, or additional chronology.
+The core solution remained inferable, but this investigation branch
+cannot supply those ordinary follow-up answers from the sheet.
+
+D. Physical questions outrun the mapped detail.
+The inventive player asked whether turf could be replaced without
+approaching the giant. The HTML supplies turf beside cuts and guardian
+between party/openings, but no measured positions to settle that reach.
+Players also asked about prisoner-rope attachment/slack and whether the
+giant crosses one existing track or fresh parts of the field.
+No precise rope layout or crop/search-route map is supplied.
+I stated those limits, not invented measurements. These were not the
+ultimate blocker, but matter for stealth and alternative harvest plans.
+
+E. Investigation-report dialogue presumes papers.
+Source: #report, line34:
+"Leave the papers with me. Where were the goods, and who was guarding them?"
+Its trigger includes requesting investigation, not just producing records.
+These players requested help/investigation but never obtained the papers.
+I did NOT pretend they had them or read that handover as occurring.
+The branch needs an evidence-in-hand condition or a no-papers version.
+
+WHAT WORKED IN THIS RUN
+- De-escalation without erasing previous actions.
+- Essential burial/camp clues reached players without question gates.
+- Players reached the restitution theory without NPC auto-solving.
+- Reconnaissance and open negotiation did not auto-trigger combat.
+- Prisoner-only rescue remained separate from solving the harvest.
+- Leaving the robber money behind did not produce an invented cash reward.
+- Family locations and Eydis's injury remained relevant.
+- Honest partial reporting did not falsely complete the job.
+- No automatic punishment for using the purse money; after disclosure
+  Torsten's printed request was delivered. All offered the remaining20,
+  with no invented repayment funds or completed settlement.
+
+LIMITS / NOT TESTED
+Starting PC positions, sheets, and personal balances are not recoverable
+from these inputs. The HTML explicitly delegates them to retained sheets
+and actual players. That is a fixture limitation, not proof the adventure
+must reproduce every character sheet.
+Accordingly, this run does NOT certify combat balance, ability costs,
+movement under initiative, pit/rune interactions, stealth contests,
+Hrodulf's low-HP offer, full restitution, final payment, or full-success
+ending. Those were not reached. Static checks from earlier work do not
+substitute for playing them.
+
+The five agents are not five independent human minds. They shared a model
+family and became fairly cautious/cooperative despite differing priorities.
+This is one blind group playtest, not five independent full campaigns.
+
+No active runsheet, module, narrative, or canon was changed.
+Companion file: WHAT_THE_GIANTS_GUARD_BLIND_PLAYTEST_LOG_2026-10-26.txt
+
+FOLLOW-UP REPAIRS (26 OCTOBER, AFTER THIS RECORDED TEST)
+The continuation now supplies steward improv anchors, the spoken ransom
+price, state-correct captive dialogue, fuller source-backed testimony,
+ring dimensions, rope layout and visible crop/search guidance, and a
+papers-only handover condition. New staging is labelled preparation.
+The original test's hash/observations above remain historical evidence;
+they do not describe the rebuilt artifact. Browser regression checks are
+not a second blind playthrough. No combat result is newly claimed.

@@ -4,14 +4,14 @@ Legendary Difficulty — BASELINE RULES (no longer an optional module)
 This document's rules ARE the standard rules of this campaign ("Toryggs legacy uses this"). As of the July 2026 rules consolidation:
 - The Critical rule (x2 on a Natural 1), Villain Actions, and Phase Bars are all stated in the baseline docs (Reference tables / players guide) — the versions here are the same rules, kept for the worked examples.
 - THE HP MULTIPLIERS IN SECTION 3 ARE ALREADY BAKED INTO the Scaled Monster Statistics table in GM Guide/Reference tables. NEVER apply them a second time on top of that table. Section 3 remains only as the record of how those HP values were derived.
-- The FORMULA OF PAIN below is the system-wide authority on damage stacking: add all flats first, then MULTIPLY all multipliers together (they never add). The worked examples in this file are the canonical reference whenever stacking is in doubt.
+- The FORMULA OF PAIN below is the system-wide authority on damage stacking: add all flats first, then ADD the multipliers together into one Total Multiplier (THE ADDITIVE MULTIPLIER LAW). Multipliers never multiply each other and never chain; a x2 on top of a x2 is a x3. The worked examples in this file are the canonical reference whenever stacking is in doubt.
 - The "x2 Damage" items in the examples (Titan Gloves) are unique GM-granted artifacts, not commissionable enchantments.
 
 1. The Core Rule: Lethal Criticals
 
 In this mode, a Critical Success is not merely a hit with a bonus; it is a devastation.
 
-The Rule: On a Natural 1, calculate your total damage (Weapon + Perks + FP spend + Magic), then multiply the final result by 2.
+The Rule: On a Natural 1, calculate your total damage (Weapon + Perks + FP spend + Magic), then apply a x2 Critical multiplier. A crit is ONE x2 multiplier — if other multipliers are also active they add together into a single Total Multiplier (Step 2), they never compound.
 
 2. The Formula of Pain: Calculating Damage
 
@@ -22,9 +22,11 @@ Add up all flat numbers first.
 (Weapon Damage + Perks + Power Attack Cost + Magic Buffs) = Base Hit
 
 Step 2: The Multipliers
-Multiply your Base Hit by any active multipliers. If you have more than one (e.g., a Magic Item that doubles damage and a Critical Hit), multiply them together.
+Add the active multipliers together into ONE Total Multiplier, then apply it once. A Critical Hit is a x2 multiplier; each multiplier past the first adds only its own step (its multiple minus 1). Multipliers never multiply each other — applying a multiplier to an already-multiplied total is the exponential error this law exists to prevent.
 
-Base Hit x [Item Multiplier] x [Crit Multiplier] = Total Damage
+Total Multiplier = 1 + the step of each active multiplier. x2 + x2 = x3. x3 + x2 = x4.
+
+Base Hit x [Total Multiplier] = Total Damage
 
 Example: The "Nova Strike"
 
@@ -34,7 +36,9 @@ Magic Item: x2 Damage
 
 Critical Hit: x2 Damage
 
-Calculation: 16 x 2 x 2 = 64 Total Damage.
+Total Multiplier: x2 + x2 = x3
+
+Calculation: 16 x 3 = 48 Total Damage. (Not 64 — the two x2s add into a x3; they never multiply into a x4.)
 
 Scenario A: The Assassin's Burst (Sneak Attack + Crit)
 
@@ -57,13 +61,15 @@ Sneak Attack Perk: x3 Multiplier
 
 Critical Hit: x2 Multiplier
 
-Calculation: 11 (Base) x 3 (Sneak) x 2 (Crit) = 66 Damage
+Total Multiplier: x3 adds +2, x2 adds +1 -> x4
+
+Calculation: 11 (Base) x 4 (Total Multiplier) = 44 Damage
 
 Step 3: The Result
 
 The target is a Draugr Deathlord (DR 6).
 
-66 - 6 = 60 HP Lost.
+44 - 6 = 38 HP Lost.
 
 Scenario B: The Spellblade (Mixed Damage + Weakness)
 
@@ -125,15 +131,15 @@ Adjusted Base Hit: 14 + 4 = 18 Base Damage
 Step 3: Apply Global Multipliers
 Now apply your Gloves and Crit to the Adjusted Base.
 
-Multipliers: x2 (Gloves) and x2 (Crit).
+Multipliers: x2 (Gloves) and x2 (Crit) -> Total Multiplier x3.
 
-Calculation: 18 (Adjusted Base) x 2 x 2 = 72 Total Damage.
+Calculation: 18 (Adjusted Base) x 3 = 54 Total Damage.
 
 Step 4: The Result
 
 The Dryad has Barkskin (DR 3).
 
-72 - 3 = 69 HP Lost.
+54 - 3 = 51 HP Lost.
 
 Scenario D: The Twin-Blade (Multi-Hit Attacks)
 

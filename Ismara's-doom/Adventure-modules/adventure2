@@ -73,8 +73,8 @@ NPC              | Voice                              | Opening Line
 Ismara           | Silent. Writes three words. Precise.| "West." (written,
                  |                                      | already delivered)
 Bjorn            | Warm, unhurried, pragmatic storyteller.
-Bersi            | Exhausted, quietly hoping someone will tell him
-                 | something he can act on.
+Bersi            | Relieved, upbeat, and hopeful. Bjorn is an old friend,
+                 | and Bersi believes the heroes can help Erik recover.
 Idgrod Ravencroft| Oblique, patient, speaks in half-omens she can't fully
                  | resolve herself.
 The Village      | Collective — no single named spokesperson.
@@ -370,15 +370,16 @@ if you weren't looking — a low house, a fenced yard, smoke from the
 chimney still going. In the yard, a boy stands facing the fence, one
 hand resting on the top rail like he stopped mid-reach. He hasn't moved
 in what looks like a long time.
-A man comes out of the house before you've stopped the cart. He's
-already moving toward you, and there's something in the way he's
-walking — too fast for approaching strangers, too controlled for
-panic."
+A man comes out of the house before you've stopped the cart. He crosses
+the yard quickly, smiling as he sees Bjorn and the Frostmere heroes with
+him."
 
 Bersi's Dialogue
-He knows who they are — "the Frostmere heroes" — word travels fast down
-a road this quiet. He trusts them because of that reputation, not
-because he has any reason to.
+He recognizes them as the Frostmere heroes. Bjorn is an old friend, and
+he has arrived with them. Bersi receives them with relief and confidence:
+the experts are here, and Erik will recover. He is already looking
+forward to telling his son about the heroes and spending more time with
+him while he heals.
 Opening: "You're them, aren't you. The ones from Winterhold." He
 doesn't wait for confirmation. "My boy's been standing in that yard for
 a few days now. I've tried moving him. Tried everything. He doesn't fall
@@ -387,13 +388,12 @@ If asked what happened: "Nothing happened. That's the thing. He was
 helping me mend the fence and then he wasn't helping anymore. Just
 standing. Looking at nothing." A beat. "You fixed whatever was wrong at
 Winterhold. Can you fix this?"
-If they don't know how to answer honestly: let the silence sit. Bersi
-will fill it himself, badly: "That's — right. Of course. You'd need to
-look at him first." He is asking them to be capable of something they
-aren't sure they can do, and he doesn't know he's asking a group that
-is, at minimum, complicit in why this is happening to his son. He does
-not rage. He's past that — he's been standing with this for days
-already.
+If they don't know how to answer honestly, let the silence sit. Bersi
+takes it as the obvious next step: "That's — right. Of course. You'd
+need to look at him first." His confidence is sincere. He believes the
+experts have arrived and expects Erik to recover. Let that trust sharpen
+the contrast with the party's lies to the people of Skyrim; leave the
+players' response to them.
 If Ismara is present and asked about Erik directly: "His position is
 necessary." She does not apologize.
 GM note: this is the one node the party can directly compare against a
@@ -466,57 +466,231 @@ Anything else the party tries: it succeeds at doing what it sets out to
 do and still doesn't reach him. Whatever is holding him is deeper than
 anything reachable from outside.
 
-SECTION 3B — THE ACTUAL FIGHT: A SPECIMEN, ALREADY BEING WATCHED
-Ismara's nodes are a ward, not a wound — the network she's building is
-what she believes stands between the world and everything Alduin's
-return is only one symptom of (Overview:71; dev-recordsV1:1037). This
-is the first proof that the danger she's guarding against is real and
-already active, in miniature: something already circling Erik before
-the party ever arrived, for reasons that have nothing to do with her.
+SECTION 3B — THE CULT'S FIELD TRIAL
+What's actually happening (GM only):
+Bersi's farm supplies food through Bjorn's trade circuit. Antoine's
+Dragon Cult agents selected it as a field-trial site and a route into
+Skyrim's food distribution. They prepared the experiment while the farm
+was abandoned. Bersi's family returned after the party reported success
+at Frostmere.
 
-What's actually happening (GM only): Antoine, well before his Bleak
-Falls/Forelhost operations (factions/dragon cult), is testing an early
-prototype of what will become his "Breakers" (GM Guide/False Draugr
-Reference) — cruder, weaker, same design principle: alchemical
-constructs built to look like Draugr, animated by chemistry, not
-death-energy. A frozen, permanently-marked subject is exactly the kind
-of specimen his research can't pass up. He is watching from the
-treeline and withdraws if approached directly — a long-fuse thread,
-not owed a payoff tonight.
+The operation plans waterborne exposure through the farm's water
+supply. The agents watched the household and sent a false draugr to
+administer the experimental compound directly to Erik, before beginning
+the water phase. Erik was targeted while still an ordinary living
+person. The failed approach interrupted the trial: the water dose
+remains sealed at the observation site.
+
+During the construct's approach, Erik reached the functional-relay stage
+of his transformation. The ward activated and destroyed the construct
+before it reached him. Its remains are away from Erik, at a position
+that must be established deliberately for the continuing technical
+investigation.
+
+The observers remain to investigate the failed infection attempt and
+continue their experiment. They do not yet know Ismara caused Erik's
+condition or understand her network. Ismara did not know Antoine or the
+cult operation was present.
+
+The local mission is to uncover the operation, remove its contamination
+source, secure the water supply, and clear the observers from the farm.
+This protects Bersi's household and the food-distribution route. It does
+not cure Erik.
+
+Evidence can establish that the cult intended to infect Erik. Claiming
+they caused his frozen condition remains a lie the party may choose to
+tell. Bersi's trust comes from their reputation and their report that
+the Frostmere danger was over; no new contract or compulsory obligation
+binds them to him.
+
+The waveform investigation continues across the campaign. This scene
+does not settle the ward's propagation model, maximum range, or the full
+ritual.
+
+THE FIELD — WHAT ISMARA FOUND
+The construct approached from the trees toward the yard. Ismara is
+beside its last few footprints, at the drainage bank. The trail ends at
+the fallen body; it continues neither past the body nor into the yard.
+
+Read Aloud — when someone approaches
+"Ismara has pushed the grass aside around a footprint. Its heel is
+square, with three round depressions across it. A narrow groove runs
+through the sole from heel to toe. The next impressions descend into
+the taller grass along the drainage bank.
+
+She lifts her hand and points along them."
+
+Following the visible prints requires no roll.
+
+THE REMAINS — WHERE THE TRACKS LEAD
+The tracks lead to the collapsed construct in a shallow drainage hollow,
+screened from the yard by its grassy bank. Bersi has been tending Erik
+in the yard; the bank screens the remains from there.
+
+Read Aloud — at the remains
+"A body lies on its side below the grassy bank. Copper plates cover its
+legs and shoulders. One foot is turned upward: a square heel, three
+projecting rivet heads, and a groove running along the sole.
+
+Glass tubing passes beneath its ribs. A cylinder is strapped to its
+forearm, connected to a hollow needle extending past the wrist.
+Flattened grass surrounds the body. Two sets of ordinary bootprints
+descend the bank beside it."
+
+GM-only — discoveries available here:
+- The final prints end beside the body. The ground beneath it carries
+  the impact depression. The observers inspected it where it fell;
+  they did not relocate it.
+- Its feet match the prints, and its forearm carries the injection
+  apparatus.
+- The injection chamber is sealed and still holds its dose. The needle
+  cover remains attached. It never administered the compound.
+- Magical examination can compare the residue on the frame with Erik's
+  marking. Describe matching blue-white magical signatures. Identifying
+  the match is available on examination with suitable magical perception
+  or a Standard Magic check. A failed check leaves the physical evidence
+  and observer records available. Do not assume Woodland Sight was
+  granted.
+- Record any distance the players measure. This establishes a known
+  affected position, not maximum range. Frequency, propagation and the
+  exact failure mechanism remain campaign questions.
+
+THE RETURN TRAIL — SOMEONE INSPECTED IT
+Two sets of ordinary bootprints cross the construct's approach tracks,
+surround its arm and torso, and return to the trees. The observers
+inspected the failure and left the heavy frame where it collapsed.
+
+The party can follow their return trail, watch for someone returning,
+or arrange an ambush at the remains. The corpse alone does not identify
+Antoine, the Dragon Cult or the planned water operation. Ismara does
+not announce the solution.
+
+THE OBSERVATION SITE
+The two human return trails lead to a canvas shelter in the trees. Its
+opening faces the yard through a gap in the branches. A plank table
+holds a notebook, a wrapped supply order and a spare sealed dose
+chamber matching the one on the construct. A wooden case beneath the
+table contains the water-dosing assembly.
 
 Read Aloud
-"A shape by the treeline resolves into a man in a stained coat,
-watching Erik through a spyglass with the unhurried attention of
-someone cataloguing, not threatening. He doesn't run when he's seen.
-He simply steps back into the trees — but what he sent ahead of him is
-already in the yard, and it makes no sound at all."
+"A strip of canvas stretches between two trees. Beneath it, a plank
+rests across a pair of crates. An open notebook lies beside a glass
+cylinder wrapped in cloth. Through the branches beyond the table, you
+can see Erik at the fence.
 
-COMBAT — EARLY BREAKER x2 (Antoine's prototype, pre-Forelhost — scaled
-to Apprentice tier from the full False Draugr Reference)
-HP 40 each | DR 4 | Dmg 6 (Alchemical Blade)
+A wooden case stands beneath the plank. Copper tubing protrudes from
+one end. Two bedrolls lie against the roots."
+
+Searching the shelter yields these documents automatically. Hand over
+the actual text.
+
+SUPPLY ORDER — HANDOUT
+Forelhost field trial — Antoine
+Farm on the westbound merchant circuit. Record collections and
+destinations.
+Direct dose: Erik. Water dose: hold until the direct trial is recorded.
+Retain samples and report carrier failures.
+Return all records to Forelhost.
+
+OBSERVATION LOG — HANDOUT
+Household returned. Merchant collections resume.
+Direct carrier dispatched toward Erik at the fence.
+Erik stopped working. Carrier collapsed in the drainage hollow at the
+same moment. Contact had not occurred.
+Two-person inspection: dose chamber sealed; needle cover attached.
+Frame left at collapse position.
+Water dose remains sealed. Hold pending examination of carrier failure.
+
+CULT INSTRUCTIONS — HANDOUT, FOLDED INSIDE THE ORDER
+Service to Alduin takes precedence over the household. Preserve the
+trial records. Trace the merchant's deliveries before extending
+exposure beyond this farm.
+
+GM-only — evidence and its limits:
+The records provide cult attribution, the Antoine connection, intended
+infection and the distribution motive. The sealed matching apparatus
+corroborates the records physically. Captured observers can corroborate
+what they personally saw; they do not understand Ismara's network or
+know her identity.
+
+The protection evidence is the combination of recorded simultaneous
+collapse, an unused injector, and a magical signature matching Erik.
+Offer the evidence; let the players make the argument. The observers'
+explanation remains uncertainty about their carrier's failure.
+This does not reveal frequency, maximum range or the full ritual.
+
+ACTIVE OPPOSITION
+Two observers are present unless the party has drawn them to the
+remains. One watches the yard; the other works at the table. A loud
+approach lets them see the party coming. One grabs the notebook and
+retreats through the trees while the other overturns a crate across the
+shelter entrance and covers the retreat. They surrender if escape is
+cut off and the party offers terms.
+
+Each observer: Novice TL1, GM Guide/Reference tables.
+HP 20 | DR 2 | Damage 5
+Guile 14 | Agility 12 | Might 10 | Magic 8
+One carries a bow, the other a knife. No extra spells or infection
+attack. Run ordinary FROGS combat and contested actions. The fallen
+construct stays dead.
+
+If the notebook escapes, the supply order, cult instructions and
+matching equipment remain. If the party waits at the body, one
+observer returns to inspect it; that gives them a witness and a route
+back to the shelter.
+
+THE WATER — CURRENT STATE
+The trial has not yet dosed the water. The agents held the water phase
+after the direct carrier failed. The sealed assembly in the case was
+intended for installation at the farm's water supply; it has not been
+installed. Bersi and the party have not acquired an infection from this
+operation. The frame's animation fluid and the experimental infection
+dose are separate materials.
+
+The party can verify the current state by finding the sealed water-dose
+vessel, matching it to the hold instruction, and inspecting the farm's
+water supply for installed tubing or a dosing vessel. Those core
+observations require no roll when they examine the relevant objects.
+
+THE LOCAL SOLUTION
+1. Capture, drive off or otherwise remove the observers.
+2. Secure the sealed doses and dosing assembly. Keep the infection
+   vessels closed; take them as evidence or leave them sealed in the
+   case under guard.
+3. Inspect the water supply and its access, and show Bersi where the
+   agents intended to install the apparatus.
+4. Warn Bersi and Bjorn about the attempted infection and distribution
+   plan.
+
+This prevents the water trial and protects the household and trade
+route. It does not cure Erik. The existing food gifts are safe from this
+operation because the water phase never began.
+
+ENDING STATES
+Observers removed but equipment left accessible: the threat is
+interrupted rather than secured.
+Bersi warned and water supply isolated but observers left: exposure is
+prevented while the cult retains its records and ability to return.
+Party simply leaves: the observers proceed with the water phase after
+the cart departs. Flag subsequent farm shipments as at risk rather than
+inventing an immediate, fully developed plague.
+Observers removed, doses secured and water checked: the local trial is
+prevented. Erik remains frozen. What the party tells Bersi about his
+condition remains their decision.
+
+The return-to-Bersi scene happens after whatever investigation the
+party actually undertakes. His question about Erik remains separate
+from the preventable crime they uncovered.
+
+EARLY BREAKER — PROTOTYPE STAT REFERENCE
+Archive reference for the destroyed construct. Active opposition in
+this scene is the two observers above; do not add a live Breaker.
+HP 40 | DR 4 | Dmg 6 (Alchemical Blade)
 Might 14   Agility 8   Magic 6   Guile 4
-Silent — no moans, no breath, just clicking joints and venting steam.
 Immune: fire, poison, disease, fear. Weak: cold, lightning (x2 damage
 each, and stops its regen). Regens 3 HP/turn unless it took cold or
 lightning damage since its last turn. Detect Undead/Detect Life both
-return nothing — to magic, it isn't there.
-It goes for Erik specifically — a sample, not a kill — ignoring the
-party unless blocked. The party has to physically get between it and
-him.
-If it ever reaches melee range of Erik before the party gets there:
-the marking on his skin flares blue-white, and the strike never
-lands — it recoils off him a half-second before contact, like it hit
-something the party can't see. Read this plainly, no commentary: the
-ward is real, and it is working. Let the table sit with that.
-Win it: kill it or drive it off before it reaches him. Without cold or
-lightning this is a slow grind (3 HP/turn regen on a 40 HP frame) —
-with either, it drops fast.
-
-If they win: Erik is untouched — whatever holds him in place held
-through the attack. The man in the treeline is already gone. Bersi,
-who never got a clear look at him: "Someone was out there. Watching."
-He doesn't have the words for what that means. Neither does the party,
-yet.
+return nothing.
 
 SECTION 4 — CLIMAX & CONFRONTATION: WHAT DO THEY TELL HIM
 Read Aloud
@@ -526,7 +700,7 @@ attempt stops, he is still standing where he stood when you arrived.
 
 Decision point, no roll on the choice itself. Four shapes:
 - Truth (they know it's a marking, don't know how to stop it): Bersi
-  doesn't rage — "Then when you know — you'll tell me."
+  keeps his faith in them — "Then when you know — you'll tell me."
 - False hope (a specific lie spoken aloud): optional Guile "spot a
   liar" (Reference tables) if you want his belief to hinge on
   something — his resistance is low, he wants to believe it.

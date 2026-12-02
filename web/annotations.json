@@ -281,7 +281,7 @@
    "src": "ismara",
    "type": "drives",
    "dst": "davinia",
-   "why": "EXTENDED SWAP (Ch.23): Davinia gave in - after an aerosolized-Strain gas-cloud infection and the party urging her - and ceded the wheel to halt the disease. Ismara now FRONTS (silver skin, straight hair); Davinia is displaced into her subconscious 'basement', looping the circus / clown's-hand father-memory with Ismara standing in her erased mother's place. In-fiction CDI unchanged; the real cost is the meta 'IRL CDI' (make her rewarding to play). Still Integration Tier 4; the 0.5 cliff (second suppression) remains the in-fiction line."
+   "why": "Ch.23: Davinia ceded the wheel to Ismara to halt the Strain. Ch.30: at Bjorn's request Ismara surfaced a cultivated Davinia, who remains driving during the recorded Ch.31 undercroft encounter. Ismara's cultivation and their private exchange remain GM-only. In-fiction CDI unchanged by the earlier swap; the 0.5 cliff remains a separate concern."
   },
   {
    "src": "ismara",
@@ -375,9 +375,9 @@
   },
   {
    "src": "jasper",
-   "type": "dies-at",
+   "type": "fights-at",
    "dst": "undercroft",
-   "why": "Fire B Scene 11: fights to the end defending the ritual, unlike Gaelen who escapes. One-and-done, contrasted deliberately with Kyboh/the Echo (stolen vs. willing)."
+   "why": "Ch.31: fights to defend the ritual in the undercroft. His fate has not yet been played; do not record the planned death as a completed event."
   },
   {
    "src": "arngeir",
@@ -911,7 +911,7 @@
    "src": "ylva",
    "type": "kindred-rot",
    "dst": "alfonso",
-   "why": "Ch.23: Alfonso-as-a-sword is the ULTIMATE form of the 'hiding behind others' cowardice she despised (he can't fight at all - needs a bearer). The physical kindred-rot (she kept sleeping with him 'mostly') curdles into disgust + an unnamed grief; the kinship doesn't survive it whole."
+   "why": "Ch.23: Alfonso's sword form strained their kinship. Ch.30: Ylva found him in his obsidian skeleton at the dakhma; they reconciled around the wolf and the rot and agreed to hunt together. Ch.31: she stays with Alfonso during Gaelen's confrontation."
   },
   {
    "src": "ylva",
@@ -927,15 +927,15 @@
   },
   {
    "src": "jasper",
-   "type": "served-in-life",
+   "type": "joined-after-rescue",
    "dst": "mythic-dawn",
-   "why": "He was ALREADY a secret Mehrunes Dagon worshipper in LIFE (lone devotee, not a Mythic Dawn org member); gave his flesh willingly because he already served Dagon before dying - not a post-death convert."
+   "why": "Ch.30-31: Jasper's journal records the Dawn rescuing him in Winterhold after the Pale Lady's tomb; Jasper says they saved him and chooses to defend the Dawn. The earlier secret-devotee-in-life plan is superseded."
   },
   {
    "src": "jasper",
    "type": "serves",
    "dst": "gaelen",
-   "why": "Gaelen's lieutenant; DEFENDS the ritual to the end and DIES here (does NOT retreat - one-and-done, unlike Gaelen who escapes). Reveal via Gaelen's monologue ('he gave it to the Dawn')."
+   "why": "Ch.31: Jasper revealed himself and chose to defend Gaelen and the ritual. The fight is in progress; Jasper's fate has not yet been played."
   },
   {
    "src": "jasper",
@@ -957,9 +957,9 @@
   },
   {
    "src": "orion",
-   "type": "carries",
+   "type": "wielded",
    "dst": "rapier",
-   "why": "Ch.24 onward: moved telekinetically, whoever's turn it is - Orion did it for the Grelod kill and currently carries him on the road to Ivarstead. Rotates; Bjorn decides logistics of where he rides in the cart."
+   "why": "Ch.24: Orion wielded Alfonso's rapier for the Grelod kill. On the climb Alfonso acquired an obsidian skeleton body; at the Ch.31 pickup that body has scattered in the Fire Storm and has not yet been re-formed."
   },
   {
    "src": "ylva",
@@ -969,9 +969,9 @@
   },
   {
    "src": "ylva",
-   "type": "will-collide-with",
+   "type": "met",
    "dst": "ismara",
-   "why": "Loaded, unplayed: Ylva is all-in on pursuing 'Davinia' - but Davinia is Ismara now, and the two have never met. Her pursuit walks straight into the silver queen wearing the body she wants."
+   "why": "Earlier planning anticipated their first meeting. Ch.24: Ismara and Ylva did meet, and Ylva transformed at will. Ch.30: Ismara later surfaced Davinia at Bjorn's request."
   },
   {
    "src": "ismara",
@@ -1079,7 +1079,7 @@
    "src": "orion",
    "type": "killed",
    "dst": "grelod",
-   "why": "Ch.24: first kill-by-decision - lashed Alfonso's rapier to an arrow, Saijah fired Alfonso into her heart; flawless unseen extraction. The strike detonated Alfonso's plague through Honorhall (children, Constance, responding guards all infected) - the Honorhall plague seed. The city mourns a monster."
+   "why": "Ch.24: Orion drove Alfonso's rapier through Grelod's heart. The party discussed firing the sword from Saijah's bow but did not do so. Alfonso's plague was seeded at Honorhall; the outbreak was still incubating in the last recorded state."
   },
   {
    "src": "maven",
@@ -1089,9 +1089,9 @@
   },
   {
    "src": "valerius",
-   "type": "will-maim",
+   "type": "maimed",
    "dst": "orion",
-   "why": "Ch.24: Valerius ordered Constance enthralled; Orion DISOBEYED (left her to die with the house). The Ring saw all of it. The pending reckoning: Valerius takes Orion's off-hand below the elbow (off-hand minor actions become major until a prosthesis). Deploy on the road or early at Ivarstead."
+   "why": "The road-camp Reckoning has fired: after Orion disobeyed the order to enthrall Constance, Valerius took Orion's off-hand below the elbow. Off-hand minor actions become major until a prosthesis."
   },
   {
    "src": "valerius",

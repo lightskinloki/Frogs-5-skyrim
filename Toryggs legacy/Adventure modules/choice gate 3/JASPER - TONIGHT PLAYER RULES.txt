@@ -1,0 +1,164 @@
+JASPER AVALON -- TONIGHT'S PLAYER RULES
+30 November 2026. Supersedes older Jasper brief mechanics.
+For Jasper's assistant player. Gaelen and station keepers remain GM-run.
+
+PICKUP -- DO NOT RESET
+Continue your actual HP, FP, potions, durations and spent abilities.
+Original maximum HP: 1,000. Original FP: 30, plus Hollow Heart gains.
+These are starting references, not a refill. Earlier potion stock is not
+confirmed remaining stock. Confirm lodged needles and actual targets.
+
+STATS AND DEFENSE
+Might 4 | Agility 6 | Magic 19 | Guile 12
+Unarmored base DR 0; permanent Magic Resistance adds 1 DR against spells.
+Daedra Flesh active: DR 50 physical / 51 against spells.
+Dragonhide ALSO active: DR 60 physical / 61 against spells, for 3 rounds.
+Confirm what is actually active and how much duration remains.
+Burning Heart: external healing cannot restore Jasper's HP.
+Avoid Death: first time reaching 0 HP, return to 5 HP and stay conscious.
+Once per adventure. If already spent, it does not return. A later 0 is death.
+No additional phase bars, villain actions or Legendary multipliers.
+
+YOUR TURN -- CHOOSE TEMPO ONCE AT ITS START
+Jasper chooses personal Tempo instead of rolling the mountain weather.
+
+IN STEP: 1 Major + 1 Minor. Free.
+QUICKENED: 2 Majors + 2 Minors. Pay 10 irreducible HP.
+UNMOORED: 3 Majors + 3 Minors. Pay 20 irreducible HP.
+          All rolls this turn are Hard (-4 to your own stat).
+FORCED UNMOORING: 4 Majors + 4 Minors. Pay 30 irreducible HP.
+          All rolls this turn are Very Hard (-6 to your own stat).
+          Lose your next Major Action. Following turn capped at Quickened.
+
+Pay before acting. Cost cannot reduce you to 0 or be mitigated.
+Bonus actions, Free actions and Reactions never multiply with Tempo.
+Each Major still launches at most four needles, not four times your Tempo.
+Normal Magic 19; Unmoored Magic 15; Forced Unmooring Magic 13.
+
+HOLLOW HEART -- CHECK EACH ENEMY'S TURN
+Each enemy starting its turn within 15 feet loses 2 FP. Jasper gains the
+FP actually drained, without a cap. An enemy at 0 FP supplies none.
+
+BOUND NEEDLE SWARM
+Summon: Bonus action, 5 FP. Already summoned at the current pickup.
+Volley: ONE Major, up to FOUR needles TOTAL. Allocate targets first.
+Range: 30 feet and line of sight for needle attacks.
+Roll your Magic separately for EACH needle, including current modifiers.
+Each successful needle contributes 8 fire damage and lodges in its target.
+For EACH victim, combine that volley's successful hits; apply its DR ONCE.
+Example: three hits on one victim = 24 fire before one DR subtraction.
+Two hits on A and one on B = 16 against A, 8 against B; DR once per victim.
+A successful needle lodges even if DR absorbs all the fire damage.
+No new per-volley FP cost or upkeep is added after summoning.
+
+CONTROL -- COUNT LODGED NEEDLES PER VICTIM
+You may use lower tiers with a higher needle count.
+
+1 NEEDLE: pull up to 10 feet toward Jasper.
+2 NEEDLES: horizontal pull up to 10 feet in a chosen direction.
+3 NEEDLES: pull up to 10 feet in any direction, including down.
+These BASIC commands cost ONE MINOR, affect ONE victim, and use ONLY
+Jasper's Magic roll. No contested resistance. Failure: no movement/damage.
+Having four or more needles does not make a basic pull contested.
+
+4 NEEDLES: precise limb command, such as opening a hand/dropping an item.
+5 NEEDLES: direct whole-body movement up to 10 feet.
+6+ NEEDLES: compel ONE ordinary weapon attack at a target in actual reach.
+These FINE commands cost ONE MAJOR against ONE victim. Jasper rolls Magic;
+the victim contests with its own Might. Apply each actor's actual modifiers.
+
+FINE-CONTROL CONTEST
+- Jasper fails: no command and no tearing damage.
+- Jasper succeeds, victim fails: command happens.
+- Both succeed: lower d20 wins. Tie goes to the victim.
+- Victim successfully resists a SUCCESSFUL Jasper command: movement/action
+  prevented, but victim takes 8 IRREDUCIBLE tearing damage, once per command.
+- Jasper winning causes the command, not an added eight tearing damage.
+
+Compelled attack: use victim's normal attack roll and ordinary weapon
+damage. No forced spells, FP expenditure, power attacks, automatic crits,
+extra attacks or spending the victim's future actions. Real reach and
+obstructions apply. No pulling through solid walls. Falling uses normal
+falling rules; it is not additional free fire damage.
+
+REMOVE / RECALL
+A victim spends ONE Minor to remove ONE needle. Count drops immediately.
+Jasper's recall is Free: recalled needles leave the victim and stop counting.
+Recall does not deal damage. Lodged needles have no automatic damage tick.
+Track each victim's needle count openly; disclose the ladder before using it.
+
+ABSORPTION AND THE UNMAKING
+Keep these two uses separate:
+1. Atronach Stone: automatic absorption, once per combat.
+2. Master Alteration absorption: Magic success required, once per encounter;
+   regain the absorbed spell's BASE FP cost.
+Apply your current roll penalty when a Magic roll is required.
+
+Successful absorption negates the hostile spell. The Unmaking then:
+- Locks the original caster out of THAT spell for the encounter.
+- Deals fire damage equal to its FP cost to that caster.
+- Staggers that caster: lose its next Major.
+- Gives Jasper ONE zero-FP cast of the stolen spell. It still uses the
+  spell's NORMAL ACTION SLOT. Free FP does not mean a free action.
+- Allows a BONUS needle attack against that caster: ONE needle, separate
+  Magic roll, 30 feet/line of sight, 8 fire, lodges on a successful hit.
+  This is not an additional four-needle volley.
+Do not multiply absorption uses or Bonus attacks through Tempo.
+
+SPELLS -- CURRENT SESSION VALUES
+Roll your own Magic to cast where a casting roll is required; Tempo's
+penalty still applies. Subtract DR from ordinary damage. Necromage adds
+2 harmful damage against undead only. No new remote targeting exceptions.
+
+INCINERATE: Major, 7 FP. One target: 13 fire.
+            Burning 3 at the start of its next three turns.
+LIGHTNING BOLT: Major, 1 FP. 3 shock damage plus 4 FP drain.
+FIREBALL: Major, 4 FP. 10 fire to primary target; 5 to others within
+          20 feet. Burning 1 for three turns.
+FIRE STORM: Major AND Minor, 16 FP. Centered on JASPER; excludes caster.
+            31 fire within 30 feet; 15 in the outer band out to 50 feet.
+            Burning 2 for two rounds. Allies/anchors are not selectively
+            exempt. Last session's remote-center exceptions do not recur.
+ASH SHELL: Major, 4 FP. Victim resists Might with Disadvantage from
+           Stability. Failure: encased two rounds, cannot act, immune to
+           damage. Shell is control, not a way to damage the encased victim.
+ASH RUNE: Major, 10 FP. Place on nearby surface; next enemy approach
+          triggers the same shell/resistance. Confirm placement with GM.
+PARALYZE: Major, 10 FP. Might resistance with Disadvantage. Failure:
+          loses next turn.
+DAEDRA FLESH: Major, 25 FP. Replaces Ebonyflesh; does not layer with it.
+              Grants 25 DR, doubled by Mage Armor to 50; 51 against spells.
+DRAGONHIDE: Major, 25 FP. Additional 10 DR for three rounds.
+            Only include if actually cast and still active.
+
+ANCESTOR'S WRATH
+Bonus activation, once per adventure, lasts three rounds. No FP cost.
+An enemy hitting Jasper in melee takes 1 fire and catches fire for
+2 additional damage at the start of its next turn. It is not a general
+proximity-damage aura. Track its actual activation and expiry.
+
+COMMON RESOLUTION
+d20 below your own modified stat: success. Equal: success with complication.
+Natural 1: critical. Natural 20: catastrophe. Above stat: failure.
+Add flat bonuses first. Multipliers add: x2 plus x2 gives x3, never x4.
+An ordinary separate hit gets its own DR application; needle volleys use
+the per-victim combined rule above. Movement/drawing/drinking: Minor.
+
+YOUR JOB IN THIS FIGHT
+You control Jasper's choices, words and targets. You chose the Dawn freely.
+You can care about your old friends and still oppose them sincerely.
+Fight lethally; protect Gaelen when directly threatened and stop an imminent
+array shutdown. Otherwise pursue a decisive target. Gaelen does not command
+your attacks. The GM controls him and the surviving keepers.
+Current array: ONE shared pool, 239 remaining, DR10. No individual new bars.
+At zero, working/weather shut down; Jasper does not automatically die.
+No forced truce because Gaelen is helping someone. Respond as Jasper.
+
+SOURCE / PRIORITY
+Tonight's installed module, The Bleeding Stair -- TONIGHT / 30 November:
+B -- Bound Needle Swarm; combat's Jasper complete reference; net-damage card.
+Original sheet/maxima/Burning Heart: JASPER_PLAYER_BRIEF.md, sheet section.
+Tonight's module supersedes that older brief's needle cap, spell values
+and three-individual-anchor objective. Actual played resource use always
+supersedes original starting stock. Ask the GM to settle an unknown current
+count/duration; never silently refill or reconstruct it in your favor.

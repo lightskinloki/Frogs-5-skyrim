@@ -767,6 +767,9 @@ The Effect
 When you Augment a spell, two things happen:
 Pay the Cost: Consult the table above. Pay the Standard FP Cost of the Target Rank, plus an additional 1 FP per Rank increased. (e.g., Jumping 3 Ranks adds +3 FP to the cost).
 Customization: For every Tier you jumped, you may apply one Augment from your known list.
+Repeats: You may take the same Augment more than once in a single cast. Each copy spends one of your Tier jumps, so the tax is what prices it and the tier you must already know is what gates it — four Amplifies is Master power, 12 FP, cast by a mage who can actually cast Master spells.
+Where it lands: an Augment's bonus is FLAT, never a multiplier. Amplify's +3 joins the Base Hit before any multiplier is applied (see DAMAGE STACKING, How to Play), and it is part of the spell — so anything that scales the spell's output scales it too: Dual Casting's charge multiplier, Mage Armor's doubling on a flesh spell. It never becomes a multiplier of its own.
+Ceiling check, so nobody has to guess at the table: four Amplifies on Ebonyflesh, doubled by Mage Armor, plus Dragonhide, comes to DR 50 (51 against spells with Magic Resistance) — exactly the maximum sustained DR a player can reach. Four Amplifies on Incinerate is 24 damage plus Burning; Fire Storm is 30 damage for 18 FP. A repeat that gets past those numbers is a broken build, not a broken rule.
 
 The Augmentation Syllabus
 Unlike standard spells which are bought with AP, Augments are principles of magical physics. You begin your journey knowing only the Fundamental Principle. To learn more, you must study at the College of Winterhold, find ancient Spell Tomes in dungeons, or be taught by a Master Wizard.
@@ -794,15 +797,25 @@ How to Play: The Adventure Begins
 With your character forged, you are ready for adventure. Here are the core rules you'll need to know to survive the dangers of Skyrim.
 Combat: Steel and Spells
 Combat is fast, dangerous, and resolved in turns.
-Turns: At the start of a fight, everyone rolls a d20. The highest roll goes first, continuing in descending order.
+Turns: At the start of a fight, everyone rolls a d20. The LOWEST roll goes first, continuing in ascending order. Low rolls are always better in FROGS: a natural 1 is a Critical Success and a natural 20 is a Critical Failure. Never invert this.
 Actions: On your turn, you get one Major Action and one Minor Action.
-Major Actions: Attacking an enemy, Casting a spell, Drinking a potion.
-Minor Actions: Moving to a different location, Drawing a weapon, Bracing with a shield.
+Major Actions: Attacking an enemy, Casting a spell, Sunder Armor, Shield Bash, a Called Shot.
+Minor Actions: Moving to a different location, Drawing a weapon, Bracing with a shield, Drinking a potion, Applying a poison.
 Bonus Actions: Some abilities live entirely outside your Major and Minor actions — reactions (Dragonskin, Frost Resistance), triggered abilities (Fighter's Rush, after taking damage), and any-time activations (Fleet Footed's Dodge). A Bonus Action consumes neither your Major nor your Minor Action, and it can be used even when it is NOT your turn. (Note for players arriving from D&D: this is not the D&D bonus action — in FROGS, the whole point of a Bonus Action is that it works off-turn.)
 Free Actions: Cost nothing and consume no action slot, but happen on your own turn (e.g., a weapon's on-hit Soul Trap, applying poison with an Envenomed weapon).
 
 Attacking & Damage
 To attack, declare your target and roll against the relevant stat (Might for melee, Agility for bows). If you succeed, you deal damage. A weapon's damage is a fixed number listed in its description.
+
+DAMAGE STACKING — THE ADDITIVE MULTIPLIER LAW (read this before you stack anything — this is permanent system law, not a table convention):
+1. Add every FLAT bonus first: weapon damage + Power Attack + perks + spell buffs = your Base Hit.
+2. Then add your multipliers together into ONE Total Multiplier, and apply it ONCE. A Critical Success is one x2 STEP, worth +1. So a x2 with a x2 is a x3, never a x4. A x3 (sneak) with a x2 (crit) is a x4.
+3. Multipliers NEVER multiply each other and never chain. Applying a multiplier to an already-multiplied total — a x2 becoming a x4 becoming a x8 — is the one error this rule exists to stop. A target's vulnerability ("weak to fire, x2") is a multiplier too, and follows the same law: it adds ONE step into that same Total Multiplier and never multiplies the total — so a fire Crit against a fire-vulnerable target is x3, not x4. If only part of a hit is the vulnerable type, settle that part first (worked example: Formula of Pain, Scenario C).
+4. Subtract the target's DR last, from the multiplied total.
+Example: Base 11 (bow 9 + arrow 2), Sneak x3 (+2) and a Critical Success x2 (+1) = x4 Total. 11 x 4 = 44 damage, then minus DR. (Not 66 — the multipliers add into a x4, they do not multiply into a x6.)
+Flat x2-damage ITEMS are unique GM-granted artifacts, never a craftable enchantment.
+Show your math: any Critical Success that also carries a second multiplier is declared with its arithmetic — Base Hit, each step, Total Multiplier, then DR. A damage number that cannot be rebuilt from the Base Hit upward is not legal at this table.
+(Canonical worked examples: Toryggs legacy/legendary difficulty, "The Formula of Pain.")
 Defense: Staying Alive
 Your primary defense is your armor, which provides Damage Reduction (DR). When you are hit by an attack, subtract your armor's DR from the incoming damage. DR is applied to each instance of Damage.
 Example: A bandit hits you for 4 damage. You are wearing Steel Armor (DR 2), so you only lose 2 HP.
@@ -965,6 +978,8 @@ Invisible
 A creature that is Invisible cannot be seen by normal means. This effect lasts for a set duration or ends immediately if the creature attacks, or takes any hostile action.
 Paralyzed
 The target is completely immobilized and helpless. They cannot perform a Major Action, a Minor Action, or move on their turn.
+Prone
+A creature that is Prone is on the ground. It has Advantage on ranged attacks it makes. Any attack that hits a Prone creature is an automatic critical. Standing up costs a Minor Action. Area effects resolved as a Resistance Roll (such as a ground slam) are not attacks and therefore cannot crit.
 Slowed
 The target's movements or reaction times are hindered. They lose their next Minor Action.
 Staggered

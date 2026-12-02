@@ -6,16 +6,10 @@ reusable preamble + the rules that keep the set consistent.)
 ================================================================
 STYLE PREAMBLE  —  prepend to EVERY prompt, verbatim
 ================================================================
-"1980s-1990s dark fantasy animation aesthetic, in the vein of Disney's
-GARGOYLES crossed with Vampire Hunter D and the 1997 Berserk anime.
-Hand-painted cel-animation look: bold confident ink linework, heavy
-crushed-black shadows, dramatic rim lighting and hard key light, painterly
-gouache backgrounds. Muted desaturated palette — slate greys, cold blues,
-bone-white, dried-blood crimson — punctuated by one or two glowing accent
-colors. Angular, weighty, gothic character anatomy; cinematic low or
-canted camera angles; faint film grain and atmospheric haze. NOT modern
-3D, NOT photoreal, NOT chibi, NOT bright Saturday-morning color. Grim,
-mythic, theatrical."
+"Frank Frazetta 80s dark fantasy oil painting meets 80s action anime cel-animation, muscular weighty barbarian anatomy, oil-painted texture with bold confident ink linework, heavy crushed-black shadows, heavy silhouette with dramatic rim lighting and hard key light, painterly gouache backgrounds. Muted desaturated palette — slate greys, cold blues, bone-white, dried-blood crimson — punctuated by fire-orange and glowing accent. Grim, mythic, theatrical. NOT modern 3D, NOT photoreal, NOT chibi, NOT bright Saturday-morning color."
+
+SIGNATURE COMPOSITION (append to every action shot):
+"extreme low angle worm's-eye camera looking up, dynamic diagonal composition, explosive foreshortening, foreground weapon/fist huge, figure 70% in shadow silhouetted, faint film grain and atmospheric haze."
 
 ================================================================
 SHOT LINES  —  append ONE at the end of the subject block
@@ -23,6 +17,7 @@ SHOT LINES  —  append ONE at the end of the subject block
 - Portrait:     "Vertical 3:4 character portrait, chest-up, dramatic key light."
 - Full figure:  "Vertical 2:3 full-body character sheet on neutral dark ground."
 - Scene/splash: "Cinematic 16:9 establishing shot, wide, atmospheric."
+- TikTok action: "Vertical 9:16 action shot, extreme low angle worm's-eye looking up, dynamic diagonal, heavy silhouette."
 - Handout prop: "Flat overhead scan of an aged in-world document, 3:4."
   (For handouts ONLY, replace the style preamble with: "Photorealistic flat
    overhead scan of an aged in-world prop document.")

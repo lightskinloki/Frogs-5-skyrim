@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-01T01:15:56.623Z",
+  "errors": [],
+  "checks": [
+    "Tonight library edition loads",
+    "Runnable opening first",
+    "All 27 pages render without horizontal overflow",
+    "No individual anchor bars",
+    "Shared ledger edit and persistence after scene switch/reload",
+    "Approved needle rule disclosure expands",
+    "Nora read-aloud, spoken contact, deterioration and Augur lead visible",
+    "No Nora design stop",
+    "Shared-zero ending opens without third-anchor branch"
+  ],
+  "limits": [
+    "Isolated test profile only",
+    "Does not simulate a complete live player playthrough"
+  ]
+}

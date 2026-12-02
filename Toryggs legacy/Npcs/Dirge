@@ -46,7 +46,9 @@ Ebony Crossbow  | 18 damage | Piercing Bolt (ignores 2 DR), Long Range (Advantag
                   at furthest range), Reload (Minor Action per shot)
 Paralysis Poison x2 | applied bolts: on hit, target makes a Might roll or is
                   Paralyzed, losing their next turn (Minor Action to apply)
-Steel Dagger    | 4 damage  | Assassin's Blade (x3 damage on sneak-attack critical)
+Steel Dagger    | 4 damage  | Assassin's Blade (x3 on a sneak attack). A sneak-attack
+                  CRIT adds the x2 crit step into that: x4 Total = 16 damage
+                  (additive law).
 Leather Armor   | DR 1      | Supple: Advantage on Sneak
 
 =====================================================================
@@ -56,8 +58,11 @@ THE OPENER (after the meal, after "Welp. Best get to it."): his first move is th
   shot he's been planning since he sat down — Vanish or simple positioning into
   Hidden, then a poisoned Bullseye bolt.
   Deadly Aim (Adept Sneak): any attack from Hidden is an automatic Critical (x2).
-  Bullseye (Master Archery): double damage (x2). Multipliers multiply:
-  18 x 2 x 2 = 72 damage, ignoring 2 DR — plus the Paralysis rider on whatever
+  Bullseye (Master Archery): double damage (x2). THE ADDITIVE MULTIPLIER LAW: the two
+  x2s add together into ONE x3 Total Multiplier — 18 x 3 = 54 damage, ignoring 2 DR.
+  [CORRECTED 2026-10-27: this line read "Multipliers multiply: 18 x 2 x 2 = 72" —
+  the exact chaining error the law exists to prevent. Bullseye + auto-crit is a 25%
+  trim, not a doubling.] Plus the Paralysis rider on whatever
   survives. One kill COMPLETES the contract (scratch §11): the moment someone drops
   for good, he stops. "Well, job's done." A nod. "Lanterns." And he leaves.
 FP 15 IS THE DESIGN: Bullseye (9) + Vanish (6, Expert Sneak: re-hide while observed)

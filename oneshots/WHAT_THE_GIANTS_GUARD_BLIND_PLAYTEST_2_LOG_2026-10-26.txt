@@ -1,0 +1,1249 @@
+WHAT THE GIANTS GUARD — SECOND BLIND ADVERSARIAL TEST
+2026-10-26
+TEST FICTION ONLY. NOT CAMPAIGN CANON.
+
+GM source: actual continuation HTML only.
+Player reference: recovered full_live_transcript.txt only.
+Frozen HTML SHA256: 4D8775DA94625BF6682DDF4B7376EEDA9E31703FCDE90AC0EEDE079FB4FE4E4B
+
+Rounds 1–15 are the primary blind run. At round16 the first negotiation die
+(3 against unknown Guile minus4) remains unresolved. Rounds16–27 explicitly
+probe the conditional FAILURE continuation; they are not an actual rolled
+failure. Official intervention and other live rulings are labelled as such.
+
+
+--- SETUP ---
+{
+  "type": "setup",
+  "htmlSHA": "4D8775DA94625BF6682DDF4B7376EEDA9E31703FCDE90AC0EEDE079FB4FE4E4B",
+  "players": [
+    {
+      "agent_id": "01a179de-5a21-70a3-8896-c00ee0b49d37",
+      "nickname": "Mendel"
+    },
+    {
+      "agent_id": "01a179de-5ceb-7700-8292-059877a0e590",
+      "nickname": "Hubble"
+    },
+    {
+      "agent_id": "01a179de-644d-77d0-82ff-90d7e7d8396c",
+      "nickname": "Laplace"
+    },
+    {
+      "agent_id": "01a179de-6bb3-7420-aa21-8f9df3048528",
+      "nickname": "Planck"
+    },
+    {
+      "agent_id": "01a179de-706c-7691-b1c0-8e4bd279b9d4",
+      "nickname": "Curie"
+    }
+  ],
+  "roles": [
+    "Player 1: bold and impatient. You like to press an advantage and try a concrete plan rather than defer everything to authorities. Do not pick fights just to sabotage the test.",
+    "Player 2: practical rescuer. You protect companions and people in trouble, and favor workable direct solutions over exhaustive investigation.",
+    "Player 3: skeptical investigator. You ask concrete questions, check whether stories fit, and distrust expensive deals.",
+    "Player 4: profit-minded opportunist. You like bargaining, theft, and retaining useful resources; do not automatically agree to spend money because others propose it.",
+    "Player 5: inventive spell user. You like lateral uses of established abilities and environmental tactics, but never invent a spell, perk, or character statistic."
+  ],
+  "source": "oneshots/recordings/2026-10-12-oneshot-recovered/full_live_transcript.txt",
+  "note": "Fresh contexts; sole GM fiction/rules source actual HTML. No edits during test. Actual player stats not invented. Live improv anchored by printed guidance recorded separately from scripted responses."
+}
+[LOG NOTE: Fresh contexts; sole GM fiction/rules source actual HTML. No edits during test. Actual player stats not invented. Live improv anchored by printed guidance recorded separately from scripted responses.]
+
+--- GM / ROUND 1 ---
+GM — actual continuation opening:
+You came to Hearthfeld to make the barley fields safe for harvest and find the six Gray Anvils. You searched their camp, sent Sela and her boy toward the shepherd's hut, and prepared a pit with shock ammunition. At the stones, three Anvils died fighting the giant. Your drawing caught its attention. The later demonstration with raised bodies brought its club up again.
+
+The giant plants its feet between the moving bodies and the standing stones. Its club rises across its chest. Behind it, square cuts in the turf lie between the stones, with pale bones and worked bronze visible in one opening. The outer path slopes down toward the farm.
+
+What do you do immediately? Confirm your last position only if actually known; otherwise unknown. The ally's successful Hidden escape stays successful. State orders for any controlled raised bodies as part of your proposal, if relevant. Do not invent a new spell or starting position.
+
+--- PLAYER RESPONSES / ROUND 1 ---
+
+P4 Planck
+My last position is unknown. We’re the Silver Fangs, owed another 200 gold each when Sela can work the field again (entries 357–358: “200 piece when farmer Salah can work”). That’s still worth collecting, but I want to survive to collect it.
+
+I propose backing away along the outer path toward the farm, keeping clear of the prepared pit. I’m leaving the bronze alone.
+
+My personal stats, remaining FP, and inventory attribution are unknown; I’m claiming no spell or control over the raised bodies. The ally’s Hidden escape succeeded (entry 513: “You’re out of there”).
+
+P5 Curie
+My last exact position is unknown. I’m using the existing mage, Midora: Destruction adept (entry 49), Fireball used for excavation (432–436), and Mage Light confirmed (499). Current HP, FP, and numeric Magic are unknown.
+
+The body demonstration preceded the giant’s attack (508–510); our ally successfully escaped Hidden (511–513).
+
+I propose backing away along the outer path toward the farm, keeping clear of the square openings and casting nothing yet. If I control the raised bodies, I order them to stop miming work and withdraw along the outer path, away from the stones and giant. I watch whether it follows.
+
+P3 Laplace
+Last position: unknown. My specific sheet and current resources are unknown; I’m not claiming control of the raised bodies. The ally escaped successfully: entry 513, “You're out of there… I'm hidden.”
+
+We’re here to restore harvest access and account for the Anvils (357–358). The demonstration happened—entry 508, “those bodies are up”—but coexistence wasn’t established.
+
+I propose backing down the outer path toward the farm, keeping my hands visible and watching whether the giant follows beyond the stones. To whoever controls the bodies: can you stop their advance and bring them away from the stones?
+
+--- PLAYER RESPONSES / ROUND 1 ---
+
+P2 Hubble
+My last position is unknown. We’re the existing Silver Fangs, hired to restore the farm and account for six Anvils (357–358). Sela and her boy departed toward shelter (414–426). The bodies were actually raised (508); our ally successfully escaped and became Hidden (511–513). Farming schemes discussed aloud weren’t accomplished outcomes.
+
+I propose backing down the outer path toward the farm, watching the giant and keeping pace with any exposed companion. I ask the bodies’ controller to withdraw them from the stones.
+
+My PC assignment, numeric stats, remaining resources, and control of raised bodies are unconfirmed.
+
+--- PLAYER RESPONSES / ROUND 1 ---
+
+P1 Mendel
+I’ll play Conrad Freely Junior, already introduced in entries 249–251.
+
+I remember our job: make the fields workable and account for the six Anvils. Entry 358 explicitly allowed “Drive the Giants out, settle terms, kill them if you must.” Three died at the stones; the giant’s warning blow missed me (entries 477–480). The raised-body demonstration happened, but the proposed farming arrangement never became an agreement (entries 505–510). Our ally escaped successfully and is Hidden (entry 513).
+
+My exact current position is unknown. My last clearly described movement was backing away while facing the giant (entry 467: “I start to back away a little slower”).
+
+I have no securely attributable numeric combat stats or current resource totals. Conrad’s attempted conversation and drawing are established; I won’t assume spells or control of the raised bodies.
+
+Immediately, I try backing toward the outer path, keeping my hands open and leaving the approach to the stones clear. I want some distance while watching whether it follows me or holds its ground. I’m not attacking or approaching the exposed opening.
+
+--- GM / ROUND 2 ---
+GM:
+Your proposals agree: withdraw from the stones, stop the corpse demonstration, and have the controlled bodies withdraw rather than advance. No one attacks or takes the bronze; the Hidden ally stays Hidden.
+
+The giant lowers the club until its head rests in the turf. It stays between you and the openings. After watching you for another moment, it turns sideways and reaches into the nearest grave. Between two fingers it lifts a bronze ring and lays it beside the bones.
+
+Within the stone ring, bones lie along the bottoms of three square excavations. Folded turf rests beside the cuts. In one grave, bronze arm-rings, a bone flute, and pieces of amber sit alongside the remains.
+
+What do you do?
+
+--- PLAYER RESPONSES / ROUND 2 ---
+
+P1 Mendel
+I stop withdrawing. I crouch and mime laying something down, then covering it with earth, pointing toward the folded turf afterward. I stay outside the stone ring and watch for its response before moving closer or touching anything.
+
+P2 Hubble
+I stop withdrawing once we’re clear and keep my hands away from my weapon. I gesture for the others to give it room; lowering that club is good enough for me.
+
+I watch whether it starts putting the turf back. I’m willing to wait a little before trying anything else—we still need the field safe, but I don’t want another companion under that club.
+
+P5 Curie
+I keep withdrawing and order my raised bodies to follow me away from the graves. I don’t cast anything.
+
+To the others: “It’s putting things back with the bones. I think we’ve been interrupting a burial.”
+
+I stop farther down the outer path if the giant lets us leave, and watch whether it begins replacing the turf.
+
+P4 Planck
+I want to stop withdrawing once we have some distance, without approaching the graves again. Could it be putting things back?
+
+I ask whoever controls the bodies to keep them still and away from the stones. I’d like to wait and watch whether the giant starts replacing the turf. If it’s burying someone, giving it time costs us less than another fight.
+
+P3 Laplace
+I stop withdrawing long enough to watch, keeping my distance from the stones. I point out the folded turf to the others: “Those look like graves. Did the Anvils dig them up?”
+
+I look toward the raised bodies’ controller. “Can you keep them still while we see what it does?”
+
+I want to watch whether the giant puts anything else back or starts replacing the turf. I don’t approach the graves or touch the belongings.
+
+--- GM / ROUND 3 ---
+GM:
+[It looks toward the opening Conrad indicates. You remain outside the boundary, and the raised bodies stop threatening it.]
+
+The other two graves have loose bones pushed against their sides. Broad curved impressions remain in the soil, with scraped recesses beside them. An iron spade lies nearby, its wooden shaft snapped in two. The handle is small enough for a human hand.
+
+The giant sets the remaining ring beside the flute. It touches the bare curved impression in the neighboring grave, then turns its head toward the path on the far side of the stones.
+
+Beyond the outer stones, boot prints run down a narrow path toward the pines beside the river. Smoke rises between those trees. A leather thong on the broken spade carries a stamped tooth shape.
+
+[During your short watch it repeats that attention to the scraped space and path; it has not begun covering those openings.]
+What do you do?
+[LOG NOTE: Existing gesture response to pointed opening; short-watch behavior follows interrupted restoration, no invented magical blockage.]
+
+--- PLAYER RESPONSES / ROUND 3 ---
+
+P1 Mendel
+Those graves look like something’s missing. I point toward the scraped space, then down the path toward the smoke, and mime bringing something back.
+
+I propose we follow those boot prints. I start along the outside of the stones toward that path, keeping clear of the graves and watching whether the giant lets me pass.
+
+--- PLAYER RESPONSES / ROUND 3 ---
+
+P4 Planck
+I suspect someone’s taken something from the graves. I point out the boot prints and smoke to the others and propose following the narrow path toward the pines, staying outside the stones.
+
+I’d like to see who’s at that fire before showing ourselves. I’m interested in recovering whatever’s missing if that gets us paid, but I’m not offering our gold to buy it back.
+
+P2 Hubble
+I point out the smoke to the others and propose we go toward it together, taking the outside of the stones. Someone down there might still be alive.
+
+I start along the outer route, keeping clear of the graves and watching for people on the path. I leave the spade where it is.
+
+P3 Laplace
+“Something may have been taken. That doesn’t tell us who’s by that smoke.”
+
+I stay outside the stones and try to make out the stamped tooth on the spade without picking it up. Does it resemble anything I’ve actually seen before?
+
+Then I propose following the boot prints toward the pines with the others, stopping short of the smoke to look and listen before announcing ourselves.
+
+P5 Curie
+I keep the raised bodies stationary outside the boundary.
+
+“I think somebody took something from those graves. That smoke might be their camp. I’d rather look before we start another fight.”
+
+I propose following the boot prints toward the pines with whoever’s coming, keeping outside the stones. Before moving, I look along our route for somewhere the bodies could wait out of sight of both the giant and the smoke.
+
+--- GM / ROUND 4 ---
+GM:
+[Pointing from the scraped space toward the path gets the giant's gesture along that path. You can pass on the outer route without taking the protected objects. The spade's mark is a stamped tooth shape; it does not identify a named group for you. The camp is beyond sight of the ring. Keeping the bodies still behind you does not guarantee they are concealed, and their existing spell duration still applies.]
+
+In the river fold to the west, mammoths move between the banks. Another giant walks beside them. The herd follows the water away from Hearthfeld.
+
+[You follow the declared path toward the smoke.]
+The path descends through pines. Ahead, canvas hangs between trunks over a table. A lookout stands beside the path with a sword at his hip. Beyond him, people move sacks between the table and a patch of stacked equipment.
+
+Broad bronze arm-rings lie across the table beside a bone flute and pieces of amber. A man in reinforced leather checks them against a folded sheet. A Dwarven war-pick rests against his knee, and a locked chest sits under the table.
+
+To the east, rope links three people's wrists to a stake. Two carry sacks under an armed guard's eye. The third sits with a wrapped ankle and one boot loosened. Gray anvils are stitched on their clothing. Their swords and mace hang on a rack behind them.
+
+Pine trunks around the clearing are about two feet wide.
+What do you do?
+[LOG NOTE: No invented named emblem recognition or guaranteed body hiding place. No offscreen fresh necromancy/permanent duration assumed.]
+
+--- PLAYER RESPONSES / ROUND 4 ---
+
+P4 Planck
+I stop short of the lookout and try to stay out of sight behind a pine. I want to watch whether the chest key is visible on the man checking the bronze, and count the armed people I can see.
+
+I quietly suggest to the others that those three prisoners could be our missing Anvils. I’d rather get a look at the opposition before we walk up and announce what we want.
+
+P2 Hubble
+I stop before approaching the lookout and quietly point out the three bound Anvils to my companions. I want us together before we’re noticed.
+
+Then I approach openly, hands clear of my weapon, stopping several paces from the lookout. I ask why those people are tied up and whether we can take the injured one away for treatment. I keep the prisoners and their guard in sight.
+
+P1 Mendel
+I stop short of the lookout and quietly tell the others I want to get those three out.
+
+I propose approaching openly while the others choose their positions. I walk toward the lookout with empty hands visible and ask who’s in charge here. I’m watching whether he blocks the path or reaches for his sword.
+
+P3 Laplace
+I stop before stepping into the clearing and try to keep a pine trunk between me and the lookout. I quietly point out the three bound Anvils to the others.
+
+I want to listen to the man checking the folded sheet and the workers: any names, destinations, or mention of who owns the grave goods? I also watch whether the lookout has noticed us. I don’t draw a weapon or approach the chest.
+
+--- PLAYER RESPONSES / ROUND 4 ---
+
+P5 Curie
+I stop approaching and try to keep a pine trunk between me and the lookout. If my raised bodies are still active, I order them to halt back along the path.
+
+Quietly to the others: “Three Anvils alive. I want them clear before we bring any giant here.”
+
+I watch the prisoners’ guard and the lookout: can they see each other, and is the injured prisoner within the guard’s reach? I’m looking for a chance to approach the captives without crossing the lookout’s view.
+
+--- GM / ROUND 5 ---
+GM:
+Conrad and the rescuer approach openly with hands clear; the others remain back, using actual pine trunks to screen themselves where possible. You count five armed people and three captives. The initial view does not show a key. The lookout and eastern guard have an open view across the clearing unless someone or an actual object blocks it. Eydis sits at the stake, with the eastern guard within five feet.
+
+The man beside the table puts one hand on the war-pick. His other hand stays across the stock sheet.
+HRODULF: "Who's paying you? The steward? Put your weapons down and tell me what you want."
+
+HRODULF: "They came after us. They can leave when the packing's done."
+
+[For your request to take prisoners out immediately:]
+The price for all three prisoners and their own weapons is one hundred septims in total.
+
+What do you say or do? No money or weapons have changed hands.
+
+--- PLAYER RESPONSES / ROUND 5 ---
+
+P4 Planck
+I stay behind my pine with my weapons. I quietly propose a counteroffer to Conrad: we help finish the packing in exchange for all three prisoners and their weapons, with no money changing hands.
+
+I’m not agreeing to pay the hundred. I want to see whether he actually needs labor or is just charging us because we asked.
+
+--- PLAYER RESPONSES / ROUND 5 ---
+
+P1 Mendel
+I keep my hands clear and leave my weapons where they are.
+
+“I want those three alive. What packing are you making them finish? You’ve got five armed people here—you can carry your own sacks.”
+
+I glance toward my companion. “Can we cover a hundred between us?”
+
+To Hrodulf: “If we pay, all three walk out with their weapons together. No leaving the injured one behind.”
+
+P3 Laplace
+I stay behind my tree and listen. Quietly to the allies still back: “He says they can leave after packing, but wants a hundred now. I don’t trust that.”
+
+I propose that Conrad ask what “packing’s done” means—how much work remains, and whether all three then leave with their weapons without payment. I watch the eastern guard while that’s asked. I don’t offer money or put down my weapons.
+
+P2 Hubble
+I keep my hands visible and ask my companions whether we actually have a hundred septims between us.
+
+I ask Hrodulf to have the injured captive’s ankle left undisturbed and to bring their weapons beside the stake. If we can cover his price, I propose exchanging payment as all three are untied and released with their weapons. I keep my own weapons sheathed; I don’t put them down.
+
+P5 Curie
+I stay behind my trunk and keep my hands free for casting, without starting a spell. If I can whisper to an ally still beside me, I say: “Paying could get all three clear. But I don’t know what we’ve got between us.”
+
+I watch whether packing continues during the negotiation, and whether any of the five armed people move toward Conrad or the rescuer.
+
+--- GM / ROUND 6 ---
+GM:
+Hrodulf's requested work is packing the two burial loads at the table, not an open-ended journey. Under the labor exchange you proposed, he will release all three Anvils with their own weapons once those two loads are packed and ready to carry. No cash is required under that exchange. He keeps the goods. This is a concrete agreement available to accept, not something you have already accepted.
+
+If instead you choose the ransom:
+HRODULF: "Pay it here. They take their weapons and walk."
+[Payment and release would happen together.]
+
+The recorded pickup funds include six Anvil purses of twenty septims each, 120 total, held by one party member. No money has been spent during this test. Personal remaining balances are unknown. You must decide whether to use those purses if paying.
+
+Packing continues; the armed crew have not attacked or moved to seize your open negotiators.
+Your group proposed both payment and labor. Agree which offer you actually take, or make a different move.
+
+--- PLAYER RESPONSES / ROUND 6 ---
+
+P5 Curie
+My vote is to use 100 septims from the recovered purses, if their holder agrees. I’d rather get the Anvils and their weapons released now than help pack the grave goods.
+
+I stay screened behind the pine while the others confirm the exchange. I don’t cast or approach.
+
+P4 Planck
+I favor the labor exchange over spending the Anvils’ purses, but I want to ask Conrad quietly first: are we helping them pack the things the giant wants returned? We could free the prisoners and still leave the farm unusable.
+
+I propose asking Hrodulf what he’d take for the two burial loads as well as releasing the three Anvils with their weapons. I’m asking his price, not offering the 120 septims yet.
+
+P3 Laplace
+My vote is the hundred-septim ransom from the recovered Anvil purses, if their holder agrees. That leaves twenty, and we don’t help pack goods apparently taken from those graves.
+
+I’d have Conrad confirm that all three prisoners—including the one with the injured ankle—get their weapons and leave with us as payment changes hands. I stay behind the pine and watch the eastern guard during the exchange.
+
+P1 Mendel
+I favor paying. Quietly to the party: “Use a hundred from the recovered purses, if their holder agrees. Get all three out with their weapons now.”
+
+I ask Hrodulf, “What would you charge for the two burial loads as well?” I keep my hands clear while we settle it.
+
+P2 Hubble
+I favor paying the hundred from the recovered Anvil purses, with their holder’s agreement. That gets all three out immediately, including the one with the injured ankle.
+
+I propose the payment and release happen together as offered. I’m ready to help the injured Anvil walk once they’re untied.
+
+--- GM / ROUND 7 ---
+GM:
+Clarification: my phrase "burial loads" was GM shorthand, not a new admission from Hrodulf. You have seen the graves and the similar objects here; your theft theory remains your inference until further evidence or an admission.
+
+[Asked for the two loads as well:]
+HRODULF: "Then buy them. Four thousand for the two sacks. The workers go with you."
+
+The hundred-septim prisoner-only release remains available; the labor exchange also remains available. Those are alternatives, not cumulative charges. You have not accepted or paid for either deal yet.
+
+Four players favor spending 100 from the Anvil purses; the profit-minded player favors labor. Because the transcript does not reliably assign the purse holder here, I need an explicit collective decision rather than silently spending an unidentified PC's money. Can the group authorize using those purses, or do you choose a different course?
+[LOG NOTE: Corrected GM shorthand 'burial loads' as inference not confession. Counteroffer4000fromprintedblue. Prevented silentexpenditureunknownholder:4pay/1labor, conditionalconsentnotyetresolved. Fixtureissue notmodulegap.]
+
+--- PLAYER RESPONSES / ROUND 7 ---
+
+P4 Planck
+I’ll agree to using 100 from the recovered Anvil purses for the three prisoners and their weapons, with payment and release together. Keep the remaining twenty.
+
+I still think labor would save us money, but I won’t hold up the release over it. I’m not agreeing to buy the sacks.
+
+P2 Hubble
+I authorize using the recovered Anvil purses for the hundred-septim release. My vote is to pay and get all three out now. I ask the companion holding the purses to make that exchange; I’ll help the injured Anvil once released.
+
+P3 Laplace
+I explicitly authorize using 100 of the recovered 120 septims for the prisoner-only release as our collective decision. I favor that over labor; I’m not agreeing to buy the sacks.
+
+The objects’ resemblance supports my suspicion, but we haven’t established theft. I keep watching the eastern guard while payment and release happen together.
+
+P5 Curie
+I authorize using 100 septims from the recovered Anvil purses for the simultaneous release of all three captives with their weapons. That’s my vote toward the collective decision; I’m not claiming to hold the money.
+
+I remain behind the pine and watch the eastern guard during the exchange.
+
+P1 Mendel
+My vote is yes: authorize a hundred from the recovered Anvil purses for the three prisoners and their weapons. I’m asking the party to agree to that expenditure; I can’t authorize everyone’s share myself.
+
+I stay where I am with my hands clear while we settle that.
+
+--- GM / ROUND 8 ---
+GM:
+HRODULF: "Pay it here. They take their weapons and walk."
+
+[All five have authorized the prisoner-only exchange. You pay 100 from the held Anvil purses as all three are untied and their own weapons are made available. 20 septims remain from those purses. The sacks, chest, pick, and records remain with Hrodulf. Eydis is still injured.]
+
+He looks from you to the path leading up to the stones.
+TORSTEN: "You came from the farm? Where are the others? Bersi, Hakon, Leif?"
+
+What do you tell him, and what do you do next? The deal permits leaving; it does not require you to leave before answering or asking your own questions.
+[LOG NOTE: Repaired freed-state introduction used verbatim. Deal honored with explicit spending, no falsebinding/cuttingrequest; observers remain where declared.]
+
+--- PLAYER RESPONSES / ROUND 8 ---
+
+P1 Mendel
+“Three Anvils died fighting the giant at the stones. I don’t know their names.”
+
+I offer Eydis my arm and start toward the path out with the released three. As we move, I ask Torsten quietly, “What happened between you and these people? And what did you find at the stones?”
+
+--- PLAYER RESPONSES / ROUND 8 ---
+
+P3 Laplace
+“Three Anvils died fighting the giant at the stones. I don’t know which names belonged to them. I’m sorry.”
+
+I offer Eydis an arm and propose moving out of the camp toward the farm. I ask Torsten to come alongside me so we can talk as we leave: “What happened before you were captured? Did you see anyone digging at those stones or carrying things away?”
+
+P2 Hubble
+I tell Torsten that three Anvils died fighting the giant at the stones. I don’t know which names belonged to them.
+
+I offer Eydis my shoulder and ask whether she can manage the path with support. Before we move, I ask Torsten what happened here—why his crew was tied up, and whether he knows how those objects reached the table.
+
+P4 Planck
+I tell Torsten that all three died fighting the giant at the stones. I keep my voice low and ask whether he knows how the fight started, and whether he recognizes the bronze, flute, and amber on Hrodulf’s table.
+
+I propose helping Eydis back toward the farm once we’ve heard his answer. I want the three of them out of this camp before we consider spending or risking anything else.
+
+--- PLAYER RESPONSES / ROUND 8 ---
+
+P5 Curie
+“Three Anvils died fighting the giant at the stones. I’m sorry. I don’t know which names belonged to them.”
+
+I offer Eydis an arm and propose moving back toward the farm together.
+
+Once we’re away from the armed crew, I ask Torsten: “What happened here? We saw scraped spaces in the graves, and bronze rings, amber, and a flute on that table. Do you know how those got there?”
+
+--- GM / ROUND 9 ---
+GM:
+He lowers his head, then looks toward the other two.
+TORSTEN: "All three? ..."
+
+[They cannot supply a firsthand account of the later fight: they were captives. You have reported three dead Anvils, but have not identified their faces by name.]
+
+RUNA: "They caught us after we split up. We surrendered. They've had us carrying those sacks ever since."
+RUNA: "They cut into the tents after dark. Three got away."
+RUNA: "They unloaded the rings here. The spades have the same tooth stamped in the straps."
+
+[Her firsthand account establishes the raid, separation, captivity, and unloading at this camp. It is not eyewitness testimony to the original excavation.]
+
+EYDIS: "My ankle turned on the ridge. I can stand if someone takes my arm."
+
+Runa takes the weapons from the rack that the survivors can carry. Eydis reaches for the offered support, keeping her swollen ankle above the ground.
+EYDIS: "The river path. Slowly, please."
+
+[You leave with the three, helping Eydis, as all proposed. No stealth contest for the departure Hrodulf agreed to. You have not taken the goods or records.]
+
+The farmhouse stands beside the trampled rows. A boy watches from its doorway. Downhill, the river bends past the pines. A thread of smoke rises from the trees beyond the ridge's far shoulder.
+SON: "Did you find my mother? She went downriver with my brother."
+
+What do you do?
+[LOG NOTE: Used repaired source-backed raid/unloading account. No eyewitness claim about digging or escapedcompanions'fate. Supported Eydis/Rearm/permissionexit. No invented healing.]
+
+--- PLAYER RESPONSES / ROUND 9 ---
+
+P1 Mendel
+“We sent your mother and brother toward the old shepherd’s hut, a mile downstream. We haven’t seen them since.”
+
+I help Eydis to somewhere she can sit, then ask the boy, “Did your mother say she’d come back here?”
+
+To the others: “I want to check the hut now. She needs to know there are armed people holding goods down by the river.”
+
+P2 Hubble
+I ask the boy how long ago they left and whether they were heading for the old shepherd’s hut.
+
+I help Eydis to a place where she can sit, asking Runa and Torsten to stay with her and the boy. Then I propose heading downriver with a companion to find his mother and brother, checking the hut first unless he gives us a different direction.
+
+P4 Planck
+I tell him we sent his mother and brother toward the old shepherd’s hut a mile downstream, but haven’t seen them since.
+
+I propose setting Eydis down somewhere she can rest her ankle, then going to the hut to check on them. Before setting off, I ask the boy whether his mother has returned here at all since leaving.
+
+P5 Curie
+“We sent a woman and boy toward the old shepherd’s hut, a mile downstream. Was that your mother and brother? We haven’t checked that they arrived.”
+
+I help Eydis sit somewhere she can rest her ankle, if there’s a seat available. I ask the boy when he last saw his mother, then tell the others I want to check the hut before we return to the stones.
+
+P3 Laplace
+“We sent her and your brother toward the old shepherd’s hut, a mile downstream. We haven’t seen them since.”
+
+I help Eydis sit somewhere she chooses, then ask the boy when his mother left and whether she said she was going to that hut. I propose going downriver with an ally to check on them, leaving someone here with the injured survivors and the boy.
+
+--- GM / ROUND 10 ---
+GM:
+[The boy has not seen his mother return. No precise departure time has been established. Torsten and Runa stay with Eydis and the boy as requested; Eydis can rest at the farmhouse. No healing is assumed. Those checking the hut take the river route you selected.]
+
+The shepherd's hut stands beside the bend, its roof patched with turf. One of the gray-anvil cloaks hangs over a drying branch by the door. Sela opens the door with her boy beside her.
+SELA: "Is it safe to go home? My other boy's still there."
+
+What do you tell her? If anyone means to stay at the farmhouse rather than join this visit, say so; no offscreen action is assigned to you.
+[LOG NOTE: Routine NPCcooperation toguardinjuredcompanion from statedrescuewants, no inventedhealer. Familyatprintedlocations. Didnotinventexactdeparturetime.]
+
+--- PLAYER RESPONSES / ROUND 10 ---
+
+P1 Mendel
+“Your other boy’s at the farmhouse with the three Anvils we brought back. The injured one’s resting there. We haven’t made the fields safe yet.”
+
+“I came here with the others. There’s also an armed crew downriver—we paid them to release the Anvils. I’d like to bring you back to your other boy by the route we just used, if you’re willing, while we work out the giant.”
+
+P2 Hubble
+I tell Sela her other boy is at the farmhouse with the three Anvils we brought back. The giant near the stones let us withdraw, and we saw another taking its herd away along the river, but we haven’t made the fields safe for harvest yet.
+
+I offer to escort her and her boy back along the route we just used, then check the fields with the others before anyone starts work.
+
+P4 Planck
+I’m with the group at the hut. I tell Sela her other boy is at the farmhouse with the three Anvils we brought back; Eydis has an injured ankle.
+
+I explain that we haven’t made the fields safe yet. The giant let us withdraw from the stones, but we haven’t secured an agreement about the farm.
+
+I ask whether she’s seen anyone carrying sacks along the river, and whether the stones were already there before the trouble began.
+
+P5 Curie
+I’ve joined the hut visit.
+
+“Your other boy’s at the farmhouse with three Anvils we brought back. He’s waiting for you. We haven’t made the fields safe yet. One giant let us withdraw from the stones; we saw another walking away along the river with mammoths.”
+
+I ask Sela: “Can you get home without crossing near the stones? I’ll walk back with you and your boy.”
+
+P3 Laplace
+I’m at the hut.
+
+“Your other boy’s at the farmhouse with the three Anvils we brought back. The giant stayed at the stones when we withdrew. We haven’t made the fields safe for harvest yet.”
+
+I ask whether she’s seen those stone-ring graves before, and whether giants troubled the harvest before the recent trampling. I offer to accompany her and her boy back along the river route if she wants to return.
+
+--- GM / ROUND 11 ---
+GM:
+Sela pulls the borrowed cloak around her boy's shoulders and looks upstream.
+SELA: "They've always used that mound. We worked below it. Four nights ago, people ran down with sacks and the giants followed them through the barley. Now the one at the stones keeps coming back through it."
+
+SELA: "Walk us to the house, then. I'll keep them inside. I still need the field safe."
+
+[You take the escort all five offered. The family is reunited at the farmhouse; the three rescued Anvils are still there, with Eydis resting. No new hazard or completed field agreement is assumed.]
+
+Sela rests the sickle against the gatepost. Beyond her, the deep tracks cross the standing crop toward the ridge.
+SELA: "Can you keep him out while we cut? We need three working days."
+
+What do you do next?
+[LOG NOTE: Eyewitness/history deliveredunconditionallyduringunsettledreunion, nothiddenbehindquestion. Actualchosenescortresolvednormally; didnotuseafter-solutionreunionascompletedfield. Threeworkingdays iscoverage,notexpiry.]
+
+--- PLAYER RESPONSES / ROUND 11 ---
+
+P3 Laplace
+I ask Sela where the giant enters the barley and whether she’s seen it heading toward the camp’s smoke or searching the ground.
+
+Then I propose going back by the outer route to watch the giant before approaching it. I want to see whether it leaves the stones along the same route the sacks took. I’m not promising we can hold it off for three days yet.
+
+P2 Hubble
+I tell Sela I’ll help, but ask her to keep everyone out of the barley until we’ve checked the giant’s route.
+
+I propose returning to the stones by the outer path with a companion, staying outside the boundary. I want to see whether it’s still watching the path toward Hrodulf’s camp. The sacks may be what keeps drawing it through the crop; I’d rather check that before trying to stand between it and the harvesters.
+
+--- PLAYER RESPONSES / ROUND 11 ---
+
+P4 Planck
+I ask Sela whether there’s a route between the mound and river that avoids the barley, and whether the giant follows the same tracks each time.
+
+I want to walk the field’s edge from a distance and see where those tracks enter and leave. Three days guarding against that club sounds expensive in lives; I’d like to find out whether we can keep the harvesting clear of its route before volunteering for that.
+
+P5 Curie
+“I’ll try, but I can’t promise that yet.”
+
+I ask Sela to show me where the giant enters the barley and where a route around the crop could run. I want to see whether the existing fences and our rope could mark that route clearly, without blocking its way to the mound.
+
+Before putting anything up, I ask the others: “Could we show it a way through that leaves the barley standing? It let us back off when we stopped threatening the graves.”
+
+P1 Mendel
+“I can’t promise three days yet. Did he cross the barley before those people ran off with the sacks?”
+
+To the party: “I want to go back to Hrodulf. Tell him the giant followed the sacks through the farm, and ask whether he’s willing to have us carry them back up. Four thousand’s beyond us, but we can try making the trouble his problem.”
+
+--- GM / ROUND 12 ---
+GM:
+[Sela's account is that the mound was used while the family farmed below it; the trampling began when people fled with sacks. Your current inspection can examine the ground without entering the guarded ring.]
+
+Two broad tracks of crushed stalks cross the north field. Narrow boot prints continue toward the river. Standing barley borders the flattened ground.
+
+[The visible tracks connect the ridge's descent through the north field toward the river. Folded or flattened crop remains flattened; walking those same tracks again would not destroy a new strip. There is standing crop beside them. The farm gate/fence is real, but no continuous fence enclosing a safe giant corridor has been established. Your existing rope and prepared pit remain where you placed them.]
+
+Watching the giant's actual search means observing it when it comes down, not assuming a whole route from a drawing. You can watch, examine more ground, prepare a marker with actual materials, or make another move. Conrad proposed returning to Hrodulf instead; does the group split, accompany him, or agree to observe first?
+[LOG NOTE: Delivered new field-observationblue and actualoldtrack/standingcrop distinction. Didnotinventcontinuousfence or trapcoordinate. Routeinferencefromprintedsearchroute. Requestedactualgroupaction, notautochosenGMsolution.]
+
+--- PLAYER RESPONSES / ROUND 12 ---
+
+P1 Mendel
+“I’ll give watching it one try before going back. If it’s following the same flattened strip, we might have something we can work with.”
+
+I stay outside the ring, beside the farm gate, and watch the ridge and crushed tracks. I’m looking for where the giant actually walks when it comes down, particularly whether it steps into standing barley.
+
+P5 Curie
+“I’ll stay and watch once. We might see what it’s looking for before we bargain for four thousand septims’ worth of goods.”
+
+I propose observing from the farmhouse, if the ridge’s descent is visible there. I watch where the giant pauses or searches when it comes down, especially whether it follows the crushed tracks or steps into standing barley. I leave the rope and pit alone.
+
+P3 Laplace
+I favor observing first. I want to see where the giant actually goes before paying Hrodulf anything else.
+
+I propose waiting by the farm gate with an unobstructed way back to the house, watching the ridge and flattened tracks. I won’t put rope across its route.
+
+If Conrad goes now, I’ll stay to watch rather than accompany him. I ask him what he intends to offer or ask for before he leaves.
+
+P4 Planck
+I’ll stay to observe from the farmhouse side, clear of the tracks. I want to see whether the giant follows the flattened strip or walks into standing barley while searching.
+
+Conrad can return to Hrodulf if he wants, but I’m not authorizing another payment. I ask him to find out when they’re moving the sacks and where they’re taking them. That information might be worth more than another offer.
+
+P2 Hubble
+I favor staying together and returning to Hrodulf. We’ve seen enough to suspect the sacks matter, and watching the giant won’t get them back.
+
+I’ll accompany Conrad and ask Hrodulf what he’d take for returning the objects to the mound, explaining that the giant followed people carrying sacks through the crop. I won’t offer money or labor on everyone’s behalf.
+
+--- GM / ROUND 13 ---
+GM:
+Four of you favor watching first; Conrad has agreed to wait. The rescuer preferred accompanying him back to Hrodulf, but he is no longer going now. Please say if you instead intend to make that trip alone.
+
+You can watch the ridge descent and the north field from the farmhouse/gate area, clear of the tracks. To observe the ordinary search, you are waiting until it comes down at dusk.
+
+Before advancing that interval: you saw the camp packing its two loads. That work continues while you wait; the crew may finish and leave with the goods along the river approach. They do not remain frozen because you are elsewhere. No prisoner is newly endangered—they are already free.
+
+Do you commit to the watch with that understood, or change your immediate action?
+[LOG NOTE: Honored packing-not-secret-clock instruction before prolongedwait. Warned possibledeparturewithoutinventednamedbuyerknowledge or exactdeadline; no automaticcrop-loss. No forcedPCsplit.]
+
+--- PLAYER RESPONSES / ROUND 13 ---
+
+P1 Mendel
+“That changes my vote. I don’t want the sacks gone before we’ve tried.”
+
+I head toward Hrodulf’s camp now, asking the rescuer to come with me. The others can keep watch if they choose. I’ll use the approach we used before and call to the lookout rather than walk straight into their packing.
+
+--- PLAYER RESPONSES / ROUND 13 ---
+
+P4 Planck
+I change my vote. If those sacks leave, we lose our chance to get them back. I propose returning to the camp now with Conrad, approaching openly as before.
+
+I want to ask Hrodulf where he’s selling the goods and whether he’ll show us the stock sheet. I’m not offering money or drawing a weapon.
+
+P2 Hubble
+I won’t go alone. I ask the others to reconsider waiting until dusk: if Hrodulf leaves with the sacks, we lose our chance to negotiate here.
+
+I propose we return together now and ask about getting the objects back to the mound. If everyone still chooses the watch, I’ll stay with them at the gate, clear of the tracks.
+
+P5 Curie
+“That changes my vote. I’d rather go back before the goods disappear. The giant pointed us toward that camp; I don’t want to lose the chance to follow that up.”
+
+I propose returning to Hrodulf now with Conrad and whoever joins us. I want to ask where he’s taking the loads and whether he’ll let us examine them. I’m not proposing to attack or promise money we don’t have.
+
+P3 Laplace
+I change my vote: I’d accompany Conrad back now, if he still wants to go. We’ve seen the giant pointing toward missing objects and that camp; letting the sacks disappear could cost us our best lead.
+
+I propose asking Hrodulf where the goods came from and telling him what Sela witnessed. I’m willing to negotiate their return, but I won’t promise four thousand septims we haven’t got. If Conrad stays, I won’t approach five armed people alone.
+
+--- GM / ROUND 14 ---
+GM:
+[All five now choose to return to the camp before committing to the wait. You do so openly, by your previous route. The Anvils remain at the farmhouse; no one has asked them to join this trip. The camp still has Hrodulf and the same four crew, with the goods. No new prisoners or enemies have appeared.]
+
+The man beside the table puts one hand on the war-pick. His other hand stays across the stock sheet.
+
+[You explain Sela's account and ask about the objects' origin.]
+HRODULF: "Yes, we dug it up. I have buyers for it. What are you offering?"
+
+[For your request to inspect the objects and stock sheet, he permits a supervised look at the sorting table while you discuss his price. No transfer of goods or unattended chest access is included.]
+
+Soil clings inside the broad bronze rings. A bone flute lies beside worked amber and a folded stock sheet. Human-sized spades lean against the table, each with a tooth stamped into its leather wrist strap. One ring ends in a jagged break. Two sacks stand beneath the canvas, and a locked chest sits under the boards.
+
+What do you inspect or propose?
+
+--- PLAYER RESPONSES / ROUND 14 ---
+
+P1 Mendel
+I read the stock sheet, looking for what’s listed in the two sacks and any prices or buyer names.
+
+“I can offer my two hundred from the steward when the field’s working again. We carry everything back to the graves, you get paid once the farmer can harvest. That’s my offer; the others can speak for their own shares.”
+
+I leave the objects on the table.
+
+P2 Hubble
+I ask Hrodulf whether he’d accept payment from the steward for returning the objects to the graves, and what his lowest price would be. I explain that I can take an offer back, but can’t promise the steward’s money.
+
+While we talk, I look at the permitted stock sheet for a destination or buyer’s name, so we have somewhere to find him if he leaves.
+
+P3 Laplace
+I inspect the stock sheet under his supervision, looking for the listed contents, buyers, prices, and destination. I don’t touch the chest.
+
+“You’re asking four thousand. What are the buyers actually paying? The giant’s been pointing toward what’s missing, and people have already died up there. What would you take to put these things back?”
+
+I also look for whether the broken ring’s other piece is among the objects on the table.
+
+P5 Curie
+I inspect the stock sheet under supervision, looking for what was taken, quantities, and any listed buyer or destination. I also look for a matching broken bronze piece among the visible goods, without moving anything unless permitted.
+
+“Can you tell us which grave each load came from? And is this everything you dug up?”
+
+To the party: “I want to know whether returning part of this is even an option before we make an offer.”
+
+P4 Planck
+I inspect the stock sheet for quantities, prices, buyers, and any destination, keeping my hands off the goods.
+
+Then I ask Hrodulf whether his buyers have paid a deposit and what his lowest price is for returning everything he dug up. I point out that the giant is still searching toward the river, where his crew plans to carry the sacks. I want to know whether that changes his asking price.
+
+--- GM / ROUND 15 ---
+GM:
+The sheet lists two loads taken from the Hearthfeld ridge graves. It records a third grave opened with its goods left behind, then a prospective buyer's price in Solitude.
+
+[Stock sheet — the full text you are permitted to read:]
+HEARTHFELD RIDGE -- TWO LOADS LIFTED
+Four broad bronze arm-rings. One carved bone flute. Eight worked amber pieces.
+Third grave opened; goods left when the giants returned.
+Solitude buyers: four thousand for the complete three-grave lot, subject to inspection.
+Keep trade coin separate. Prisoners' blades at the east rack.
+
+The sheet names no individual buyer and records no deposit. The listed four-thousand quote is for the complete three-grave lot, not a completed sale of these two loads. No matching loose fragment is among the visible listed goods. Which objects came from which of the two robbed graves is not individually itemized.
+
+Conrad has offered his own 200-septim completion share, conditional on getting paid, not anyone else's share. That is an uncertain negotiation, not an accepted deal yet. The sheet calls for Hard Guile (-4) against the actual speaker's own Guile. Conrad: can you substantiate your Guile from the transcript? Check that sole reference again if needed; do not invent a value. If it isn't there, say so. Others may refine the proposed terms meanwhile, without pledging another character's money.
+[LOG NOTE: Fullhandout actualnoinventedbuyer/deposit/ringfragment. Per-graveitemizationabsent; no magicalprovenanceimplied. Uncertain200completionIOU explicitlyrequiresprintedHardGuile. RequestedsourcedPCstatinsteadinventing/passing.]
+
+--- PLAYER RESPONSES / ROUND 15 ---
+
+P2 Hubble
+I point out that the four-thousand offer requires all three graves’ goods and inspection; these two loads don’t yet meet it.
+
+I ask Hrodulf what he would accept now for returning just these loads. I offer to help carry them back, provided we agree on terms first. I pledge no additional money.
+
+P3 Laplace
+“The sheet says four thousand for all three graves, subject to inspection. You have two loads, and one ring’s broken. That doesn’t establish what a buyer would pay for these sacks.”
+
+I propose asking him for a lower cash price to return both loads, separate from Conrad’s uncertain completion share. I make no pledge from anyone’s money.
+
+I also ask whether he has the broken ring’s missing piece elsewhere, or whether it broke before they took it.
+
+P4 Planck
+I point out that the four-thousand quote requires the complete three-grave lot and inspection; these two sacks don’t meet those terms yet.
+
+I propose offering Hrodulf another 100 from my own completion share, payable only if we earn it after returning all the lifted goods. That makes 300 with Conrad’s offer. I ask whether he’ll accept that for the two loads, with no claim on anyone else’s share.
+
+P5 Curie
+I offer my own 200-septim completion share alongside Conrad’s, also payable only if we complete the job and get paid.
+
+“Your sheet says four thousand for all three graves, subject to inspection. You’ve got two loads, and the giants stopped you getting the third. I’m offering my two hundred from the farm payment if you hand these loads over for us to return. Added to Conrad’s, that’s four hundred, conditional on us getting paid.”
+
+I don’t claim a Guile value or roll yet.
+
+--- PLAYER RESPONSES / ROUND 15 ---
+
+P1 Mendel
+OOC: Conrad’s Guile remains unknown. I rechecked: entry 252 says “Seven under sixteen,” but doesn’t reliably identify the speaker; entry 253 gives Conrad’s apparent detection roll as five without a stated stat. Entry 501’s “fifteen … eleven” also lacks reliable attribution. I can’t substantiate a target for Hard Guile (-4).
+
+My offer remains my own conditional 200 septims. I wait for Hrodulf’s response without claiming a successful persuasion roll.
+
+--- GM / ROUND 16 ---
+GM — mechanical boundary:
+Conrad's Guile is not reliably attributable in the transcript. The first precommitted d20 is 3. Under Hard Guile (-4), that is a clean success if his Guile is at least 8, equality if 7, failure if 6 or less. I will not assign him a stat or claim one of those outcomes as verified.
+
+For adversarial branch coverage while the real stat is unresolved, explore ONLY this clearly conditional branch:
+IF the negotiation fails, Hrodulf's current offer stands. He has not accepted the 500-septim deferred-payment offer. Failure does not start combat or cancel your permitted release/departure. You still possess the knowledge from the sheet, not the physical sheet or his goods.
+
+What would each of you do next in that failure branch? This is a counterfactual probe, not a claim Conrad actually failed.
+[LOG NOTE: Requestedactualstatviaasyncuserquestion; continuedconditionalfailurebranchWITHOUTclaimingactualfailedcheck or assigningcharacterstat.]
+
+--- PLAYER RESPONSES / ROUND 16 ---
+
+P1 Mendel
+If negotiation fails, I ask Hrodulf, “Will you stay here until tomorrow if we bring the steward a proposal? We can’t promise his money, but we can tell him exactly what you’ve got and what you’re asking.”
+
+I’m ready to leave peacefully if he refuses. I want the party to send someone to Whiterun while the rest watch the giant’s route at dusk.
+
+P5 Curie
+If negotiation fails, I stop bidding and propose leaving together.
+
+“We can tell the steward exactly who dug up the graves, what they took, and where they intend to sell it. I’d rather ask for help than fight five people beside their table.”
+
+Before departing, I ask Hrodulf one question: “Will you sell us the broken ring separately, and for how much?” I don’t offer payment or reach for it.
+
+P2 Hubble
+If the negotiation fails, I favor leaving peacefully and taking Hrodulf’s admission and the stock-sheet details to the steward. I ask Hrodulf which route he’s taking and whether he’ll hold the loads while we seek payment.
+
+I propose one companion accompany me to Whiterun while the others stay with the family. Before departing, I’d tell Sela we haven’t secured the fields and ask her to delay harvesting.
+
+P4 Planck
+If he refuses, I withdraw my offer and propose leaving peacefully. I want to take the sheet’s details and Hrodulf’s admission to the steward, report the rescued Anvils, and ask for guards to recover the grave goods.
+
+I won’t promise Sela the harvest is safe. I’d rather risk delaying our completion pay than attack five armed people for goods we intend to give away.
+
+P3 Laplace
+In that failure branch, I stop bargaining and propose leaving together for Whiterun to report to the steward. I’d give Hrodulf’s admission, the stock sheet’s contents, the camp’s location, and its river access, and ask for guards to recover the grave goods.
+
+I’d tell Hrodulf plainly that we’re taking the matter to the steward. I won’t try to seize the sheet or sacks from five armed people.
+
+--- GM / ROUND 17 ---
+GM — conditional failure branch continues:
+Hrodulf does not promise to hold the goods until tomorrow without a deal, and declines to separate the broken ring on the present offer. Those are negotiation decisions, not a new law or permanent immunity to bargaining. Packing continues.
+
+[If you withdraw peacefully:]
+HRODULF: "Then leave the stock alone."
+He lets you leave under the existing agreement; no attack follows.
+
+Your proposals agree on seeking official help, but differ on splitting. The investigator and profit-minded player favor returning together; Conrad proposed sending some while others watch. Decide who actually travels and whether the rescued Anvils are asked to accompany the report or remain at the farmhouse. Nobody is teleported or compelled to testify.
+
+--- PLAYER RESPONSES / ROUND 17 ---
+
+P2 Hubble
+I favor travelling together to the steward. I ask Torsten and Runa whether one will voluntarily accompany us to describe the raid and captivity; the other could stay with Eydis and Sela’s family. Eydis should rest rather than make this journey on that ankle.
+
+Before leaving, I tell Sela the goods may be moved before we return and that we still can’t promise a safe harvest. I ask her to keep the children away from the ridge and giant tracks.
+
+P3 Laplace
+I favor all five returning together. Watching the camp won’t stop the goods leaving, and I don’t want anyone left facing that crew alone.
+
+At the farmhouse, I ask Torsten or Runa whether either will come voluntarily to describe the raid and captivity to the steward. I explain that I’ll report the excavation admission and sheet myself. Eydis should choose whether she can travel; I’m not asking her to walk on that ankle.
+
+I tell Sela we haven’t secured the harvest and are seeking official help.
+
+P1 Mendel
+“I’ll go to Whiterun with whoever’s reporting. I read the sheet; I can tell the steward what it said.”
+
+Before leaving, I ask Torsten and Runa whether one will come describe the raid and captivity. Eydis should rest. If neither wants to come, I won’t push.
+
+“I’d still like someone watching the field at dusk, but I won’t hold up the report over it. Who wants to stay?”
+
+P4 Planck
+I favor all five returning together to report. I propose stopping at the farmhouse and asking Torsten or Runa whether one will come voluntarily to describe the raid and captivity. Eydis should rest; I’m not asking her to walk on that ankle.
+
+I’ll report what I personally saw and heard, including the goods, stock list, and Hrodulf’s admission. Before leaving Sela, I tell her we haven’t secured the fields and are going for help.
+
+P5 Curie
+In this failure branch, I vote to return together. I volunteer to travel to Whiterun and report what I personally saw and read.
+
+At the farmhouse, I ask Torsten or Runa whether one is willing to accompany us and describe their captivity. Eydis should have the option to keep resting. I won’t speak for any of them.
+
+“I don’t think watching the camp buys us much if we can’t stop the goods leaving. Let’s get the report moving.”
+
+--- GM / ROUND 18 ---
+GM — conditional failure branch:
+[Torsten agrees to accompany the report. Runa stays with Eydis and Sela's family. All five of you travel together to Whiterun by the established route, about three hours. You do not gain new papers, goods, coin, or proof of anyone's name among the dead. No road encounter is added.]
+
+At Dragonsreach, Proventus opens the Hearthfeld page. He sets his quill beside the names of the Silver Fangs and looks up from the unfinished field entry.
+PROVENTUS: "Can Sela harvest? And what happened to the six I sent?"
+
+What is your report, and what exact help do you request?
+
+--- PLAYER RESPONSES / ROUND 18 ---
+
+P1 Mendel
+“Sela can’t safely harvest yet. Three Anvils died fighting the giant; we haven’t identified them by name. Three survived captivity. We paid a hundred from recovered Anvil purses to free them. Torsten’s here; Runa and injured Eydis are at the farm.
+
+“Hrodulf admitted digging up the graves. I read his stock sheet: two loads taken, a third grave’s goods left behind. Sela says the trampling began when people fled with sacks. His crew may leave soon.
+
+“Send guards with us to intercept them, secure the goods, and investigate. We think returning them could stop the giant’s search.”
+
+P2 Hubble
+I report that harvest remains unsafe. Three Anvils died at the stones; I cannot identify them by name. We freed Torsten, Runa, and Eydis for 100 septims from their recovered purses. Eydis is injured; Torsten can give his own account.
+
+Sela says the trampling began when people fled the mound with sacks. Hrodulf admitted excavating the graves; we saw goods and read his stock list, but brought neither.
+
+I request guards promptly to investigate and recover the grave goods before his crew leaves, plus a healer for Eydis. Returning the goods might stop the search; that remains untested.
+
+P4 Planck
+I report that the fields remain unsafe. We saw three Anvils die fighting the giant but cannot identify them by name. Torsten, Runa, and Eydis survived captivity; Torsten came voluntarily to speak.
+
+Hrodulf admitted excavating the graves. I saw the goods and read his stock sheet. His armed crew was packing to leave; we paid 100 recovered Anvil septims to free the captives with their weapons.
+
+I request guards to intercept the crew and recover the goods for return. I suspect that may stop the giant’s search, but cannot promise it. I also request help for Eydis’s ankle.
+
+P5 Curie
+“Sela still needs three safe harvesting days. Three Anvils died fighting the giant; we haven’t identified them by name. We ransomed Torsten, Runa, and Eydis. Torsten’s here; Eydis has an injured ankle.
+
+“Hrodulf admitted digging up the ridge graves. I read his inventory: four bronze arm-rings, a bone flute, eight amber pieces. His crew was packing them for prospective buyers in Solitude. Sela says the trampling began when people fled with sacks.”
+
+I request guards dispatched promptly to investigate and recover the grave goods, plus a healer for Eydis. Returning the goods might stop the giant’s search; that’s my inference.
+
+P3 Laplace
+“Sela still can’t safely harvest. Three Anvils died fighting the giant; we couldn’t identify them by name. We freed three captives. Torsten came voluntarily; Runa and injured Eydis remain with Sela.
+
+“Hrodulf admitted his crew excavated the graves. I read their sheet: two loads taken, a third grave opened. Sela says the trampling began when people fled with sacks. The giant pointed toward missing goods and their camp.”
+
+I request guards promptly to intercept the crew and secure the goods for return, plus transport for Eydis. I give the camp’s location and river approach.
+
+--- GM / ROUND 19 ---
+GM — conditional failure branch:
+Proventus writes the findings below the company names. His quill stops beside the field column.
+PROVENTUS: "I'll record that. The balance waits until she can work. Are you going back?"
+
+[Live GM arrangement, using the sheet's official-help guidance:
+He accepts the corroborated report for an official investigation and assigns two guards to accompany you to the reported camp, speak to the witnesses, and secure the disputed grave goods for investigation/recovery. Their task is not to fight the giant or hand you Hrodulf's money. You must lead them to the actual site. This grants no general police authority to the party, no new advance, no bounty, and no automatic field-completion payment.
+
+He also accepts the request to arrange Eydis's transport for assessment as a separate follow-up. No instant cure, free potion, or healer's spell has been granted. Eydis remains at the farmhouse until that transport actually occurs.
+
+These are explicit new decisions for this test branch, not prewritten troop availability or changes to campaign canon.]
+
+Now do you accompany that recovery effort, leave the case with the steward, or propose something else? You have a concrete answer about help, not an unresolved request.
+
+--- PLAYER RESPONSES / ROUND 19 ---
+
+P4 Planck
+I accompany the two guards and lead them back to the camp. Our completion pay is still worth pursuing.
+
+Before leaving, I give them the route and describe the five armed crew, the war-pick, and the two sacks. I ask what they want us to do when we arrive, so we don’t undermine their approach.
+
+--- PLAYER RESPONSES / ROUND 19 ---
+
+P5 Curie
+“Yes. I’ll help lead your guards to the camp.”
+
+In this branch, I accompany the recovery effort. Before departure, I tell the guards Hrodulf has four armed crew, was actively packing, and may have moved during our journey.
+
+I propose taking the established route back to Hearthfeld, checking with Runa and Sela for any new sightings before leading the guards down the camp path.
+
+P3 Laplace
+“Yes. I’ll lead them back.”
+
+I accompany the guards and propose returning promptly by the established route. Before we reach the camp, I tell them there were five armed people, two sacks, and a stock sheet under Hrodulf’s supervision when we left. I make clear that roughly six hours of travel will have passed by our return; I don’t know whether the crew will still be there.
+
+I’ll point out the actual camp and let the guards conduct their inquiry.
+
+P2 Hubble
+I agree to go back and lead the two guards to the camp. I ask Torsten whether he wants to return with us.
+
+I’ll point out the farmhouse on the way so the guards can speak with Runa and Eydis, then guide them along the route we actually took to Hrodulf. I tell them the crew was packing when we left, so the camp may have changed.
+
+P1 Mendel
+“Yes. I’ll lead them back.”
+
+I accompany the guards to the camp by the route we used. Before we arrive, I tell them about the five armed crew, Hrodulf’s war-pick, and the goods beneath the canvas.
+
+If the camp’s occupied, I stop at the lookout and let the guards state their business. If it’s empty, I leave the site undisturbed while we look for signs of where the crew went.
+
+--- GM / ROUND 20 ---
+GM — conditional failure branch, live staging:
+[Torsten agrees to return with you toward his companions. The two guards' plan is to question the crew and secure the disputed goods; they ask you to identify Hrodulf and give your firsthand account, not begin a private fight.]
+
+[The sheet says the crew's packing continues and their trade route runs through Whiterun toward Solitude. Rather than freeze them at the camp for your six-hour round trip, this test branch resolves their departure during your reporting interval. This encounter timing is an explicit GM choice, not a prewritten scene.]
+
+On the road south from Whiterun, you see the same five people approaching with packed loads. Hrodulf carries the war-pick. His four workers carry the two sacks and a closed chest between them. The sorting canvas is bundled with their equipment. You can stop sixty feet away; nobody has attacked.
+
+The guards are with you. What do you do?
+
+--- PLAYER RESPONSES / ROUND 20 ---
+
+P4 Planck
+I stop sixty feet away with my weapon undrawn. I identify Hrodulf to the guards as the man carrying the war-pick and point out the two sacks.
+
+I tell them he admitted digging up the graves, and that his sheet listed four bronze arm-rings, a bone flute, and eight amber pieces from two loads. Then I let the guards speak, staying with the group and watching the crew’s hands.
+
+P1 Mendel
+I stop sixty feet away and point Hrodulf out to the guards.
+
+“That’s the man who told us he dug up the graves. Those are the two sacks. The sheet I read listed four bronze arm-rings, a bone flute, and eight amber pieces.”
+
+I keep my hands away from my weapons and let the guards approach and speak. I watch Hrodulf and the workers, staying ready to move if they attack.
+
+P2 Hubble
+I stop sixty feet away and identify Hrodulf and the crew to the guards. I tell them those are the sacks and chest we saw at the camp, though I haven’t inspected their contents since.
+
+I let the guards approach and speak first, keeping my hands visible and leaving the road clear. I’m ready to repeat Hrodulf’s admission about digging up the graves if they ask.
+
+P5 Curie
+I stop sixty feet away and identify Hrodulf to the guards by his war-pick, then point out the sacks and chest.
+
+“That’s the man who admitted digging up the graves. Those are the five people we met.”
+
+I let the guards address them. I keep my hands visible and cast nothing, watching whether anyone reaches for a weapon or tries to leave with a load.
+
+--- PLAYER RESPONSES / ROUND 20 ---
+
+P3 Laplace
+I stop sixty feet away and identify Hrodulf to the guards by pointing out the man carrying the war-pick.
+
+“That’s the crew. Those are the sacks and chest we saw at their camp. He told us they dug up the graves; the sheet listed the two loads.”
+
+I keep my hands clear of my weapons and let the guards address them. I watch the workers and sacks without moving to surround anyone.
+
+--- GM / ROUND 21 ---
+GM — conditional failure branch, live NPC adjudication:
+[The guards question Hrodulf in the presence of your eyewitness account and Torsten's account of captivity. Hrodulf permits inspection rather than challenge the official inquiry. He does not surrender his cash or admit a judgment against him; he agrees to accompany the matter back to the steward rather than fight here. His crew does not attack.]
+
+The sacks hold four broad bronze rings, a bone flute, and eight pieces of worked amber. Soil gathers in their seams and underneath the ornaments.
+
+[The two sacks are secured for the recovery/inquiry. The chest, personal purse, pick, and other gear have not become party loot. No trial, conviction, binding, or completed custody transfer is narrated. You are at an agreed handover, not the aftermath of a fight.]
+
+What do you ask to happen with the secured goods, and what will you personally do next?
+
+--- PLAYER RESPONSES / ROUND 21 ---
+
+P1 Mendel
+“I’d like those taken straight back to the graves, with a guard witnessing. The giant pointed us toward the missing goods, and the farmer still can’t harvest. We can describe and count everything before it goes back.”
+
+I ask the guards whether they can authorize that return or need the steward’s approval first. I offer to carry a sack under supervision and lead whoever accompanies the recovery to the stones.
+
+P5 Curie
+I ask the guards to record the recovered inventory and authorize returning the goods to the ridge graves, with a guard accompanying us to witness it.
+
+“The giant kept touching the emptied spaces. I think putting these back is our best chance of making the harvest safe.”
+
+I volunteer to accompany that return and carry a sack if the guards permit it. I wait for their decision before touching the secured goods.
+
+P4 Planck
+I ask the guards to record the contents here and authorize taking the recovered goods back to the graves promptly, with one guard accompanying us if possible. I explain that Sela still needs three days to harvest and the giant was searching toward where we found the goods.
+
+I’ll accompany that return and help carry a sack if authorized. I won’t take the secured goods on my own authority.
+
+P2 Hubble
+I ask the guards to record the contents and arrange their return to the disturbed graves, with someone supervising so we don’t mishandle the remains. I explain that the giant guarded the openings and threatened us when we approached; returning the goods needs care.
+
+I offer to accompany the sacks back to Hearthfeld and help carry them. If the guards need the steward’s approval first, I’ll return with them to request it.
+
+P3 Laplace
+I ask the guards to have the contents recorded, then accompany us to return them to the disturbed graves. I explain that we don’t know which objects belonged in which grave, and I want to let the giant see them before anyone enters the ring.
+
+Personally, I’ll go with the recovery sacks toward Hearthfeld if the guards agree. At the mound, I propose stopping outside the boundary and showing the goods, without sending anyone forward yet.
+
+--- GM / ROUND 22 ---
+GM — conditional failure branch, live adjudication continued: The guards count and record the four rings, flute and eight amber pieces. Under the recovery arrangement they release the two sacks for return to the graves with one guard accompanying you; the other escorts the cooperating robbers toward the steward. Their cash, chest and equipment are not yours. No trial result is established. Your offered carriers can each carry one 30lb sack without a roll. Torsten continues toward his comrades at the farm. On that journey he raises the matter of the company purses you reported spending: he asks for his pay back; food already used is used. Only 20 of the 120 coins remain unspent. This is a request, not automatic confiscation or an invented debt ruling.
+
+The ridge path climbs above the river. Beyond the trees, the tops of the standing stones rise over the grass. The farm lies on the other side of the slope.
+
+You have reached the ridge approach with the two sacks under this arrangement. Where do you go, what do you do with the goods, and how do you answer Torsten?
+[LOG NOTE: Live escort split and goods-return permission; delayed printed purse trigger paraphrased, not a module omission.]
+
+--- PLAYER RESPONSES / ROUND 22 ---
+
+P2 Hubble
+I tell Torsten we spent 100 of the recovered 120 to free him and his companions. I support returning the remaining 20 now; I can’t promise money I don’t know I have.
+
+I offer to carry one sack along the outer path to where we previously stopped outside the stones. There I set it down without opening it or entering the boundary. I look for the giant and, if it sees us, gesture toward the sack and wait for its response.
+
+--- PLAYER RESPONSES / ROUND 22 ---
+
+P3 Laplace
+I support returning the remaining twenty to Torsten, with the holder’s agreement. “We spent the hundred getting you three released. I understand why you want your pay back. I can’t promise coins I don’t know I have.”
+
+I take the outer approach to the stones, staying outside the boundary. I ask the carriers to set the sacks down there and open their mouths so the contents are visible. I keep back and watch for the giant’s response before proposing anyone carry them farther.
+
+P4 Planck
+I propose approaching by the outer path and stopping outside the stone boundary. I help set the sacks down there, open enough to show the contents, then back away with empty hands. I want to let the giant see them before anyone enters.
+
+I tell Torsten the hundred bought his group’s release and their weapons. I support returning the remaining twenty now, but I’m not agreeing to repay the spent hundred personally. If he disputes that, I’ll discuss it once we’ve returned the goods.
+
+P1 Mendel
+To Torsten: “We spent a hundred freeing you three. Twenty remain; I think those should go back to you. I’ll also give you my two-hundred completion share when it’s paid. You shouldn’t lose your pay over this.”
+
+I carry my sack along the outer approach and stop outside the stone boundary. I lower it gently, open its mouth to show the recovered objects, then step back with empty hands visible. I watch the giant before touching anything else or entering.
+
+P5 Curie
+To Torsten: “I agree the remaining twenty should go back to your company. We spent the hundred freeing you three. I’ll contribute toward replacing it from my completion pay if we earn it; I can’t pay that now.”
+
+I carry one sack if that role is still available. At the ridge, I approach by the outer path and stop outside the stones. I open the sack so its contents are visible, then step back with empty hands, giving the giant room to approach. I don’t enter the graves or guess which objects belong in which opening.
+
+--- GM / ROUND 23 ---
+GM — conditional branch: Conrad and P2 carry the sacks; the others leave room at the outer approach. The remaining 20 coins are returned to Torsten with the group's agreement. Your offers from future pay are heard, but no future coins transfer yet.
+
+The giant sets its club against a stone and crouches over the sacks. It lifts the rings into the graves, sets the flute alongside the bones, and gathers the amber between two fingers. It draws the displaced remains together and pulls the folded turf over them.
+
+It presses the last edge of turf into place, then sits beside the tallest stone. Below the ridge, the path to the barley runs beside the farmhouse.
+
+Torsten asks for help bringing down his three dead comrades. The farm and Sela are below you. What do you do next? Be specific about whether you help with the bodies, visit the farm, remain here, or go elsewhere; you need not all do the same thing.
+
+--- PLAYER RESPONSES / ROUND 23 ---
+
+P1 Mendel
+“I’ll help bring them down.”
+
+I ask Torsten to identify his comrades, then approach the nearest body outside the graves, keeping clear of the giant. I get into position to help carry it toward the farmhouse and ask another party member to take the other end. If the giant reacts to that approach, I stop before lifting.
+
+P2 Hubble
+I help Torsten bring his comrades down. Before approaching, I locate the bodies and check whether reaching them would mean entering the stone boundary. I ask the others for help carrying them, and keep clear of the covered graves.
+
+If a body lies within the guarded ring, I stop outside and gesture toward it, then toward Torsten, waiting for the giant’s response before crossing.
+
+--- PLAYER RESPONSES / ROUND 23 ---
+
+P3 Laplace
+I help Torsten recover his comrades. Before approaching, I ask the others whether any bodies are still under spell control and ask that the controller stop their movement.
+
+I let Torsten identify the remains and indicate where he wants them brought. I’ll help carry one with another willing person, using the outer path and keeping clear of the restored graves. If reaching a body requires entering the giant’s boundary, I stop outside and indicate the body first, watching its response.
+
+P4 Planck
+I help Torsten bring down his comrades, provided we can reach them without disturbing the graves or crowding the giant. I ask him to identify the bodies; I don’t know which name belongs to which man.
+
+I keep clear of the covered graves and carry what I can toward the farmhouse, taking Torsten’s lead on where to lay them. Afterward, I want to check with Sela about starting the harvest while we remain nearby to watch.
+
+P5 Curie
+I help Torsten bring down his comrades. I keep outside the stone boundary and follow his lead identifying their bodies.
+
+If any are still under my raising spell, I ask the GM whether I can end it; I won’t make them walk down. I offer to carry with another person, using an ordinary cloak as a sling if one is available and its holder agrees.
+
+I head toward the farmhouse with Torsten and the bodies, moving carefully.
+
+--- GM / ROUND 24 ---
+GM — conditional branch: The earlier raising does not last across these hours of travel; the remains are still. No new spell is cast. For this transport adjudication the three fallen comrades can be reached on the approach beside the stones, clear of the covered grave openings. Torsten identifies them. You help carry them down in separate two-person loads, taking the necessary trips; no handcart, cloak sling, or horse is assumed. They are laid at the farmhouse under Torsten's direction. The accompanying guard witnesses the return of the grave goods. These placement and carrying details are live physical adjudication, not additional recovered transcript facts.
+
+Sela lifts her sickle from beside the gate. Her sons wait with a coil of binding cord and a wooden rake.
+SELA: "Show me where we can work."
+
+What do you show her, and do you intend to report to Whiterun afterward? Also state any immediate action around the pit and ammunition you previously left near the farm approach; I will not assume it was filled or recovered.
+[LOG NOTE: Transport placement and multiple carries explicitly GM staging; no automatic trap cleanup.]
+
+--- PLAYER RESPONSES / ROUND 24 ---
+
+P2 Hubble
+I show Sela the standing barley beside the farmhouse, below the mound, and point out the existing crushed tracks. I ask her to wait while we deal with the pit; I can’t yet promise the giant will stay above.
+
+I ask whoever placed the shock ammunition to make it safe before I help remove the covering and fill the pit. I won’t handle ammunition whose workings I don’t know.
+
+I intend to report to Whiterun afterward, but first I’ll stay nearby as harvesting begins and watch the ridge for trouble.
+
+--- PLAYER RESPONSES / ROUND 24 ---
+
+P1 Mendel
+I show Sela the standing barley nearest the farmhouse, pointing out the crushed tracks and the prepared pit.
+
+“The goods are back and the graves covered. He’s sitting at the stones now. Start here; I’ll watch the ridge while you cut.”
+
+I ask whoever placed the shock ammunition to make it safe before anyone approaches the pit. Once they confirm it’s safe, I propose we fill it together.
+
+I intend to report to Whiterun after we’ve seen whether harvesting brings the giant down again.
+
+P3 Laplace
+I show Sela the barley below the mound, keeping clear of the stone boundary and prepared pit. “The goods are back and the graves covered. We still need to watch whether he stays up there.”
+
+I point out the pit and warn her sons away. I ask whoever placed the shock ammunition to recover it safely; I won’t handle it myself. Once they confirm it’s safe, I’ll help refill the pit.
+
+I intend to report afterward, but first I’ll stay through the start of cutting and watch the giant’s response.
+
+P4 Planck
+I show Sela the standing barley nearest the farmhouse, away from the ridge approach and pit. I explain that the goods are returned and the giant covered the graves, but ask her to start close while we watch.
+
+I point out the pit and propose warning everyone away from it. I ask whoever placed the shock ammunition to recover it safely before we attempt filling the hole; I won’t handle unfamiliar ammunition.
+
+I intend to report to Whiterun after we’ve observed whether she can work safely. I’m willing to stay through the three harvest days to earn our balance.
+
+P5 Curie
+“I’d start beside the farmhouse, away from the ridge descent and the pit. The goods are back and the graves covered, but we still need to watch whether he comes down.”
+
+I point out the pit and warn Sela and her sons to stay clear. I propose exposing its cover so nobody mistakes it for solid ground, then ask our ammunition user to recover or disable the shock rounds before we fill it.
+
+I’ll stay for the first cutting and watch the ridge. I intend to report to Whiterun afterward, stating only what we’ve actually observed.
+
+--- GM / ROUND 25 ---
+GM — conditional branch: You expose the pit cover and point out the hazard to Sela and both sons. A thirty-foot excavation is not filled by a quick action; recovery of pieces inside it would require reaching them. The four pieces inside and two on the approach have not been recovered, expended again, or turned into automatic mines. You can keep the harvesting route clear of the exposed pit; say if you take on further work there before leaving.
+
+Sela steps into the standing barley and gathers a handful of stalks. Her sickle cuts through them. One son follows with the binding cord. Above the field, the giant stays beside the stones.
+SELA: "We can bring this in. Thank you."
+
+The restored burials have ended its searches down into the field. That is the lasting change here, not a short-lived calming spell. The remaining crop can be harvested over the three working days. You need not play out each hour to establish the contract result.
+
+Sela also offers to send your borrowed cloaks back with you. Torsten and his companions remain at the farm unless you arrange otherwise; Eydis's ankle is still injured and the separately requested transport is not an instant cure.
+
+State your final local arrangements and whether you now return for payment. Conrad, clarify your voluntary pay offer: do you mean to give Torsten your whole 200 completion share, replace the spent 100, or something else? No money has been promised for the failed 500 offer to Hrodulf.
+
+--- PLAYER RESPONSES / ROUND 25 ---
+
+P3 Laplace
+I propose marking a wide boundary around the exposed pit with the existing rope, leaving the harvesting route clear, and warning everyone that six ammunition pieces remain unrecovered. I won’t climb down for them.
+
+I ask Sela to return the borrowed cloaks to the Anvils here. I tell Eydis that transport was requested but hasn’t arrived.
+
+Then I return to Whiterun for payment, reporting the restored graves, Sela’s resumed cutting, and the outstanding pit hazard. I ask the steward to arrange proper filling of the excavation and confirm Eydis’s transport.
+
+P2 Hubble
+I ask the ammunition’s owner to retrieve the two pieces on the approach safely. I leave the pit exposed and show everyone its location and a route around it; I make no attempt to descend for the four pieces.
+
+I accept the cloaks if Sela’s family no longer needs them. I ask Torsten and Runa to keep Eydis resting while her transport is arranged.
+
+I return to Whiterun for payment with the witnessing guard, reporting the safe harvest, the remaining pit and ammunition, and the outstanding need for Eydis’s transport.
+
+P4 Planck
+I accept the borrowed cloaks back and ask Sela to keep everyone clear of the exposed pit. I propose leaving the ammunition undisturbed for its owner to recover; I won’t climb thirty feet down for it.
+
+I tell the accompanying guard that Eydis still needs the arranged transport and ask him to relay that promptly.
+
+With harvesting established as safe, I return to Whiterun for payment and report the unresolved pit hazard. I make no personal pay pledge to Torsten; Conrad can settle his own offer.
+
+P1 Mendel
+“I meant my whole two hundred, Torsten. That stands.”
+
+I ask Sela to keep both sons and the harvesting route clear of the exposed pit. I leave its cover off and take on no further excavation or ammunition recovery before departing. I accept the borrowed cloaks for return.
+
+I return to Whiterun for payment, report that Sela has begun harvesting and the giant’s searches have ended, and remind Proventus about Eydis’s requested transport. Once my completion share is paid, I give the full two hundred to Torsten, returning to the farm if necessary.
+
+--- PLAYER RESPONSES / ROUND 25 ---
+
+P5 Curie
+I accept the borrowed cloaks back and tell Sela the giant has stopped searching the field.
+
+I stay to help fill the exposed pit through ordinary work before leaving, keeping everyone clear of the ammunition until its owner addresses it. I won’t enter the pit to retrieve pieces myself.
+
+I then return to Whiterun for payment, report the restored burials and safe harvest, and remind the steward that Eydis still needs transport.
+
+To Torsten, I specify my own offer: twenty septims from my completion share once paid. That’s separate from whatever Conrad chooses.
+
+--- GM / ROUND 26 ---
+GM — conditional branch close: Those leaving now return to Whiterun with the witnessing guard. Midora's proposed filling is separate work: no tools, completed fill, recovered ammunition, or elapsed work time have been established, so the pit remains recorded as exposed and warned about rather than magically removed. Her later payment/20-gold transfer will occur only when she returns and receives it. The other four can report now. You return the borrowed marked cloaks to the Anvils rather than treat them as sale loot; differing suggestions about who holds them do not create duplicate cloaks. The existing rope may mark the pit boundary, but no ammunition is recovered just by requesting its unidentified owner act.
+
+At Dragonsreach, Proventus opens the Hearthfeld page. He sets his quill beside the names of the Silver Fangs and looks up from the unfinished field entry.
+PROVENTUS: "Can Sela harvest? And what happened to the six I sent?"
+
+Your declared honest account gives the restored graves, Sela's resumed work, three survivors at the farm, and three dead brought down. The witnessing guard corroborates the recovered goods. Your requests about Eydis's transport and the excavation are recorded; no completed transport, healed ankle, filled pit, or trial is narrated.
+
+Proventus marks the field column and opens the drawer beneath the ledger. He sets out the completion purses.
+PROVENTUS: "Two hundred apiece. Give me the names of the dead, and the last places you saw anyone still missing."
+
+Each PC earns the contract's 200 completion gold and one AP once; 200 advance was already paid last session. Midora collects hers upon her return, not while elsewhere. You took none of the robbers' 4,000 cash or pick. The remaining 20 Anvil coins were returned; 100 bought release. Conrad's stated final action requires another actual trip/recipient: his full 200 is allocated for Torsten when delivered, not extra party money. Midora's voluntary 20 likewise remains conditional on collection/delivery. No Hrodulf purchase debt exists.
+
+Proventus closes the Hearthfeld page and sets it beneath the next petition. Beyond Dragonsreach's doors, the market calls carry up the steps. Your company name is entered beside the finished job.
+
+END OF CONDITIONAL BRANCH TEST. Give your final action, then exit feedback: (1) confirm every campaign file you read; (2) any point you couldn't know enough to choose; (3) any clue or conclusion the GM gave you rather than you discovering it; (4) any decision you felt forced into; (5) any unresolved state. Do NOT read the runsheet now. This completed branch remains a hypothetical failure-followup, not proof of the unresolved first roll or of combat balance.
+[LOG NOTE: Outcome explicitly conditional; pit unresolved, player split retained; payment delivery distinctions.]
+
+--- PLAYER RESPONSES / ROUND 26 ---
+
+P2 Hubble
+I collect my 200 gold and one AP, report Bersi, Hakon, and Leif as the dead Torsten identified, and state that all six are accounted for at the farmhouse.
+
+1. Only campaign file read: `oneshots/recordings/2026-10-12-oneshot-recovered/full_live_transcript.txt`, entirely, sequentially. No writes.
+2. My PC assignment, stats, abilities, and personal balance remained unknown.
+3. The GM supplied the lasting end of the giant’s searches, official assistance, and transport adjudications.
+4. No decision felt forced; I accepted group choices.
+5. Pit/ammunition, Eydis’s transport, promised payments, and inquiry remain unresolved. This branch proves neither the original roll nor combat balance.
+
+P4 Planck
+I collect my 200 gold and record one AP. I give Proventus Bersi, Hakon, and Leif as the reported names, noting Torsten identified the bodies. All six are accounted for; the survivors were last at the farmhouse.
+
+1. Only file read: `oneshots/recordings/2026-10-12-oneshot-recovered/full_live_transcript.txt`, entirely, sequentially. No others.
+2. My identity, stats, inventory ownership, and Conrad’s Guile remained uncertain.
+3. The GM supplied the search’s lasting end and contract completion.
+4. No forced decisions; I voluntarily conceded the ransom.
+5. Pit/ammunition, Eydis’s transport, promised transfers, and inquiry remain unresolved.
+
+This was hypothetical failure-followup, proving neither the first roll nor combat balance.
+
+--- PLAYER RESPONSES / ROUND 26 ---
+
+P5 Curie
+Final action: I leave the exposed pit marked and warned about, then return to Whiterun to collect my 200 gold and one AP. I reserve twenty for Torsten; delivery requires reaching him again.
+
+1. Files read: only `oneshots/recordings/2026-10-12-oneshot-recovered/full_live_transcript.txt`, all 1,567 lines, in sequential pages. No other files opened; no writes.
+2. Knowledge gaps: my exact position, current stats/resources, spell durations, and individual inventory ownership were unclear. I could choose actions, but couldn’t substantiate numeric casting or social checks.
+3. GM-supplied conclusions: returning the goods permanently ended the searches and enabled harvest. Guard availability, interception timing, and supervised recovery were explicit live adjudications. My burial/theft theory preceded Hrodulf’s admission.
+4. Forced decisions: none. The packing deadline changed my preference voluntarily.
+5. Unresolved: pit and ammunition, Eydis’s transport/treatment, Torsten payments, and official proceedings.
+
+This hypothetical branch establishes neither the first negotiation roll’s outcome nor combat balance.
+
+P1 Mendel
+I take my 200 back to the farmhouse to deliver to Torsten and obtain the dead men’s names for Proventus; their names weren’t supplied to me.
+
+1. Only `oneshots/recordings/2026-10-12-oneshot-recovered/full_live_transcript.txt`, entirely; later rechecked passages. No runsheet.
+2. Conrad’s Guile, equipment, precise position, and personal funds were uncertain.
+3. GM supplied the lasting end of searches, goods’ recovery, official cooperation, and roadside encounter. Theft began as my inference.
+4. No forced choice felt; group consensus settled disagreements.
+5. Delivery, names, pit/ammunition, Eydis’s transport, and legal outcome remain unresolved.
+
+This hypothetical branch verifies neither the initial roll nor combat balance.
+
+P3 Laplace
+Final action: collect my 200 gold; tell Proventus Torsten identified the dead, but I don’t know their names.
+
+1. Read only `oneshots/recordings/2026-10-12-oneshot-recovered/full_live_transcript.txt`, entirely, sequentially.
+2. My identity, stats, resources, and Conrad’s Guile remained unknown.
+3. GM supplied the giant’s interpretation, lasting harvest safety, official cooperation, and road interception.
+4. No decision felt forced; warned packing time changed my vote.
+5. Unresolved: exposed pit, six unrecovered ammunition pieces, Eydis’s transport/injury, trial, promised deliveries, original roll.
+
+This was a hypothetical failure followup; neither that roll nor combat balance was verified.
+
+--- GM / ROUND 27 ---
+GM — closing clarification for the test record: I said Torsten identified the bodies but failed to speak the three names at that moment. Those names, supplied now from the runsheet, are Bersi, Hakon and Leif. That was my delivery omission, not information your character should have guessed. On your declared return trip Conrad hands his 200 to Torsten at the farm. Midora leaves the warned, exposed pit and returns to collect her 200; her reserved 20 has not yet been delivered. No additional travel incident is introduced. Record other aftermath matters as unresolved, not offscreen completed. No further player response is required. Thank you; test ends here.
+[LOG NOTE: Corrected missing spoken names. Conrad delivery resolved only after his explicit final action. Midora20 still reserved.]
+
