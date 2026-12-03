@@ -1,0 +1,7 @@
+[0m
+> build · big-pickle
+[0m
+<tool_call tool=functions.write>
+  <param name="content">OK</param>
+  <param name="filePath">C:\Users\fbrown\Projects\Frogs-5-skyrim\scratch\.panel-smoke\smoke-big-pickle.txt</param>
+</tool_call>DONE

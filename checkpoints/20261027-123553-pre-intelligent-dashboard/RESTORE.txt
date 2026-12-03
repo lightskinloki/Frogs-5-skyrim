@@ -1,0 +1,15 @@
+PRE-INTELLIGENT-DASHBOARD CHECKPOINT
+Each ZIP contains the complete file snapshot except these directory names:
+.git, node_modules, dist, checkpoints, .test_tmp, __pycache__, .pytest_cache, .venv, venv
+Reparse points are excluded. All archived file contents were SHA256 verified.
+Git bundles preserve committed history; ZIPs preserve dirty and untracked files.
+This does NOT capture live browser localStorage, IndexedDB, or browser permissions.
+These archives are local and may contain private local configuration. Do not upload them.
+
+RESTORE SAFELY:
+1. Extract the relevant ZIP into a NEW empty directory, not your working checkout.
+2. Compare files there against its manifest and the current checkout.
+3. Reinstall dependencies using the package lock; generated dependencies are excluded.
+4. Copy selected original files back only after preserving any newer work.
+For committed history, git clone the matching .bundle into another NEW directory.
+Do not use git reset/clean to restore uncommitted work: it lives in the ZIP.

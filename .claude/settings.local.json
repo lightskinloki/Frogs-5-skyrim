@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"/c/Users/fbrown/Projects/Frogs-5-skyrim\" && find . -type f -not -path './.git/*' -iname '*template*')",
+      "Bash(python -c ' *)",
+      "Bash(python -)",
+      "Bash(git add *)",
+      "Bash(git commit -m 'Character arc canon: Sentient Sword, Hound and the Wolf, Liar and the Lock, Winter Ledger, Ismara *)",
+      "Bash(git push *)",
+      "Bash(grep -E \"\\\\.\\(md|txt|rtf\\)$\")",
+      "Bash(xargs grep -l \"Plan in scratch\\\\|freeze source\\\\|Runsheet\\\\|scene completeness\")",
+      "Bash(xargs grep -l \"dragon\")",
+      "Bash(xargs grep -l \"scout\\\\|dragon\\\\|patrol\\\\|encounter\\\\|reactive\")",
+      "Bash(xargs grep -l \"scout\\\\|dragon\")",
+      "Bash(\"/c/Users/fbrown/AppData/Local/agy/bin/agy.exe\" *)",
+      "Bash(git commit -q -m 'Backup snapshot: Chapter 30 draft, Ch.29 additions, Fire B module/runsheet edits, congress + Jev scratch work *)"
+    ]
+  }
+}

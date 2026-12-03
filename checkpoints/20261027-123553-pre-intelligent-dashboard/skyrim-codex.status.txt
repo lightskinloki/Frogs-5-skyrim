@@ -1,0 +1,35 @@
+ M src/components/character/CharacterDashboard.tsx
+ M src/components/combat/player/PlayerCombatPortal.tsx
+ M src/components/gm/GMDashboard.tsx
+ M src/components/gm/builder/BlockEditor.tsx
+ M src/components/gm/builder/ModuleBuilder.tsx
+ M src/components/gm/play/LivePlay.tsx
+ M src/components/gm/runsheet/DirectorView.tsx
+ M src/components/gm/runsheet/RunsheetView.tsx
+ M src/components/gm/runsheet/SceneBlockRenderer.tsx
+ M src/data/skills.ts
+ M src/types/campaign.ts
+ M src/utils/actionUtils.ts
+ M src/utils/sceneBlocks.ts
+?? scripts/test-equipment-form.cjs
+?? src/components/gm/builder/AdvancedForge.tsx
+?? src/components/gm/builder/wizard/CoachPanel.tsx
+?? src/components/gm/builder/wizard/Glossary.tsx
+?? src/components/gm/builder/wizard/GuidedWizard.tsx
+?? src/components/gm/builder/wizard/Home.tsx
+?? src/components/gm/builder/wizard/Overview.tsx
+?? src/components/gm/builder/wizard/SetupView.tsx
+?? src/components/gm/builder/wizard/coach.ts
+?? src/components/gm/builder/wizard/copy.ts
+?? src/components/gm/builder/wizard/history.ts
+?? src/components/gm/builder/wizard/review.ts
+?? src/components/gm/builder/wizard/sampleModule.ts
+?? src/components/gm/builder/wizard/sampleText.ts
+?? src/components/gm/builder/wizard/steps/combat.tsx
+?? src/components/gm/builder/wizard/steps/common.tsx
+?? src/components/gm/builder/wizard/steps/conversation.tsx
+?? src/components/gm/builder/wizard/steps/endings.tsx
+?? src/components/gm/builder/wizard/steps/index.ts
+?? src/components/gm/builder/wizard/steps/opening.tsx
+?? src/components/gm/builder/wizard/steps/scene.tsx
+?? src/components/gm/builder/wizard/ui.tsx

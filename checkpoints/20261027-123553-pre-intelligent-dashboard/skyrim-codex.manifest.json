@@ -1,0 +1,962 @@
+[
+  {
+    "path": ".claude/launch.json",
+    "sha256": "E3E043A6BC1037992C943F6F16431E7CF4AF5306873E07A9B56101642393529D",
+    "bytes": 222
+  },
+  {
+    "path": "docs/convo history.rtf",
+    "sha256": "089F0140C7ED6BA62E24CC07D89A24294FD2A2A7A642B789457751C07A0238F1",
+    "bytes": 61135
+  },
+  {
+    "path": "docs/GM-CAMPAIGN-SUITE.md",
+    "sha256": "85A7F0E39E6C8AB24439EA6F17808D81149B97932E8554E003F9155D66C11D4C",
+    "bytes": 28299
+  },
+  {
+    "path": "docs/implementation_plan.md",
+    "sha256": "02C9BFC518B5E86F14025932E36879367148236E065941397161C047A30E7BE0",
+    "bytes": 9662
+  },
+  {
+    "path": "docs/LOREWEB-PORT-SPEC.md",
+    "sha256": "D15E37C58544B2691EB22099ECEA1BACD2CB5C897EDD7F14BCA7DA541B79AC08",
+    "bytes": 5085
+  },
+  {
+    "path": "docs/TUTORIAL_DESIGN.md",
+    "sha256": "EEA7D4A1755EC00405FD98B8E51599A83161521F4D9A20A3A0178C3A5A034519",
+    "bytes": 16245
+  },
+  {
+    "path": "public/images/races/argonian.jpg",
+    "sha256": "71E036E7EA78531FC4646831BA22C39A26F5843BC8B103B3F8F33965B30AB866",
+    "bytes": 347662
+  },
+  {
+    "path": "public/images/races/breton.jpg",
+    "sha256": "7074D8BAAC9A03A6B22ABB13E91079BF4C950092BC768348B3CAEDE56EF62221",
+    "bytes": 308569
+  },
+  {
+    "path": "public/images/races/darkelf.jpg",
+    "sha256": "FD4B0595854695176480CDB632245AFFFBB56D8E8118A6F0B142660B79AFE381",
+    "bytes": 294005
+  },
+  {
+    "path": "public/images/races/highelf.jpg",
+    "sha256": "7DC690554BB7899B25B94AFF7E1B60A47713EC8F9E3FBD2A82A3F1DFBB7F4FF2",
+    "bytes": 317920
+  },
+  {
+    "path": "public/images/races/imperial.jpg",
+    "sha256": "9387C7FB18F639B4EF8F332D3C4378A0E3D3D997AB70CF9571094F7BD8C8828A",
+    "bytes": 328065
+  },
+  {
+    "path": "public/images/races/kahjit.jpg",
+    "sha256": "DB5D417D706845780D465E76AE1AD2817333B872DDA0F82E0EA35CF3AB875741",
+    "bytes": 327541
+  },
+  {
+    "path": "public/images/races/nord.jpg",
+    "sha256": "3FE443C9D730C3CAA653D805C22F449E43993B9B6F009D94A37BF93B5019259F",
+    "bytes": 279275
+  },
+  {
+    "path": "public/images/races/orc.jpg",
+    "sha256": "9CB34E60260BBCC39B84396CDEA8B312733DF2830E8C3D7428F41E3EE8FEB5F3",
+    "bytes": 344205
+  },
+  {
+    "path": "public/images/races/redguard.jpg",
+    "sha256": "746BB66DD2D494C19344376967FD4E73F07968287BB493B29F8C118C3C7C4A3B",
+    "bytes": 322537
+  },
+  {
+    "path": "public/images/races/woodelf.jpg",
+    "sha256": "C870D63D11BEA927CE0798FA115067089A7067C1C85CBB0B0231A1FDA85335FC",
+    "bytes": 334799
+  },
+  {
+    "path": "public/images/standingstones/read",
+    "sha256": "D84106D28C1EC46F1B8181FFDB49FA87E6DEAC7B673CE8527F2C803D82B50BCF",
+    "bytes": 27
+  },
+  {
+    "path": "public/esbern_map.html",
+    "sha256": "AC6D6B10EFA5751793165306F1BC4A75782318D2940F4C75897E49AED6846750",
+    "bytes": 70720
+  },
+  {
+    "path": "public/favicon.ico",
+    "sha256": "6732B7E3166ED2BAFB8FD1A34F8816B8C381156BF8FD4FA885277C9C024399EA",
+    "bytes": 196345
+  },
+  {
+    "path": "public/placeholder.svg",
+    "sha256": "64BADF7AABDA0B9630B87020FFB6095CB858CCBCF66B355C2AA08B1063954D3B",
+    "bytes": 3253
+  },
+  {
+    "path": "public/robots.txt",
+    "sha256": "52710C261D851BC1AD35604017862F2A8444E7A0F02CD7B8B49E3BA92E6D4CEA",
+    "bytes": 174
+  },
+  {
+    "path": "public/skyrimmap.jpg",
+    "sha256": "378F2C48EC3ACC02CD14C9CA79E1BB605FE4CBE19B1C5BFCA00A4024AB82C62A",
+    "bytes": 1236775
+  },
+  {
+    "path": "scripts/parity-check.ts",
+    "sha256": "DFFAFA0FE0DDD548D6086CEBEA503D0CED9EC93CBC9384CFC6C3DF8A38B16698",
+    "bytes": 4839
+  },
+  {
+    "path": "scripts/test-equipment-form.cjs",
+    "sha256": "A96A26991ACD568C17725F852D90822CA1972784EC798DF1DC112A694EE83D85",
+    "bytes": 5643
+  },
+  {
+    "path": "src/components/character/creator/CharacterFinalization.tsx",
+    "sha256": "612BF2B8FA56962CDECF3DECA36B60A0E6E496122D3E60B0BD3810E99EF6EC98",
+    "bytes": 1669
+  },
+  {
+    "path": "src/components/character/creator/CreatorSummaryPanel.tsx",
+    "sha256": "BD7C1A87CAD1DA37C1DA6A5885225F7990CC4ABE1357CFE2D181ACF8595E1E14",
+    "bytes": 7438
+  },
+  {
+    "path": "src/components/character/creator/KitSelection.tsx",
+    "sha256": "4043A4BBB4B78BF8021E8F60FF076D310BB21E2DF648D9ED7816B93028F832BE",
+    "bytes": 3567
+  },
+  {
+    "path": "src/components/character/creator/RaceSelection.tsx",
+    "sha256": "B46C23E320B629B368944DC1B544A84EE422C1A0F3045DCD8A22509681922DDD",
+    "bytes": 2792
+  },
+  {
+    "path": "src/components/character/creator/SkillSelection.tsx",
+    "sha256": "136DFCC5659FC8DAC4E7C23A3EC53C6A68367B2ACD7BBDAEE0EB7A2794F15F9B",
+    "bytes": 8266
+  },
+  {
+    "path": "src/components/character/creator/StandingStoneSelection.tsx",
+    "sha256": "FABD43B11A8F96EEA2D64C75326349DE175F0F1B6FD1FB3CC48024CB24FF7014",
+    "bytes": 3160
+  },
+  {
+    "path": "src/components/character/AbilityTracker.tsx",
+    "sha256": "09172C3410CF7DB44828724A6B251240A38D470EA103864198F92F97A7642921",
+    "bytes": 8289
+  },
+  {
+    "path": "src/components/character/AdvancementModal.tsx",
+    "sha256": "EACCBC51B93E77C26374679EF4393922CAF93D92B70C65C6AEF57960516933F7",
+    "bytes": 20679
+  },
+  {
+    "path": "src/components/character/CharacterCard.tsx",
+    "sha256": "ECFB77280E67DA746C65F6FE340659354C10B426A19135A0C52B352B007A1C2E",
+    "bytes": 1316
+  },
+  {
+    "path": "src/components/character/CharacterCreatorModal.tsx",
+    "sha256": "6043C887471EC443FC684D88C049F68B2D6A9E1C3C032BC03E422601663D1F1B",
+    "bytes": 9070
+  },
+  {
+    "path": "src/components/character/CharacterDashboard.tsx",
+    "sha256": "AD6249C2DC8FA8128E798B17B16A1FCEDD4ECA9105DACB479C69A8904E277813",
+    "bytes": 80165
+  },
+  {
+    "path": "src/components/character/CompanionCard.tsx",
+    "sha256": "35D8B4D5A83BD9A917646F58D275A45883F130DBCE4990967F592884C94BE2BB",
+    "bytes": 12366
+  },
+  {
+    "path": "src/components/character/CompanionRoster.tsx",
+    "sha256": "FD6E537C3E726FE35F7FA673B82E4A579E84C282B3D93107A278AB0B239170ED",
+    "bytes": 5800
+  },
+  {
+    "path": "src/components/character/EquipmentModal.tsx",
+    "sha256": "8DA0941739BC6F34E59E4F45F9605FE4A44A00D2037C64DCCC4CC0B3D7FA98BC",
+    "bytes": 10825
+  },
+  {
+    "path": "src/components/character/FPSpendModal.tsx",
+    "sha256": "0288FD67A562753D6637710FE494ADEC065BEBC023AE9632A2B6D4A907A9D3FE",
+    "bytes": 2547
+  },
+  {
+    "path": "src/components/character/GrantAPModal.tsx",
+    "sha256": "62AB7AF4187D7BC8DA73D8C5596812D6EE527B9F35480E7E82AD35D670FE4534",
+    "bytes": 2369
+  },
+  {
+    "path": "src/components/character/KnownSpells.tsx",
+    "sha256": "FD8F53FB444EDC28600F31293C040AF5263DA06E653658ABC96EC691D7991E4A",
+    "bytes": 6319
+  },
+  {
+    "path": "src/components/character/LoadCharacterModal.tsx",
+    "sha256": "834A6636F1CD679E842AB6B4127EBA6213EA96726EA1BD5E14DD193A22CBF9C6",
+    "bytes": 3563
+  },
+  {
+    "path": "src/components/character/ProgressionModal.tsx",
+    "sha256": "543C16BBCF48AAB61F035CDFA5724EE2079E2C4251A011E09DEED13111FB2A71",
+    "bytes": 6888
+  },
+  {
+    "path": "src/components/character/ResourceBar.tsx",
+    "sha256": "9A29D0414197E23BFC78A5337CB14E81975AED06B76357878641C7A974550C10",
+    "bytes": 1777
+  },
+  {
+    "path": "src/components/character/SkillsDisplay.tsx",
+    "sha256": "FF2605B376797FFD807CE1C283EDB7F49C007AE7513EE9C4C4505F2F86A111D2",
+    "bytes": 8165
+  },
+  {
+    "path": "src/components/character/StatBlock.tsx",
+    "sha256": "B363D3EFA8F01F26A31C7FD20B7D5ADD015DA1AF32F6AE057A0B839CD2D0EB8C",
+    "bytes": 1050
+  },
+  {
+    "path": "src/components/character/WelcomeScreen.tsx",
+    "sha256": "6897F0DF3080A8E9866BCA56FBCEF96DFD14353901C2BD0246A9718191734C9E",
+    "bytes": 4858
+  },
+  {
+    "path": "src/components/combat/player/PlayerCombatPortal.tsx",
+    "sha256": "D8DFA01A21C1C3DA8BC4DE57FBD273E70298AE76DAD2912DF5717A46BA2FB91C",
+    "bytes": 57329
+  },
+  {
+    "path": "src/components/gm/builder/wizard/steps/combat.tsx",
+    "sha256": "85005A6AB79E834D685A5C42E219DEC213B361E18B5FFD53047C766A25ABDA4A",
+    "bytes": 23331
+  },
+  {
+    "path": "src/components/gm/builder/wizard/steps/common.tsx",
+    "sha256": "76422D0B93579DEB38240FDF7FEC889F626E87BBDC89B04A26B6F7757861B565",
+    "bytes": 9012
+  },
+  {
+    "path": "src/components/gm/builder/wizard/steps/conversation.tsx",
+    "sha256": "B70CFD40042E9B1014D3E128571225D11CE8DA5BB87AFB1C74D77B8997E2E9A0",
+    "bytes": 23781
+  },
+  {
+    "path": "src/components/gm/builder/wizard/steps/endings.tsx",
+    "sha256": "72DEA46CDAD0CBC9AFE76FC675DD3545850FFADC582F7A7612D025987DE84485",
+    "bytes": 9905
+  },
+  {
+    "path": "src/components/gm/builder/wizard/steps/index.ts",
+    "sha256": "9C5881C081A55766F5746C686D0A7B91F55E7998E9AD11ABAD9300B72ED919F9",
+    "bytes": 2405
+  },
+  {
+    "path": "src/components/gm/builder/wizard/steps/opening.tsx",
+    "sha256": "26D9788A665711837A0A9CDE74E4C0C2EA9EBD3000589BC3F026679C29DECF89",
+    "bytes": 12169
+  },
+  {
+    "path": "src/components/gm/builder/wizard/steps/scene.tsx",
+    "sha256": "CDD8C26651BFEC466347FE9945E20F9F55D6DA6B52EF25BE8A31DE2ABC223DEC",
+    "bytes": 12236
+  },
+  {
+    "path": "src/components/gm/builder/wizard/coach.ts",
+    "sha256": "FF45AADB9675E4BA7934222448F5CBEB89FF76B51B352475CB298201EE5433A0",
+    "bytes": 5181
+  },
+  {
+    "path": "src/components/gm/builder/wizard/CoachPanel.tsx",
+    "sha256": "E4F869EE93E0E7EE381D34B3409D3634F8FA4B38A77779A660770675C53437C3",
+    "bytes": 5085
+  },
+  {
+    "path": "src/components/gm/builder/wizard/copy.ts",
+    "sha256": "72ADF20648E1C31972C6289C07C084B3E5FAB1E91CF5915B3F5583B94EEFB92F",
+    "bytes": 4301
+  },
+  {
+    "path": "src/components/gm/builder/wizard/Glossary.tsx",
+    "sha256": "FE681C1A80FAB74D30E45AC88D05592B2795B7700CA4E414D0C37F89018843FD",
+    "bytes": 1194
+  },
+  {
+    "path": "src/components/gm/builder/wizard/GuidedWizard.tsx",
+    "sha256": "6CCF9B3694427F7737FA0ADD9E648B0BBA2556BAD26F7C2730C522B61416E162",
+    "bytes": 14885
+  },
+  {
+    "path": "src/components/gm/builder/wizard/history.ts",
+    "sha256": "8AA3B0BDD75E9CBB7DB9C6BE1C4955752A1B57CE737EFA85E02FC54A36B1B466",
+    "bytes": 1619
+  },
+  {
+    "path": "src/components/gm/builder/wizard/Home.tsx",
+    "sha256": "E92CBDECBE36E6F73C126BEA5C425F771CE415427C77F0B4DAEDE62634A2D266",
+    "bytes": 4862
+  },
+  {
+    "path": "src/components/gm/builder/wizard/Overview.tsx",
+    "sha256": "45D570DC166491E40869F9D2DEEF455BA77B79BEC1A0542332D569C27B0CD323",
+    "bytes": 10233
+  },
+  {
+    "path": "src/components/gm/builder/wizard/review.ts",
+    "sha256": "57BE412C2BEEB94F402A6CB67C4329F78698690F48FDC9808EB2E585AED1C876",
+    "bytes": 3827
+  },
+  {
+    "path": "src/components/gm/builder/wizard/sampleModule.ts",
+    "sha256": "EF1BD381F08F6049801F2AAC48ADA33250F67F0E6D07ABC9FAE4ECF647D08883",
+    "bytes": 2800
+  },
+  {
+    "path": "src/components/gm/builder/wizard/sampleText.ts",
+    "sha256": "D6A0A3881796FBE43447BD0D51E047523E9B033CF6AE5CEF33542311E434DC57",
+    "bytes": 9831
+  },
+  {
+    "path": "src/components/gm/builder/wizard/SetupView.tsx",
+    "sha256": "4070B99EFB8946992A5C0E9BF9871458C917A5059B65B5754060ED5BFD488D3A",
+    "bytes": 4714
+  },
+  {
+    "path": "src/components/gm/builder/wizard/ui.tsx",
+    "sha256": "D557651C3CC272CB6CD9E64460641D07C884B84BBB48A4B3046982E1F6E1C313",
+    "bytes": 7912
+  },
+  {
+    "path": "src/components/gm/builder/AdvancedForge.tsx",
+    "sha256": "0669E3D90F9934B539B33880569FEE41A002B36067DDAEB13AE5C112FD295647",
+    "bytes": 21168
+  },
+  {
+    "path": "src/components/gm/builder/BlockEditor.tsx",
+    "sha256": "111FD9FB17585BE6F16E889340B56970AE01124EFEC1C0850B72B525E9EBE7FC",
+    "bytes": 18174
+  },
+  {
+    "path": "src/components/gm/builder/CombatEditor.tsx",
+    "sha256": "B1029645452386B0B66BD8A123459ABF7BA422A03E4886E8037D2183976042DA",
+    "bytes": 12592
+  },
+  {
+    "path": "src/components/gm/builder/DirectorEditor.tsx",
+    "sha256": "DC0D539830400DB1D5CA080E5E3EEFFA0AC516BCB86782447BC35D042A02EB18",
+    "bytes": 10676
+  },
+  {
+    "path": "src/components/gm/builder/ModuleBuilder.tsx",
+    "sha256": "AE1F0264EB567D9AFC0A229382217D3D06719633429A2861B1F4DD5AE5B5F45B",
+    "bytes": 5307
+  },
+  {
+    "path": "src/components/gm/compendium/UniversalCompendium.tsx",
+    "sha256": "945EF947A37E2A726EFF91CB8D1C2C0EFF27DEB941145E24824038459C030B6B",
+    "bytes": 6146
+  },
+  {
+    "path": "src/components/gm/hub/CampaignHub.tsx",
+    "sha256": "531F41C005F5332891D4BB3A53AA942E1B3C4403C248D0D43059C3890BB5F7ED",
+    "bytes": 12906
+  },
+  {
+    "path": "src/components/gm/hub/LoreWebGraph.tsx",
+    "sha256": "982BA9A21E0906B3F289B2AE5163DBAA3F5ED3387DB2100CC9976EE4FB08233A",
+    "bytes": 26044
+  },
+  {
+    "path": "src/components/gm/play/LivePlay.tsx",
+    "sha256": "C29665CA424620845A5AAD1B4109A7CA74DFB6404D8DCDCB58FEFBE2029665E1",
+    "bytes": 2317
+  },
+  {
+    "path": "src/components/gm/runsheet/CombatManagerView.tsx",
+    "sha256": "3AD7D37E2EE4D86F1522EE3696E55B3E0BF0879E5BB53239D2C7CFECE8BFC68C",
+    "bytes": 8894
+  },
+  {
+    "path": "src/components/gm/runsheet/DirectorView.tsx",
+    "sha256": "A90BC3625CD4A9595348A6687DCC73AC08B4F5980897A483DD88C0A3AF2E9AE3",
+    "bytes": 9488
+  },
+  {
+    "path": "src/components/gm/runsheet/Inline.tsx",
+    "sha256": "3FC0763C0AA598E3B7FAD216F6B1A222AC96FBFBE168F2322D88F43DAE336F36",
+    "bytes": 763
+  },
+  {
+    "path": "src/components/gm/runsheet/runsheet.css",
+    "sha256": "5795978EFEC7BAE0EFED13D1D8A9FE4263934A06072C5A5BD928B2BCDF5995E1",
+    "bytes": 22538
+  },
+  {
+    "path": "src/components/gm/runsheet/RunsheetView.tsx",
+    "sha256": "F16646B00132F2CD39D6769FA77ECA2DB7327A60156CD778F0EFDDA14DEEBBE6",
+    "bytes": 7083
+  },
+  {
+    "path": "src/components/gm/runsheet/SceneBlockRenderer.tsx",
+    "sha256": "683C7B2070C66C3F33CFEEC2ECEC384DEBBBD2624E2495B4D1175612DB3402B2",
+    "bytes": 10307
+  },
+  {
+    "path": "src/components/gm/CampaignContext.tsx",
+    "sha256": "F424A7D3843A27B63BF3D76E4557AE48395D89E0D7F8AE3B5E0B81760C9E3C06",
+    "bytes": 1249
+  },
+  {
+    "path": "src/components/gm/CombatantCard.tsx",
+    "sha256": "BDC0D32BA2410CCC07C89B74B929484570DE3D35EB62E25AE4DEFE1D2B7704F4",
+    "bytes": 9591
+  },
+  {
+    "path": "src/components/gm/CombatLog.tsx",
+    "sha256": "6356056F5715D0A0734C558079A797E9DE18773724F8959C86BB373A772FB722",
+    "bytes": 5478
+  },
+  {
+    "path": "src/components/gm/CombatView.tsx",
+    "sha256": "5969C30B306D8D3E8D2EF1C8ED67059BC1266B4CEB726A71BD61AD668B89D8B6",
+    "bytes": 6385
+  },
+  {
+    "path": "src/components/gm/EffectApplicator.tsx",
+    "sha256": "8497A716D39277E7191D7FB7C881B19EBBAB594A1AE00DD6D8D72CA3CC3E798E",
+    "bytes": 9034
+  },
+  {
+    "path": "src/components/gm/EnemyManager.tsx",
+    "sha256": "E76392406FB6429811E81FA47AA8F3D11857F064CAC7B6BBAF742269395CDA52",
+    "bytes": 12284
+  },
+  {
+    "path": "src/components/gm/GMCombatTracker.tsx",
+    "sha256": "509A0B91CFA4B7532AF02E11B4C43402D9880863DCD2F28581E335D74DB40EB6",
+    "bytes": 12261
+  },
+  {
+    "path": "src/components/gm/GMDashboard.tsx",
+    "sha256": "3B53B5942A31AD5E9DBBC97AF69A3BF8B49AEA72C6B799EC83478C5E44CD871F",
+    "bytes": 5333
+  },
+  {
+    "path": "src/components/gm/InitiativeEditor.tsx",
+    "sha256": "F4E19998BF460AB7515AD145C2A06598E6317AFE2F0396144A928EC5C54A045B",
+    "bytes": 9544
+  },
+  {
+    "path": "src/components/gm/TacticalTable.tsx",
+    "sha256": "BFF11D3421BD56C434D28F19EE28929A48FA61F0EEDBC2A9A1F3D959B68738BC",
+    "bytes": 26562
+  },
+  {
+    "path": "src/components/ui/accordion.tsx",
+    "sha256": "EC30822A5AA2E45D1E249A99F473FA12A35B2C466993D571239466F622062EFF",
+    "bytes": 2033
+  },
+  {
+    "path": "src/components/ui/alert-dialog.tsx",
+    "sha256": "938870C65894F35EEFCD4723E28FA5408D1332B783768900350780800161B7AB",
+    "bytes": 4559
+  },
+  {
+    "path": "src/components/ui/alert.tsx",
+    "sha256": "1AABA23C7A1095F7ABEA7C9F6CE12A43C22BB8F97E957C9CAE222666E0C8BE83",
+    "bytes": 1643
+  },
+  {
+    "path": "src/components/ui/aspect-ratio.tsx",
+    "sha256": "62F29CD87C19F52D403DC2D17823849DB2C8CBD541C9F96DE20EF13E58D379DB",
+    "bytes": 145
+  },
+  {
+    "path": "src/components/ui/avatar.tsx",
+    "sha256": "57A595117F720435F3552A140F817DB59C7A7A8F1719EAAD6FD48744B8B88F55",
+    "bytes": 1453
+  },
+  {
+    "path": "src/components/ui/badge.tsx",
+    "sha256": "563824AE3F6B0A5DE408C13E58FE2A195808FF57CB09698FCAF2E875434BFB98",
+    "bytes": 1164
+  },
+  {
+    "path": "src/components/ui/breadcrumb.tsx",
+    "sha256": "DC4D063BA3CF6AB4A38371297CA94E81DB6BBB95541E87EFA1FF935B47F8A1F4",
+    "bytes": 2816
+  },
+  {
+    "path": "src/components/ui/button.tsx",
+    "sha256": "376E7A3C1F6EFE5BEC442D24106CFB9DA6AACC8CCF6FC4B859DFA776949EEC41",
+    "bytes": 1957
+  },
+  {
+    "path": "src/components/ui/calendar.tsx",
+    "sha256": "C6CA0FD8F2AC3EF226BA291CC6842427C3B1E7DBA3AE4FDF632353F624BFD83D",
+    "bytes": 2684
+  },
+  {
+    "path": "src/components/ui/card.tsx",
+    "sha256": "9279E6CC5D87B911B83A0906789ADBB1C6B6985233C6D38A7AD29606C34BC43F",
+    "bytes": 1956
+  },
+  {
+    "path": "src/components/ui/carousel.tsx",
+    "sha256": "D48A52F0BC5161C47EE818C88BEBEDEA98C14742A1E4D3C76639A612DDBB376A",
+    "bytes": 6470
+  },
+  {
+    "path": "src/components/ui/chart.tsx",
+    "sha256": "976321443CFA59F1C9B010349202E44B85FE9C899E38CEFCDA1F97978B7CC228",
+    "bytes": 10829
+  },
+  {
+    "path": "src/components/ui/checkbox.tsx",
+    "sha256": "8FE06FCA3F25A01E2ECF407F258A730580FFD07515EFA30ACBBE0FFBE4571383",
+    "bytes": 1084
+  },
+  {
+    "path": "src/components/ui/collapsible.tsx",
+    "sha256": "A204A41111B93CA714E5E0A84E7EA09520F7783F2706BF00ECB2BCAD5A0659FD",
+    "bytes": 324
+  },
+  {
+    "path": "src/components/ui/command.tsx",
+    "sha256": "E0C3AC5DF3062F5FE03FB8C95ABDBD7445125BA29E33B4ACBF6C1947F4635EB8",
+    "bytes": 5032
+  },
+  {
+    "path": "src/components/ui/context-menu.tsx",
+    "sha256": "DBBFCF7E0ED65010362F59CF58DA7475F6B6E96C8F85657762D6DE43644D7BDC",
+    "bytes": 7444
+  },
+  {
+    "path": "src/components/ui/dialog.tsx",
+    "sha256": "D4EA8394E9B774F2386F93616B61834CE532172885FF1D6D177390295B363FBB",
+    "bytes": 3955
+  },
+  {
+    "path": "src/components/ui/drawer.tsx",
+    "sha256": "9710F71DCF19D52D2E757EA2F364A03B4BD4546161F4BBEBFDD8A829A382748A",
+    "bytes": 3123
+  },
+  {
+    "path": "src/components/ui/dropdown-menu.tsx",
+    "sha256": "1C04C9A69CC649E77FB606365F31CC80C13035FB7C56B1EB414E294A92854FE3",
+    "bytes": 7493
+  },
+  {
+    "path": "src/components/ui/form.tsx",
+    "sha256": "F334F27989A258EBE0435869083C72ADCC6C472DA52BD2C82253F2A90818630B",
+    "bytes": 4261
+  },
+  {
+    "path": "src/components/ui/hover-card.tsx",
+    "sha256": "87816A8B7F1D716D6CD53164F30D0B7FE818E4DE94371CDDCF88CDDF5E755326",
+    "bytes": 1211
+  },
+  {
+    "path": "src/components/ui/input-otp.tsx",
+    "sha256": "2EE885A5810101B04BCF296775BA3607DD1B22A4BA03EA2A9BC9E809134B3F77",
+    "bytes": 2223
+  },
+  {
+    "path": "src/components/ui/input.tsx",
+    "sha256": "28DE1821F9B05B4B16E99F4757C68303FB187447354D6E894B3709A27DE80F46",
+    "bytes": 813
+  },
+  {
+    "path": "src/components/ui/label.tsx",
+    "sha256": "ECE819598D95360AF8AEDF36D90BE41A93AF49797240A6D6A69181180B095A76",
+    "bytes": 734
+  },
+  {
+    "path": "src/components/ui/menubar.tsx",
+    "sha256": "31A78787071E6C334594EC0D8F48C64E1B3618A2BA3B85C024F112C8E902ABDB",
+    "bytes": 8208
+  },
+  {
+    "path": "src/components/ui/navigation-menu.tsx",
+    "sha256": "71CF201E04C0ECA840D481D0A101254A2EEAB3291D95EB7F5A3E870AC3CBBC98",
+    "bytes": 5174
+  },
+  {
+    "path": "src/components/ui/pagination.tsx",
+    "sha256": "7F9821730C7EEA34C32DA11AA82185D3DB1D36F9D476FA9D5AE14765C35A6FC8",
+    "bytes": 2868
+  },
+  {
+    "path": "src/components/ui/popover.tsx",
+    "sha256": "DEA6D875C5390AC91E196220E5CF4413155C1031F9FE8572A99AE05DC7D133D6",
+    "bytes": 1259
+  },
+  {
+    "path": "src/components/ui/progress.tsx",
+    "sha256": "E17E387ED1C2981E690B6ED4C2B0E470A683FCADD6D9A704D9A1DE0F442F55FF",
+    "bytes": 803
+  },
+  {
+    "path": "src/components/ui/radio-group.tsx",
+    "sha256": "E67B5FFBD1727E873CA9B2593A7E798328B1D4EF20F507D8379AEA3FE69ABE93",
+    "bytes": 1509
+  },
+  {
+    "path": "src/components/ui/resizable.tsx",
+    "sha256": "661B9C7746AF0E15B19A82A3C7FF738572CFEBFBE7AEBD51FC9BC244ACA18453",
+    "bytes": 1752
+  },
+  {
+    "path": "src/components/ui/scroll-area.tsx",
+    "sha256": "5BBF2EFC963F2A62D9F9D41FDF2A96F798AD409EE2A1FDB1FE51DA947D882DC7",
+    "bytes": 1688
+  },
+  {
+    "path": "src/components/ui/select.tsx",
+    "sha256": "8C3930799BBD080D6E2EBF8BCB3B26E48EF5602A46142E630EAE53A54A6DD8C6",
+    "bytes": 5773
+  },
+  {
+    "path": "src/components/ui/separator.tsx",
+    "sha256": "1E2F9C2EAB409BF25614F4E0B495B9A67646E92A0A7D1A033AFAADA64FDB1B78",
+    "bytes": 785
+  },
+  {
+    "path": "src/components/ui/sheet.tsx",
+    "sha256": "2724802C7C9931E646291A89DEF1AECD451B5606E40168B7F7AC6D3EC6B5BC09",
+    "bytes": 4381
+  },
+  {
+    "path": "src/components/ui/sidebar.tsx",
+    "sha256": "086E646D59328C97E3629A64ED8168B0DBE8E1BC5BE7113D0B19A81566ECE413",
+    "bytes": 24128
+  },
+  {
+    "path": "src/components/ui/skeleton.tsx",
+    "sha256": "90BADF0DCD440128B81554C06D56C4F01B1CCF03748CA3ADF7E4A41D611ACDDD",
+    "bytes": 276
+  },
+  {
+    "path": "src/components/ui/slider.tsx",
+    "sha256": "234D9A3E9B62CE0266D580CE885D59B0B0648C6B833604A8FD7DD389ADE95329",
+    "bytes": 1103
+  },
+  {
+    "path": "src/components/ui/sonner.tsx",
+    "sha256": "09C79304C810C7B9158DB73BD4A2261BE4F1BF6A5BE4D11B7DC2E0322ACF04FE",
+    "bytes": 923
+  },
+  {
+    "path": "src/components/ui/switch.tsx",
+    "sha256": "9D3D144EB219CACCADD9DA0EAB64F463F4F38FCC05F49F3D9B1438222DDCE70F",
+    "bytes": 1166
+  },
+  {
+    "path": "src/components/ui/table.tsx",
+    "sha256": "54BFA4489E6DC84DCEB294B63023BB352C6C446C019C67230CE6F1DAC76E3713",
+    "bytes": 2882
+  },
+  {
+    "path": "src/components/ui/tabs.tsx",
+    "sha256": "CBCDED04F856AF28223E71674F1CF2C6B4E361A752D4D934F27117B3C990DF96",
+    "bytes": 1936
+  },
+  {
+    "path": "src/components/ui/textarea.tsx",
+    "sha256": "D5085EB4355EAF4ADD5BC7EE88E33A3611EB193A4E67F0F51947976E8CDC2EF4",
+    "bytes": 796
+  },
+  {
+    "path": "src/components/ui/toast.tsx",
+    "sha256": "2DA684420D53B7826485853A5F433BC794EB8A3FA3CA99DB7CABB59974DFFF38",
+    "bytes": 4972
+  },
+  {
+    "path": "src/components/ui/toaster.tsx",
+    "sha256": "D336E69DC56F72DF1DA448F1F39EEDDDB3B7E0DD0E5A69CA5BE8DB7ACB32B7E4",
+    "bytes": 805
+  },
+  {
+    "path": "src/components/ui/toggle-group.tsx",
+    "sha256": "FD6110FF2F0DA54E118917A41567BCB41A5DA68179C9157ADB2BDA80E79C48CE",
+    "bytes": 1798
+  },
+  {
+    "path": "src/components/ui/toggle.tsx",
+    "sha256": "93D544EF6B0E881D8127D7486C0EA27F707E49276BE212F58FCF558671B89A91",
+    "bytes": 1478
+  },
+  {
+    "path": "src/components/ui/tooltip.tsx",
+    "sha256": "80AE1D2A8ECA4705593A0964FA4928CCABA357887F6C4E6DEE5203E9FF432D97",
+    "bytes": 1173
+  },
+  {
+    "path": "src/components/ui/use-toast.ts",
+    "sha256": "3FBE3B856AFFDF39F3EB2A82C898B96D44560D93D05674AB2FD6105825CA78D1",
+    "bytes": 85
+  },
+  {
+    "path": "src/components/ModeSelector.tsx",
+    "sha256": "D8D7AA9BA4B937CE11D362A88A802FF8CE4FC61CDD3D6A5E0A8325FD64175E0C",
+    "bytes": 3660
+  },
+  {
+    "path": "src/data/companions.ts",
+    "sha256": "90692A1094A2970D1E05022B799C7F852357A66BF31C41813C96D09F83DB6917",
+    "bytes": 45984
+  },
+  {
+    "path": "src/data/enemies.ts",
+    "sha256": "E093D6F1283F5E77F575A9462C9934BABCE9F4D633285192E2355DC62776A11E",
+    "bytes": 29394
+  },
+  {
+    "path": "src/data/equipment.ts",
+    "sha256": "CE1FB22DCAC2A015510F42F19D994D21791D79DF0B84FDB045F282D228BDD326",
+    "bytes": 22965
+  },
+  {
+    "path": "src/data/kits.ts",
+    "sha256": "9C214C5AC1370C6E28210EE53299510133F87732EE1CFA8CCFEA218BAE550945",
+    "bytes": 1780
+  },
+  {
+    "path": "src/data/races.ts",
+    "sha256": "567FD8B188D3BA2A6F929D8253487D4DC83C35687DAEC16F17D0DC1F02078FFB",
+    "bytes": 3287
+  },
+  {
+    "path": "src/data/sampleCharacter.ts",
+    "sha256": "73FB32D49A308D34DCF24DEEE33F667B60C749910FDCADB11CCE94A31976FC19",
+    "bytes": 3227
+  },
+  {
+    "path": "src/data/skills.ts",
+    "sha256": "853735883B08AB014AEAE4FB00F3DA0CB045ACA686A9FE907F65D00D96C6406D",
+    "bytes": 19475
+  },
+  {
+    "path": "src/data/spells.ts",
+    "sha256": "F91A8F367DAF5225FF2B344A16F55501322B2911F23DA2231A2868B88FE6D9C1",
+    "bytes": 24700
+  },
+  {
+    "path": "src/data/standingStones.ts",
+    "sha256": "2E419713BABADA8B346ACE179D31C942EBB3988374C04DF2387C04D9C425FDEC",
+    "bytes": 5064
+  },
+  {
+    "path": "src/hooks/use-mobile.tsx",
+    "sha256": "D2377FBAD5AD2BDF7FA896A68C36AC8BF4AA74A974B2061F77B41AE58D623001",
+    "bytes": 584
+  },
+  {
+    "path": "src/hooks/use-toast.ts",
+    "sha256": "52580E80B7D8E7DFC0EEE27F3BC8DFA209E32FE8DC96B8E3E79ED61666348DD7",
+    "bytes": 4086
+  },
+  {
+    "path": "src/lib/combatManager.ts",
+    "sha256": "5F658982034BCA44EF7407A60541D3BD8DAC4E8C24FCAE06BE70C0DEAD8F1806",
+    "bytes": 29988
+  },
+  {
+    "path": "src/lib/utils.ts",
+    "sha256": "74A147991A119F1C4CDC25A4D9B22713632FA32EB136E55AB6939B006D71B9D6",
+    "bytes": 172
+  },
+  {
+    "path": "src/pages/Index.tsx",
+    "sha256": "9232EC5D23D2332BE2E6BDFBF22C1813F4098A46DEBDA89C195099842F68BF18",
+    "bytes": 3399
+  },
+  {
+    "path": "src/pages/NotFound.tsx",
+    "sha256": "833EB4FC9AE4148E57B2CEB53263FBE86234BE8D11048A58987D642374540209",
+    "bytes": 766
+  },
+  {
+    "path": "src/types/campaign.ts",
+    "sha256": "CB15B5A95C220B25909826501887D5BF8E818F45E6E4F8D3AF0023BDAE84D1A6",
+    "bytes": 17262
+  },
+  {
+    "path": "src/types/character.ts",
+    "sha256": "C93C9495B66B47011C563D75B0AD59B6CB7417A668E288F6851A2D890C922972",
+    "bytes": 2898
+  },
+  {
+    "path": "src/types/combat.ts",
+    "sha256": "A6179DFAA3900C2B2E8A270C61386C0D9A2EA529C20B86CBCC7FD6DE66673E0A",
+    "bytes": 4780
+  },
+  {
+    "path": "src/types/companion.ts",
+    "sha256": "FD55D00BD272B89EDC68BB2B0031C31548D550BFF07BADE48557CB8DED750F8C",
+    "bytes": 2828
+  },
+  {
+    "path": "src/types/spell.ts",
+    "sha256": "C1BD2ACD78E9C05D68B6C6D7E03832A1E2694655B5F934A09B98B162FDB71C08",
+    "bytes": 172
+  },
+  {
+    "path": "src/utils/actionUtils.ts",
+    "sha256": "4B91F5BDFC0D209C18124D0F4A8BD9C2C7D03903F7C0AF6F070A56C2C54410CF",
+    "bytes": 22614
+  },
+  {
+    "path": "src/utils/campaignStorage.ts",
+    "sha256": "F644EC957A31D272F01AE0834D793AD8363ADF8A1A45D3942BF915840B71A5C7",
+    "bytes": 3549
+  },
+  {
+    "path": "src/utils/characterCalculations.ts",
+    "sha256": "314304DB762ECCBD9F6D6AD5CE36B1C0F414813EC2A8023061C12C1724FC8E64",
+    "bytes": 5934
+  },
+  {
+    "path": "src/utils/characterStorage.ts",
+    "sha256": "AA0548B825551DEA4F57953E4857454A9E4B7AD1266D6788D2E69FD1FC6606B3",
+    "bytes": 3432
+  },
+  {
+    "path": "src/utils/companionStorage.ts",
+    "sha256": "49B46C0F0B6BE8094BC38C1F9060599D370030103EADCE23C17C3125F5735A97",
+    "bytes": 2197
+  },
+  {
+    "path": "src/utils/FileSystemManager.ts",
+    "sha256": "8146D550BD8912BE41BAE5B0BF74857246C675124ADFE577920E24821ECB4ECA",
+    "bytes": 6468
+  },
+  {
+    "path": "src/utils/LoreWebParser.ts",
+    "sha256": "279300CB100FB6050554AC2CCCDE9719B4F559F3AEA224CBAAB3EA5D858C60E8",
+    "bytes": 12404
+  },
+  {
+    "path": "src/utils/moduleCompiler.ts",
+    "sha256": "03E1DBD4DB1EA3B29501F47DDAEB10CB0C33AC8973D2E06C1D3F3F10E0B4CB14",
+    "bytes": 17227
+  },
+  {
+    "path": "src/utils/sceneBlocks.ts",
+    "sha256": "2AA0197BCE93D82BB1D03D4C0900AFB6CE759E82AA3B5F87103BEC6157B19162",
+    "bytes": 26910
+  },
+  {
+    "path": "src/App.css",
+    "sha256": "1B75716B5511AD178574CD3E3656E5E8DD94544456944B4FF1D253C9ECC614D4",
+    "bytes": 648
+  },
+  {
+    "path": "src/App.tsx",
+    "sha256": "BD73BDBE796E718D5BA68B36463B6500D1F26736398FA7458244236B948D5D01",
+    "bytes": 898
+  },
+  {
+    "path": "src/index.css",
+    "sha256": "1655DD21F6BC9B034C45A316AB3D7CA71DFA82C5D84B8E979754D49DF0B61F47",
+    "bytes": 2394
+  },
+  {
+    "path": "src/main.tsx",
+    "sha256": "FE3EC101DA2FAD8BE0432F75710DA34A715BBDFDBA2BBA4F338ADAD4080D77C9",
+    "bytes": 163
+  },
+  {
+    "path": "src/vite-env.d.ts",
+    "sha256": "424FAF9241DD699DDA995B367ED36665732DA1E6EC1F33B2FD40394488ECAC92",
+    "bytes": 39
+  },
+  {
+    "path": ".gitignore",
+    "sha256": "D50AB07E11FA4BF3B1C7C3312E1D7BAEAB56CCA756832CCF40476823AD2A38B7",
+    "bytes": 277
+  },
+  {
+    "path": "bun.lockb",
+    "sha256": "7C80D6C9D8AC51D13AAA0DA2669295B085CD4B872722F346EA7E073DBBA0D58A",
+    "bytes": 198690
+  },
+  {
+    "path": "components.json",
+    "sha256": "5A914C7E5E123D83671E41F9FF320574D29E85AEF82BCC82E475A3D709B25119",
+    "bytes": 432
+  },
+  {
+    "path": "eslint.config.js",
+    "sha256": "863875AA865100E5D807442E3E78999AA5B4888BA1A3B0D26967AFEEC253F8AE",
+    "bytes": 818
+  },
+  {
+    "path": "index.html",
+    "sha256": "DE3B230FD8D8A078C2E64D4024C5200D6AE334D97992748DC551FCD8EA3E4D30",
+    "bytes": 1288
+  },
+  {
+    "path": "package-lock.json",
+    "sha256": "74EBA8753B1224C34A8E22EF48310FF3B02F352FDB8F03160053066B76387F07",
+    "bytes": 247873
+  },
+  {
+    "path": "package.json",
+    "sha256": "5B3DA8112AE68FD15D2E71168700C4CD93DE904BD9C4EAF640622295FB0336A6",
+    "bytes": 2798
+  },
+  {
+    "path": "postcss.config.js",
+    "sha256": "374F669F08B18E67D0A7264FA45B71228017E604FE7F6DB8A5C1BD5BA27E5C98",
+    "bytes": 86
+  },
+  {
+    "path": "README.md",
+    "sha256": "7FFB42D0F206B87F78EBCA9F96452978A8EAA96D9B5C43FD93D47AB93E875367",
+    "bytes": 23141
+  },
+  {
+    "path": "START-GM-SUITE.bat",
+    "sha256": "648D708B10D698C3C84920A91154B564DBFEB8267D9E6E411363C46F0CDE711B",
+    "bytes": 781
+  },
+  {
+    "path": "tailwind.config.ts",
+    "sha256": "88E70B070FD4A38C775E01FEA678E656631B0C8518C42F1CC4EFD56D84B1EDD3",
+    "bytes": 2924
+  },
+  {
+    "path": "tsconfig.app.json",
+    "sha256": "2E93D1B5D766B335241703D6402572E103EEFD548AB94E269155D6C003D733B5",
+    "bytes": 682
+  },
+  {
+    "path": "tsconfig.json",
+    "sha256": "B0E4EC3B15062A81CEA2369FBA9A08ECF8F61478B489B3EEFBD6A59020DF4AB8",
+    "bytes": 400
+  },
+  {
+    "path": "tsconfig.node.json",
+    "sha256": "8DC2FD2A2FF7497AFA9E29037A36BCDDBFA7C89EA8FF3B7C62B2814B55995449",
+    "bytes": 503
+  },
+  {
+    "path": "vite.config.ts",
+    "sha256": "DEF22AACC0857FB91CDA518A69AC86CB73BBD6DC3641BAF74508B35E4DF21641",
+    "bytes": 493
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "submitted_frames": 2400,
+  "written_frames": 2400,
+  "saved_seconds": 0.15,
+  "pending_seconds": 0.0,
+  "live_dropped_frames": 0,
+  "recording_error": "",
+  "live_errors": [],
+  "input_warnings": [],
+  "writer_done": false,
+  "live_done": false,
+  "writer_heartbeat_age_sec": 0.0014415998011827469,
+  "started_at": "2026-10-14T13:19:11.124018-04:00",
+  "sample_rate": 16000,
+  "channels": 1,
+  "finalized": false
+}

@@ -1,0 +1,2212 @@
+[
+  {
+    "path": ".claude/CONGRESS-HOWTO.md",
+    "sha256": "D76CD177A69A2BF21E5046668128E7545A5723A4CA367852069FB753F67A7170",
+    "bytes": 5492
+  },
+  {
+    "path": ".claude/launch.json",
+    "sha256": "CC2084FB7126B6FEF8F22131117BC0B5AA4BF232AA6158490449C2CEE263220F",
+    "bytes": 499
+  },
+  {
+    "path": ".claude/run_congress.py",
+    "sha256": "8E55AEEEB6EBCAFDAB2414967BFA5F24732AE3D8DB03DCB5CAA39C161BA05A29",
+    "bytes": 738
+  },
+  {
+    "path": ".claude/settings.json",
+    "sha256": "74C5CAB00CB3D2018EF9CB39619815369FC0A213D171CBB2F75B733637904217",
+    "bytes": 6083
+  },
+  {
+    "path": ".claude/settings.json.bak-20260718-132644",
+    "sha256": "04E78405C973B96D52B0D57745CC4171CF74999235AF6ECDF41D9D5555062950",
+    "bytes": 1179
+  },
+  {
+    "path": ".claude/settings.local.json",
+    "sha256": "FD565C54C073DE48B3D942FEB24F24341BDB94694CBB8AB6CB505226CB4E9B24",
+    "bytes": 946
+  },
+  {
+    "path": ".claude/verify_canon_edit.py",
+    "sha256": "5B3C91A85F749846D4AB26191BE5FE122F7928D5F3BE755027F156BB8182C9EC",
+    "bytes": 15516
+  },
+  {
+    "path": "GM Guide/Alchemy GM Reference",
+    "sha256": "481B91BB66D8731991491C3768380499466E97C57AF56A7BE3149DB62161D19D",
+    "bytes": 76331
+  },
+  {
+    "path": "GM Guide/campaign creation guide",
+    "sha256": "ECECB977186FE3A84907E1A9816FBE3099546597CEB0E9F060466E57947640A8",
+    "bytes": 8481
+  },
+  {
+    "path": "GM Guide/False Draugr Reference",
+    "sha256": "EDEF19BFF4E496F3259A6759817DB1D73690612E3F434A1537E91B711C28803E",
+    "bytes": 23532
+  },
+  {
+    "path": "GM Guide/Guide to mysteries",
+    "sha256": "D992B6B7F092AD2A73B243945091BACF8BE4E10BA480F14168366190A46AD661",
+    "bytes": 6807
+  },
+  {
+    "path": "GM Guide/how to run a session",
+    "sha256": "2A0BD3E5F16878DA53B1C112FF9BCB6FEA3A43A0C806734B87DCAF2AA48EE6D8",
+    "bytes": 8949
+  },
+  {
+    "path": "GM Guide/Ingredient Foraging Map",
+    "sha256": "B8116B22FE3A17CDA8E32D4457A35DEF8C8A966A8F4A2EAD2A0E3E53FEAC31CD",
+    "bytes": 9472
+  },
+  {
+    "path": "GM Guide/living city template",
+    "sha256": "C38649B4334FB4181A2F00A0CC19FA32BB543A603519EEE03861A4CE602EED7D",
+    "bytes": 10872
+  },
+  {
+    "path": "GM Guide/living market place",
+    "sha256": "0B2D27A4F79853AE395E5274506722044C8EDFC73DE2924A1E9A20A9DFA8059B",
+    "bytes": 10373
+  },
+  {
+    "path": "GM Guide/Main Guide",
+    "sha256": "D3D3B419F9AF19A35FA7586B83EFC3BB7A064CE3A816AFCAAE31A91278A84F68",
+    "bytes": 27109
+  },
+  {
+    "path": "GM Guide/PLAYER DRIVEN campaign guide",
+    "sha256": "F94D082C759C3C6CE8D331CFE18D98734B99CD41CC809CF969A55C248C3A936F",
+    "bytes": 21677
+  },
+  {
+    "path": "GM Guide/Reference tables",
+    "sha256": "D94237039CD34A2A5172EC7A4F51FEE319CF5E8DBB3EA9E0E55BE6A83A14FD9C",
+    "bytes": 8410
+  },
+  {
+    "path": "Ismara's-doom/Adventure-modules/adventure1archive",
+    "sha256": "17A69898011E7148702C74B709EBB7772371A3A73A715FADE582DEC97D6F0285",
+    "bytes": 62984
+  },
+  {
+    "path": "Ismara's-doom/Adventure-modules/adventure1true",
+    "sha256": "1918A2B61ADC776F0170E81765044DCE998C485344DA18ABBF67633B87ADE148",
+    "bytes": 65045
+  },
+  {
+    "path": "Ismara's-doom/Adventure-modules/adventure2",
+    "sha256": "42617B5ED227C24A16D6B34BFC8C4D7B77CDD5355C1D5ACCFA9057BB3B8C1DDE",
+    "bytes": 59094
+  },
+  {
+    "path": "Ismara's-doom/Adventure-modules/adventure2_next_session_runsheet.html",
+    "sha256": "A1CB3C63F128A58F697ED7FEAC5A14C830832FFAA802566832575942CEAA2CB7",
+    "bytes": 174646
+  },
+  {
+    "path": "Ismara's-doom/cities/dawnstar",
+    "sha256": "BC39996302C20F73225E44236614967BD0D5877FAEA522E02EEB934EA09BD2D5",
+    "bytes": 7711
+  },
+  {
+    "path": "Ismara's-doom/cities/morthal",
+    "sha256": "25ECCF33ED0DFD3D734F238025078E2F0C1F623AB36B1F454EADB5DE6834A1D0",
+    "bytes": 9102
+  },
+  {
+    "path": "Ismara's-doom/cities/solitude",
+    "sha256": "604700A5C2788A3A6FD389F4DD6315CFF872D7ED638EF63AFC661A891E0C1D60",
+    "bytes": 12469
+  },
+  {
+    "path": "Ismara's-doom/cities/windhelm",
+    "sha256": "315DB5C42DB047B2953F72E5234A385BCD3681808885C3D6E5E1D773DA03A04C",
+    "bytes": 27469
+  },
+  {
+    "path": "Ismara's-doom/narrative/chapter1",
+    "sha256": "194BFCF71D852D89154F10C1F80CEE3B25DDDFCF97D78CD34C9A5FA27301CA9E",
+    "bytes": 27300
+  },
+  {
+    "path": "Ismara's-doom/narrative/chapter2",
+    "sha256": "E7C64B2ADFA887563A49E19EF92E9B2A5B156909EF222731179281BBB5B0B8E0",
+    "bytes": 22985
+  },
+  {
+    "path": "Ismara's-doom/narrative/chapter3",
+    "sha256": "5FDC9EB18A0F0828F34DA6D481056905692C785A233B6A3BC61DB176B2C8B141",
+    "bytes": 11024
+  },
+  {
+    "path": "Ismara's-doom/narrative/chapter4",
+    "sha256": "C15318EBC0F439B8F80501ECAB1FDE52860814B7DF391AA5B7522AB97023713F",
+    "bytes": 5304
+  },
+  {
+    "path": "Ismara's-doom/narrative/chapter5",
+    "sha256": "0A8A690B419BD5323B26C1C5FD04F72FA215AB501A7FC6CB1B1136D3FB92F248",
+    "bytes": 16223
+  },
+  {
+    "path": "Ismara's-doom/narrative/notes",
+    "sha256": "CE54A20D08DDCEDFDF0873A88FA4B07A5B882C532A5A192F5B21070945F15615",
+    "bytes": 153
+  },
+  {
+    "path": "Ismara's-doom/npcs/caelan the fox (early state)",
+    "sha256": "FA95F16D8E69EC2C440DBBAB02F2A31B7AFDC9A088EB51E188705760EEC950A5",
+    "bytes": 6714
+  },
+  {
+    "path": "Ismara's-doom/npcs/hirt the nephew (early state)",
+    "sha256": "D825DE0BC41ABA371735A38B120E789D97435D4F33A2C6F405B152C5554BD478",
+    "bytes": 986
+  },
+  {
+    "path": "Ismara's-doom/npcs/ismara",
+    "sha256": "B7A2393EB24AFB0FDA47CC7B9D3623CE8B0210B08B757DE13623BC8924E9C25C",
+    "bytes": 15972
+  },
+  {
+    "path": "Ismara's-doom/npcs/ismara-progression",
+    "sha256": "DFB63D76DF15E78053582980C94C14EB4E571F6A12B0EF4DD3267408C917D8FB",
+    "bytes": 29505
+  },
+  {
+    "path": "Ismara's-doom/npcs/ylva the cleaver (early state)",
+    "sha256": "A8AE006DC8B14D05123E2D2985691686D1E3CFC5107C7BFC0BDC71F8A67FAA79",
+    "bytes": 8571
+  },
+  {
+    "path": "Ismara's-doom/planning docs/dev-recordsV1",
+    "sha256": "E4DE1721A90DF39F33D1437EAC5AB65A9E77ECA027AE72CA0B7AAD6F5B3ED032",
+    "bytes": 71143
+  },
+  {
+    "path": "Ismara's-doom/planning docs/insights",
+    "sha256": "C7402F7CEC316BD06CA81ACB8C3103AA3D12B13FC345EEA865F9B545FB07F23A",
+    "bytes": 9959
+  },
+  {
+    "path": "Ismara's-doom/planning docs/SESSION PREP SCRATCH (live decisions)",
+    "sha256": "FA445ACD788AC39A2428A45F582B68A81B96089399D1B3CD2EDD4CF20AC2CFC4",
+    "bytes": 8405
+  },
+  {
+    "path": "Ismara's-doom/planning docs/SYNDLWYN PLAYER RECORD + WARD DESIGN (working)",
+    "sha256": "B99CD7FE09EC422685ACABB6244708023EEF4572616EF4F7DA75B58F827C41B4",
+    "bytes": 24896
+  },
+  {
+    "path": "Ismara's-doom/planning docs/v2",
+    "sha256": "893515CCD9B97778D66E4E2C34FEE0B6AAF34458F933303A2F72D049542186ED",
+    "bytes": 58772
+  },
+  {
+    "path": "Ismara's-doom/planning docs/v3",
+    "sha256": "212CA6C95234C5AB6D3C5C6AC8C4047FEE0C374ABB249A7DEEA14BF4931DDEA0",
+    "bytes": 32266
+  },
+  {
+    "path": "Ismara's-doom/living-world",
+    "sha256": "6CD1530666E27FAD819AF4DB643159A0CBC209CD0D7A66C448684A7F20F7FDFD",
+    "bytes": 33642
+  },
+  {
+    "path": "Ismara's-doom/Overview",
+    "sha256": "A58A8724F04476E39EA432A6B20708DE9C3DEE15F399E9EF1AC48EE2A4E095F2",
+    "bytes": 45136
+  },
+  {
+    "path": "Ismara's-doom/README",
+    "sha256": "9C4823AB638DC78121597C84AE067CDA4B8624ED485F84BE9D506D12D81C99E7",
+    "bytes": 552
+  },
+  {
+    "path": "Ismara's-doom/Writing-style-guide",
+    "sha256": "2B3D5C5C010C992EFCDAAA1A0711F0F7EC9C8C0F1A896FC18A6C686CBD7BAE46",
+    "bytes": 12232
+  },
+  {
+    "path": "Lore Books/_PRODUCTION QUEUE.md",
+    "sha256": "F9C8F5AE559B36F70CA55C8F6B64F04D35E151DC0446180B77A923C3AC76E411",
+    "bytes": 7795
+  },
+  {
+    "path": "Lore Books/A Notebook on Atronachs and Their False Kin.docx",
+    "sha256": "D11B2A4C046432F653240B16DA3D43FDDA74C18274A4D5A42DA8B70F0D68DE3C",
+    "bytes": 44010
+  },
+  {
+    "path": "Lore Books/A TREATISE ON ATMOSPHERIC RESONANCE.txt",
+    "sha256": "46AFDE0A8A26F14779D445938936758E12E2D9F7F9B628B0BBDF24341DC63625",
+    "bytes": 47885
+  },
+  {
+    "path": "Lore Books/Gods and Demons_ A Scholar's Guide to the Divine.txt",
+    "sha256": "2A8F7310C56F52E9529A4888A7FF467E3CAD9F8B6BF56B88DEF5EE9FCC1DE7AF",
+    "bytes": 168892
+  },
+  {
+    "path": "Lore Books/OAKFLESH TOME.txt",
+    "sha256": "9226FA43CDE672E9BF40D1D54531F2CF4353754A7E4CF6527AFF1555BC745980",
+    "bytes": 32026
+  },
+  {
+    "path": "Lore Books/On the Blade They Call Umbra.docx",
+    "sha256": "7B6F1639F6FEC54835B2B7F4EB4F7D5E47992CFCF3A8AA7A0EBB8EDB06B57040",
+    "bytes": 44004
+  },
+  {
+    "path": "Lore Books/On the Doctrine of Essences — Serafine Valdus.txt",
+    "sha256": "BF961DFB931281931F2BF9E0A2FB5B3C6EBDE59D4FB3B2624CB88C38A44726AA",
+    "bytes": 54816
+  },
+  {
+    "path": "Lore Books/On the Far Side of the Wheel.docx",
+    "sha256": "4DB881D2B2C110F133B6F7C1635DB18E5273EA37F8DBF047897D598A3A7C53D0",
+    "bytes": 43805
+  },
+  {
+    "path": "Lore Books/On the Negotiable Law.docx",
+    "sha256": "D8F8E446DCC94709CB03ECC0A5EE872D3C55756D08515EBF3DECAB0E29E18FB1",
+    "bytes": 44244
+  },
+  {
+    "path": "Lore Books/On the Structure of Magical Law — Imedril of Artaeum.docx.txt",
+    "sha256": "D6ABB87E36E201C219B10A3F760B0B37B1DDA231FA62C53A2A71DCD4411BA44E",
+    "bytes": 69305
+  },
+  {
+    "path": "Lore Books/Soul Trap Tome by Phinis Gestor.txt",
+    "sha256": "ED995CAE3DB6CC87971719CBF449F04D53D72B4CFF5A6ED92B3B6B3733C7B5F4",
+    "bytes": 59925
+  },
+  {
+    "path": "Lore Books/Spell Tome Creation Guide.docx.txt",
+    "sha256": "697B5300A6C9D260C890DF3488A85B530640B1765570086222830C6EAD868F87",
+    "bytes": 56708
+  },
+  {
+    "path": "Lore Books/The Alchemical Theory of Tamriel_ A Metallurgical Interpretation of Race.txt",
+    "sha256": "7C8CAC6A718D5BF4998CBF3E50239CE8DCE7F4F049B3BE56EA7F47C3FCFAA274",
+    "bytes": 28617
+  },
+  {
+    "path": "Lore Books/The Catalog That Was Not Made For You.html",
+    "sha256": "A92C9CC862995059930452FC78E097103F6D5AB6E0518BD9DCEF7339C7CFAF64",
+    "bytes": 35591
+  },
+  {
+    "path": "Lore Books/The Complete Alchemical Codex of Tamriel.txt",
+    "sha256": "F753FDB13C57125FFC372FFCFA7FA26B15E46988B8AA476E0DD6D12064D0A0E3",
+    "bytes": 89487
+  },
+  {
+    "path": "Lore Books/The Complete Codex of Vampirism in Tamriel.txt",
+    "sha256": "582E44D67C54AF4A3FCD71C2F6F7D4445A21F9469F5BECE3C0916D9AC71AAEC7",
+    "bytes": 139325
+  },
+  {
+    "path": "Lore Books/The Dawn Is Yours.docx",
+    "sha256": "0ECBA0CA0D69557FCA788F84ADD236D5BB62619F073700B3C512EA82A4544890",
+    "bytes": 46438
+  },
+  {
+    "path": "Lore Books/The Draconic Genesis_ An Exhaustive Examination of Ysgramor's True Nature and the Trans-Kalpic Origins of the Nordic Race.txt",
+    "sha256": "87A4CACDC79C2CE7A605020E8CEAC3310A1628E933CC9C717B35F6CB7A7DE1E2",
+    "bytes": 149185
+  },
+  {
+    "path": "Lore Books/The Dragon Priests_ Ancient Lords of the Merethic Era.txt",
+    "sha256": "E58CDAC11A0DD4935788C5DC402DEBDE7805F26174C12FBB9784498193D0947B",
+    "bytes": 204121
+  },
+  {
+    "path": "Lore Books/The Elder Scroll_ A Complete Treatise.txt",
+    "sha256": "2A3292CCCB5B1E3E819B94C86CE7F789A2CBE0D3F04B35234CD46D7090FF68D4",
+    "bytes": 118113
+  },
+  {
+    "path": "Lore Books/The Keeper's Codex of the Last Redoubt.docx",
+    "sha256": "F8A203CE65D8C341099EE13C84708FDA64C0032CB6BC8C47AF569C05B331F019",
+    "bytes": 48046
+  },
+  {
+    "path": "Lore Books/The Ocean That Remembers.docx",
+    "sha256": "0C4623E31E388DC590EB3DA2772D2E79FED298337DEA49041E9776D0C273E968",
+    "bytes": 47164
+  },
+  {
+    "path": "Lore Books/The Primer of Resonant Frequencies.txt",
+    "sha256": "781B819983DD61C37845849FDA103BE7132A117DF5CAE88B91478038DF281DCE",
+    "bytes": 21216
+  },
+  {
+    "path": "Lore Books/The Red Legions.docx",
+    "sha256": "D0A1E1FCFA0DD5A6ECCC56F457FCF52C2239C8B590503AAD44E517CFBB0F4E78",
+    "bytes": 42431
+  },
+  {
+    "path": "Lore Books/The Scourge and the Cure.docx",
+    "sha256": "4E5E69465CE82FDDC9AD2D0D1C0938AE8F2A2078C36BEBBF2A785F62EFAEDF55",
+    "bytes": 44044
+  },
+  {
+    "path": "Lore Books/The Way of the Voice.docx",
+    "sha256": "4FCEBADD3BA2627C76F119DCA4D09FF1E12B03984D9C9BBE0BE631365C496BD4",
+    "bytes": 44593
+  },
+  {
+    "path": "Lore Books/What I Understand of Broken Time.docx",
+    "sha256": "F94B69E941A74ED9FC8C8248B0441D7B1A23EA4897F7A6C7B3F8E74F1A8319F1",
+    "bytes": 41728
+  },
+  {
+    "path": "Lore Books/What I Would Not Say Aloud.docx",
+    "sha256": "49363D9F3D517A7E7E3212B94A3396645AE004DF62D557C3EA919E6AE8D49467",
+    "bytes": 42168
+  },
+  {
+    "path": "oneshots/recordings/2026-10-12-oneshot-recovered/full_live_transcript.txt",
+    "sha256": "EF8300C65D9EC91BB13D8740AEF701590127810B0DC61962D2E1D509C9BE864F",
+    "bytes": 133481
+  },
+  {
+    "path": "oneshots/recordings/2026-10-12-oneshot-recovered/pending_audio.wav",
+    "sha256": "73449525B73A6818A66BFA1E9A335BA2C6434C7072329CE7272E6FFA50F24A37",
+    "bytes": 9675244
+  },
+  {
+    "path": "oneshots/recordings/2026-10-12-oneshot-recovered/raw_audio_recovered.wav",
+    "sha256": "EF77A7BD858E56AA42539EE7EAB5A0FB1D5F0F631ACA5CFCEAFAFD7480D42232",
+    "bytes": 381944044
+  },
+  {
+    "path": "oneshots/recordings/2026-10-12-oneshot-recovered/recovered_ending_transcript.jsonl",
+    "sha256": "F9E1B5242B2B414A0E32E078AB7B7552B7BFDE5F31F5031FB9A1F300029D6136",
+    "bytes": 4912
+  },
+  {
+    "path": "oneshots/recordings/2026-10-12-oneshot-recovered/recovered_ending_transcript.txt",
+    "sha256": "11FEF67913F84D46B9C9E501CD7946049BAA08E5985FB5F3C65B5E4FCDE77639",
+    "bytes": 3837
+  },
+  {
+    "path": "oneshots/recordings/2026-10-12-oneshot-recovered/recovery_manifest.json",
+    "sha256": "604F4F6BB7CFF18E6C556C03C5922C432033DFFE959EE1964382E38958481AC4",
+    "bytes": 835
+  },
+  {
+    "path": "oneshots/recordings/2026-10-26-oneshot/raw_live_transcript.txt",
+    "sha256": "CC3BA8BCEE510B58E3E90A0F0AA8A319E028BD64285967725F95CD468E4A5505",
+    "bytes": 47337
+  },
+  {
+    "path": "oneshots/recordings/2026-10-26-oneshot/README.txt",
+    "sha256": "6EDA8E754526B29EB41E8B7BA712FB86AD346C1EF11D023BC5989AB7AFE89F4A",
+    "bytes": 949
+  },
+  {
+    "path": "oneshots/B_TEAM_NARRATIVE.txt",
+    "sha256": "DBDC8D4957BA1C61EB1B6C22BF3053480BAB3D316BD785D74F5C73A1882CE580",
+    "bytes": 6726
+  },
+  {
+    "path": "oneshots/B_TEAM_WHITERUN_RUNSHEET.html",
+    "sha256": "3CB0FF5D7A6FEA640306EE84B32600A8711A404DD48030A7587266BA4FF377A9",
+    "bytes": 171551
+  },
+  {
+    "path": "oneshots/build_giants_continuation.py",
+    "sha256": "8347AE52C9532ED01A0149A53E688E9939FE583FE0D1470A8FD71D5820BDAE5F",
+    "bytes": 21199
+  },
+  {
+    "path": "oneshots/build_giants_runsheet.py",
+    "sha256": "A49F1D3D900D7A207D46BD1659A93281DB26128DE040BBD4F09013C6B2A79A3A",
+    "bytes": 16033
+  },
+  {
+    "path": "oneshots/corsairs cove",
+    "sha256": "61A31D11E76BF5F1EF9B7B16B3B5D2AE280F38B3F670D9C4510F0BCF6E131ABB",
+    "bytes": 33854
+  },
+  {
+    "path": "oneshots/false flags",
+    "sha256": "A733317FFDFD166EC9E1D2D0153D70A65161A705646D81A68A6D6A1C23EBD519",
+    "bytes": 53100
+  },
+  {
+    "path": "oneshots/feast of fools",
+    "sha256": "60AA50FA8ACBB0487E892B864E28537021AD46020072ED7541236DFF0EE04603",
+    "bytes": 37665
+  },
+  {
+    "path": "oneshots/giants_console.css",
+    "sha256": "67C1B599BED15001420E54F1E6E7BDCB12715CFABBFE815320BA04C891E7794E",
+    "bytes": 5638
+  },
+  {
+    "path": "oneshots/giants_console.js",
+    "sha256": "2754DB17ED1FC28354D7F35291A3CAD0B6E4050C89AB6B70DACA3C927C1BE73B",
+    "bytes": 9416
+  },
+  {
+    "path": "oneshots/giants_continuation_desktop.png",
+    "sha256": "F16764553DC7AB2288A2FFEE1B255E353DAF8EA48BCD85D30B9723BDA0D2D5FC",
+    "bytes": 122419
+  },
+  {
+    "path": "oneshots/giants_continuation_mobile.png",
+    "sha256": "ADBBC3E47FB56463C8ABEAD9BD031AE8B9F2EA470FF533E679ADB0CC94461DCB",
+    "bytes": 47497
+  },
+  {
+    "path": "oneshots/test_giants_console.cjs",
+    "sha256": "D6C360622D4A129D4EDF3C3A0538740DD77D1C13DAAA6593DEE77870D3BADCA0",
+    "bytes": 17201
+  },
+  {
+    "path": "oneshots/test_giants_continuation.cjs",
+    "sha256": "38085D623AF246EE133AE3839EBB2B780A7E7E5C62BEAB2A099F2C649D534330",
+    "bytes": 9466
+  },
+  {
+    "path": "oneshots/the howling cairn",
+    "sha256": "11A256B63C383730064D6ACA16B18CF801F52D6E9E164030F653032F05F15BBF",
+    "bytes": 39709
+  },
+  {
+    "path": "oneshots/what the giants guard.rtf",
+    "sha256": "CE59E57EA6680DF3F67DD6E305226B1E4CCD045FD6191F2914AC45A12E457410",
+    "bytes": 20366
+  },
+  {
+    "path": "oneshots/WHAT_THE_GIANTS_GUARD_BLIND_PLAYTEST_2_2026-10-26.txt",
+    "sha256": "F49F58E4E3251DA347D06CF1729188A4E8AC6EADAB1277F83A5CB1C9C15BA629",
+    "bytes": 11847
+  },
+  {
+    "path": "oneshots/WHAT_THE_GIANTS_GUARD_BLIND_PLAYTEST_2_LOG_2026-10-26.txt",
+    "sha256": "CFA33CD2CE113648F27E53A610BBB47B469CD7A6CA0AEE7AB2C7AB5A1FE914E8",
+    "bytes": 92498
+  },
+  {
+    "path": "oneshots/WHAT_THE_GIANTS_GUARD_BLIND_PLAYTEST_2026-10-26.txt",
+    "sha256": "23FEAFE70815EB68A9675912E870DD7C956F270607DF5B6C9DA5D8891BFF1809",
+    "bytes": 9838
+  },
+  {
+    "path": "oneshots/WHAT_THE_GIANTS_GUARD_BLIND_PLAYTEST_LOG_2026-10-26.txt",
+    "sha256": "EFE215356BF0E4F10183148679D1E82BA5651C4DA43B6ABD20ADD54394665DC9",
+    "bytes": 9679
+  },
+  {
+    "path": "oneshots/WHAT_THE_GIANTS_GUARD_CONTINUATION_CHECK.txt",
+    "sha256": "85092AF5E6BC38D8EE0582F5FCB1422108D4AF0E240F07BEC615574DA3F54B0A",
+    "bytes": 7340
+  },
+  {
+    "path": "oneshots/WHAT_THE_GIANTS_GUARD_CONTINUATION_README.txt",
+    "sha256": "34EFDB2600C61A7C14EEEB7E57017F0F062BDAE60B0A5C2EDDD7EE2D8C0DBD55",
+    "bytes": 4069
+  },
+  {
+    "path": "oneshots/WHAT_THE_GIANTS_GUARD_CONTINUATION_RUNSHEET.html",
+    "sha256": "064D997D9CACE299DA4924266802A6267396D799A782AEFAB3D94F2B6B007577",
+    "bytes": 167689
+  },
+  {
+    "path": "oneshots/WHAT_THE_GIANTS_GUARD_CONTINUATION.txt",
+    "sha256": "6A403DA245D73EEDFFD47192F9F68F98D3DC7147CDBE310826057F06D75AC6B9",
+    "bytes": 79624
+  },
+  {
+    "path": "oneshots/WHAT_THE_GIANTS_GUARD_GM_PREP_2026-10-26.txt",
+    "sha256": "F99DB2482B9899A2F10D294351930C07C5F8D1691AB03F4EAA999DAAC07B5F19",
+    "bytes": 11834
+  },
+  {
+    "path": "oneshots/WHAT_THE_GIANTS_GUARD_MODULE.txt",
+    "sha256": "BC600A103775BC2ADABA0A1B915D0DCA4997A028BB6F6F558425B513928F52B3",
+    "bytes": 102736
+  },
+  {
+    "path": "oneshots/WHAT_THE_GIANTS_GUARD_README.txt",
+    "sha256": "88A15B636224D635B3F2227C90CF797CA2E8130A24356B83A6F7F6E8A5141023",
+    "bytes": 1480
+  },
+  {
+    "path": "oneshots/WHAT_THE_GIANTS_GUARD_RUNSHEET.html",
+    "sha256": "3CB0FF5D7A6FEA640306EE84B32600A8711A404DD48030A7587266BA4FF377A9",
+    "bytes": 171551
+  },
+  {
+    "path": "player management/arc progression",
+    "sha256": "60C2D7D9D49328CE64B4F21755DAEA0A7D197A54B1653CCF9B31A1E3042571EB",
+    "bytes": 40337
+  },
+  {
+    "path": "recording_tools/app_import/oneshot_real_RECOVERED/live_nemotron.jsonl",
+    "sha256": "9C96E802683979259B12DAE8C5EA614DF5338992715F7E5DDE51DB17A4C918D0",
+    "bytes": 153347
+  },
+  {
+    "path": "recording_tools/app_import/oneshot_real_RECOVERED/post_parakeet.jsonl",
+    "sha256": "D3AE83F3CAEEA710523AC957336355CCEF2F2A2B053FE55D08DA66E1F4E6681D",
+    "bytes": 157408
+  },
+  {
+    "path": "recording_tools/app_import/oneshot_real_RECOVERED/post_parakeet.txt",
+    "sha256": "A5A0E393422B27B16337889EA8837541A23FA4C306D7FFF8B5BB4A405BEF0469",
+    "bytes": 119466
+  },
+  {
+    "path": "recording_tools/app_import/oneshot_real_RECOVERED/recovery_manifest.json",
+    "sha256": "604F4F6BB7CFF18E6C556C03C5922C432033DFFE959EE1964382E38958481AC4",
+    "bytes": 835
+  },
+  {
+    "path": "recording_tools/backups/2026-10-14/pipeline/02_post_decode.py",
+    "sha256": "FD60CA9762BADC7948449BD2450B0BC2B4CE6D87B41FA3CE97A7A26138B91EC5",
+    "bytes": 10066
+  },
+  {
+    "path": "recording_tools/backups/2026-10-14/pipeline/03_diff_aligner.py",
+    "sha256": "3668CD0BFDA1F8C34C9FD2833AF761BBE752E7824400E289722333F0B3A3CFA0",
+    "bytes": 9620
+  },
+  {
+    "path": "recording_tools/backups/2026-10-14/pipeline/05_audit_verifier.py",
+    "sha256": "1C3AEDAAAA5A569752B4218E01FAFCF34FBF764F9241F1DD795BFBFC2C48154B",
+    "bytes": 5607
+  },
+  {
+    "path": "recording_tools/backups/2026-10-14/live_transcriber_app.py",
+    "sha256": "EA18E0EE14319A94A4D0CBDD84BD5245A8F4DFC07ABBC66D14A8C33BC8C8008A",
+    "bytes": 75880
+  },
+  {
+    "path": "recording_tools/table_ear/pipeline/02_post_decode.py",
+    "sha256": "EF31536CF946315258C31CFE74D2043CC7C4BE94722C1229417EC6104CFD24E1",
+    "bytes": 9423
+  },
+  {
+    "path": "recording_tools/table_ear/pipeline/03_diff_aligner.py",
+    "sha256": "7D7254BD548BB157A38207521AA05D86D5A7D6D1009C9733C186C96FA7C6560C",
+    "bytes": 9632
+  },
+  {
+    "path": "recording_tools/table_ear/pipeline/05_audit_verifier.py",
+    "sha256": "C61020039E34058259BA41CA722B6475CB96835C27E0525E6E1C86E2846207C2",
+    "bytes": 5809
+  },
+  {
+    "path": "recording_tools/table_ear/live_transcriber_app.py",
+    "sha256": "7B0F47C2A5C86CB6139226CA1569AE6AFFFE8472E9EEEF267BF69B281E4E3F30",
+    "bytes": 80110
+  },
+  {
+    "path": "recording_tools/table_ear/reliable_capture.py",
+    "sha256": "E9559D2640B8A276AF6ED27703F2F4D3B67C9FC34DD8512951A0949901923F0F",
+    "bytes": 11770
+  },
+  {
+    "path": "recording_tools/.gitignore",
+    "sha256": "FAE0E1EFB6A4C9B3F080B07014A0AD679DF5838AE9619FB2E28DD4AB31F1475D",
+    "bytes": 53
+  },
+  {
+    "path": "recording_tools/build_recovered_session.py",
+    "sha256": "5311FD0F8D15F61448CB9D17E2508396B33B7C04344CECF9B42F78A4650AF1A3",
+    "bytes": 2995
+  },
+  {
+    "path": "recording_tools/decode_recovered_audio.py",
+    "sha256": "8BAEACB3F15C781AC5742E29D6349CA41110D75EFDA04843049E849F25E93356",
+    "bytes": 3000
+  },
+  {
+    "path": "recording_tools/recover_pending_audio.py",
+    "sha256": "FACE3E963269B035299F168722EE65F22CDCC9C44E04B9A67EAF0AEAE3D0D369",
+    "bytes": 12775
+  },
+  {
+    "path": "recording_tools/test_recorder.py",
+    "sha256": "E133CBAB3E4834D435C934208FB347472B10E86D67BECAA82944AE3D0D1D26C1",
+    "bytes": 12106
+  },
+  {
+    "path": "recording_tools/test_scribe_ui.cjs",
+    "sha256": "6A392548C9C9E981500C71330AFCAF5E22B5735CFC3C45A9B9EA650B17FAD918",
+    "bytes": 2702
+  },
+  {
+    "path": "scratch/congress_out_gaelen_scene_implementation/ALL.md",
+    "sha256": "62C118A4094CB13342A0EF90AED73CB994099530DB0C3004B3E626305138E732",
+    "bytes": 71703
+  },
+  {
+    "path": "scratch/congress_out_gaelen_scene_implementation/big-pickle.md",
+    "sha256": "98466DEFC551837B27FD65DC92FB7F57907FCEE3D65BD813D072D997F227A32C",
+    "bytes": 20584
+  },
+  {
+    "path": "scratch/congress_out_gaelen_scene_implementation/ling-3.0-flash-fin-free.md",
+    "sha256": "374EAD80EF96BD016FEF7081694C9019E903D55256653B052FB0D78DE93E6776",
+    "bytes": 31429
+  },
+  {
+    "path": "scratch/congress_out_gaelen_scene_implementation/mimo-v2.6-flash-free.md",
+    "sha256": "380153D7A3C9E6300BC220CE02B61B40E620C4662BB39FB120FF56A9BF01B82D",
+    "bytes": 18982
+  },
+  {
+    "path": "scratch/congress_out_gaelen_scene_implementation/muse-spark-1.2-contributor-free.md",
+    "sha256": "4667365135043C6A85FA37506E2CC566FC6276ABDF213FF6AEAAF4D73BDE9116",
+    "bytes": 245
+  },
+  {
+    "path": "scratch/congress_out_gaelen_scene_implementation_v13/ALL.md",
+    "sha256": "DE9E80990E3B9B97874A9522197F216F22816417E30EE074966A0AB395530955",
+    "bytes": 60160
+  },
+  {
+    "path": "scratch/congress_out_gaelen_scene_implementation_v13/big-pickle.md",
+    "sha256": "6363FFEDEA01C5C927FDB915C0A55C5ABFAE619FBA38DC40C74CE56CA4DE0C7A",
+    "bytes": 82
+  },
+  {
+    "path": "scratch/congress_out_gaelen_scene_implementation_v13/ling-3.0-flash-fin-free.md",
+    "sha256": "8092E036908C1689809CDA94025F16CA71B770D8715E76510DC9381BB0DAE889",
+    "bytes": 25998
+  },
+  {
+    "path": "scratch/congress_out_gaelen_scene_implementation_v13/mimo-v2.6-flash-free.md",
+    "sha256": "9AF7610E9DF3D6C19A31637A71028337FE4551F384C583CF9EDC860B55CAF48F",
+    "bytes": 18746
+  },
+  {
+    "path": "scratch/congress_out_gaelen_scene_implementation_v13/muse-spark-1.3-contributor-free.md",
+    "sha256": "100D5F690F45E9EFC9481510C7B95BF2D03CD240AE50042DB6E2D00C2EE89991",
+    "bytes": 14868
+  },
+  {
+    "path": "scratch/congress_out_gm_app/ALL.md",
+    "sha256": "14F4855A7386C2D3428ABBD2B0FDF9B40E64F80F864A899D4CF58C151623C763",
+    "bytes": 42914
+  },
+  {
+    "path": "scratch/congress_out_gm_app/big-pickle.md",
+    "sha256": "FFF1442711F5C2D0CE9D6DB439F4B720E7E0C41D80E64689509F3548FFA2CFC8",
+    "bytes": 12226
+  },
+  {
+    "path": "scratch/congress_out_gm_app/ling-3.0-flash-fin-free.md",
+    "sha256": "FDB4137B94D397CF7121DF7082CB1CB0B253357999F60949526388D8E03D9D97",
+    "bytes": 15116
+  },
+  {
+    "path": "scratch/congress_out_gm_app/mimo-v2.5-free.md",
+    "sha256": "CD915839058E4F93DA2AFA43E413D7B24A0637C1019DE914B963A41E88AAF3CD",
+    "bytes": 14852
+  },
+  {
+    "path": "scratch/congress_out_gm_app/muse-spark-1.2-contributor-free.md",
+    "sha256": "B3124EA1742A2BFD62D7011529E24296C36A9EECF926A80E37A214B76622718F",
+    "bytes": 265
+  },
+  {
+    "path": "scratch/congress_out_jasper_vyke/gemini.md",
+    "sha256": "9EE474320E265C1AE3E272D9837458CFA3CF4048BB650AED04BF9FE19FA1649D",
+    "bytes": 6730
+  },
+  {
+    "path": "scratch/congress_out_jasper_vyke/muse.md",
+    "sha256": "9B2AF3CADA572BFC870F6CA4512C98E419BCD10A7F9336339960710596DC1DF7",
+    "bytes": 26347
+  },
+  {
+    "path": "scratch/congress_out_orion_stele/ALL.md",
+    "sha256": "759C6EBD164CDCBDC858CCF2A752CC8E5DD448771C2A014A14D3050B25C7EC87",
+    "bytes": 68696
+  },
+  {
+    "path": "scratch/congress_out_orion_stele/big-pickle.md",
+    "sha256": "C1226EC4AB22C55A73EFA79EA5CBBD06B846E64CD70C791FD9E0DD504C274D80",
+    "bytes": 21867
+  },
+  {
+    "path": "scratch/congress_out_orion_stele/ling-3.0-flash-fin-free.md",
+    "sha256": "9A5425CFF578AD10C28174839BF498096F5B3BFECFBA88C1AFE155A89F8F91D9",
+    "bytes": 16226
+  },
+  {
+    "path": "scratch/congress_out_orion_stele/mimo-v2.6-flash-free.md",
+    "sha256": "87DC22DAD0E287F747E57EB23413640D0E8C4EB7189B53DB7925D357C71F5853",
+    "bytes": 17178
+  },
+  {
+    "path": "scratch/congress_out_orion_stele/muse-spark-1.2-contributor-free.md",
+    "sha256": "0D3460147BE77D0335B8013AB45FD852565F699F88144C52E257FD7491A8AE96",
+    "bytes": 13012
+  },
+  {
+    "path": "scratch/congress_out_stele_puzzle/ALL.md",
+    "sha256": "C75668F436F74FF2F8393711F5A7112E3D8C941ED74E1801CA405508C2F2CD47",
+    "bytes": 6266
+  },
+  {
+    "path": "scratch/congress_out_stele_puzzle/big-pickle.md",
+    "sha256": "779391D6AF9EB7BBBDB3F5D95D8FEA2B781C550B59136011972A4CF910BC938C",
+    "bytes": 109
+  },
+  {
+    "path": "scratch/congress_out_stele_puzzle/ling-3.0-flash-fin-free.md",
+    "sha256": "D544AD77E6CE3234E019C6BC9CCE653C3A446EE453F0143594197D86B86B5E76",
+    "bytes": 122
+  },
+  {
+    "path": "scratch/congress_out_stele_puzzle/mimo-v2.6-flash-free.md",
+    "sha256": "F0A1D2DB3A989139E2B5D5DB30432EE78614936D63E6ED2192BBF59002B201B1",
+    "bytes": 119
+  },
+  {
+    "path": "scratch/congress_out_stele_puzzle/muse-spark-1.2-contributor-free.md",
+    "sha256": "2182FB8A89AE2DD84117634AA9D2BD8E16D826475B0E22C4C9512263D846E0FC",
+    "bytes": 5396
+  },
+  {
+    "path": "scratch/debates/.debate-work/big-pickle-p1.instr",
+    "sha256": "7F2F2B5BDBC6592AA9F873480A0219ECE4C0B990059FF9DC7A56ECCA71E63A81",
+    "bytes": 1505
+  },
+  {
+    "path": "scratch/debates/.debate-work/big-pickle-p1.out",
+    "sha256": "1E80EFCE666C0C0F72387FDF76C4F418A21F2BB93E44B5B827D948847E86F127",
+    "bytes": 271
+  },
+  {
+    "path": "scratch/debates/.debate-work/big-pickle-p2.instr",
+    "sha256": "242D49170E89D79F2E817875A30DB2BAF6D256CCBF09F196CA9B7CDAEA368DBF",
+    "bytes": 3045
+  },
+  {
+    "path": "scratch/debates/.debate-work/big-pickle-p2.out",
+    "sha256": "A25AFFA493134A9F53D59D38157F7D1497245DA7C3F582B79C795718DC4AEC94",
+    "bytes": 1844
+  },
+  {
+    "path": "scratch/debates/.debate-work/big-pickle-p3.instr",
+    "sha256": "23675E023676C456050F76367FEB6DEE0D3F94EC915F7700F0FE27D570E5472E",
+    "bytes": 3045
+  },
+  {
+    "path": "scratch/debates/.debate-work/big-pickle-p3.out",
+    "sha256": "948E72BD9AA9095F7E62809A36B915C1AFA03370427E42F3931FBFF646D8CFA5",
+    "bytes": 1666
+  },
+  {
+    "path": "scratch/debates/.debate-work/big-pickle-p4.instr",
+    "sha256": "D19A861555AE12322AE1CC009FE746460920F1EFB159B44001C0F626EB76BD13",
+    "bytes": 3045
+  },
+  {
+    "path": "scratch/debates/.debate-work/big-pickle-p4.out",
+    "sha256": "230509A84A897A25E5AE4C92ABE8CDA05C2CC1DFBE7F4F1F9370129862A351DC",
+    "bytes": 657
+  },
+  {
+    "path": "scratch/debates/.debate-work/big-pickle-p5.instr",
+    "sha256": "484758A18B649EF55D8DA4CC7C552B86A70EC437F49B3600805A2A4920098541",
+    "bytes": 3045
+  },
+  {
+    "path": "scratch/debates/.debate-work/big-pickle-p5.out",
+    "sha256": "08A9EC222E436B266D7A7BFD4F43AD80EB77B84FC49BCB9445AC18999E6C81BF",
+    "bytes": 2499
+  },
+  {
+    "path": "scratch/debates/.debate-work/big-pickle-p6.instr",
+    "sha256": "B6BF24B7F6250A911300F81F3DEB4DD02DE82673E81A92BD5F17485581F7F8C2",
+    "bytes": 3045
+  },
+  {
+    "path": "scratch/debates/.debate-work/big-pickle-p6.out",
+    "sha256": "CE778AE88B8C95599AB3875F925322FA2CC2BD1B70714271CDDD88AB67860CF4",
+    "bytes": 801
+  },
+  {
+    "path": "scratch/debates/.debate-work/Gemini-p1.instr",
+    "sha256": "37B39DFFEF8CFB72DDA4570EB4ADCDB82DD5A23138BA9711725A75516396E650",
+    "bytes": 1497
+  },
+  {
+    "path": "scratch/debates/.debate-work/Gemini-p1.out",
+    "sha256": "60CA937033EBFF52423FD6B189C8BD5333E0D2286C85D225A820530A9D162CC8",
+    "bytes": 310
+  },
+  {
+    "path": "scratch/debates/.debate-work/Gemini-p2.instr",
+    "sha256": "6CE9A0C7C2E3C560831447BB1F74E69A7871FC9345A838FE5D4A09202CB7D219",
+    "bytes": 3037
+  },
+  {
+    "path": "scratch/debates/.debate-work/Gemini-p2.out",
+    "sha256": "16FCEED19D3F55F9DA618F9B89FE69D717D6015113A0D8312AF96EA0EABEE312",
+    "bytes": 6
+  },
+  {
+    "path": "scratch/debates/.debate-work/Gemini-p3.instr",
+    "sha256": "674EF656F2A77B24F275D68AE776B6F49D82A2DC1ECDCC3595A38854B73CF0DF",
+    "bytes": 3037
+  },
+  {
+    "path": "scratch/debates/.debate-work/Gemini-p3.out",
+    "sha256": "27B2FD7B26EFFB7A333D5CF2D238F7BB5EBE59160F23DFFBEB184D78D75609B0",
+    "bytes": 70
+  },
+  {
+    "path": "scratch/debates/.debate-work/Gemini-p4.instr",
+    "sha256": "42BE8E6BDC46F7B0E9EED2F8B7BC17C4A86A833ABE0FEB0FCD260634408D384B",
+    "bytes": 3037
+  },
+  {
+    "path": "scratch/debates/.debate-work/Gemini-p4.out",
+    "sha256": "63EE92060CC18C8DA29BE317D74A0C8960EE5035A3C4E831EF3C1364DF4F1BDF",
+    "bytes": 70
+  },
+  {
+    "path": "scratch/debates/.debate-work/Gemini-p5.instr",
+    "sha256": "77E29466F25031B58310E78C76B6FAFCCCBD1BDDA646B475E1F7B8A11981C03F",
+    "bytes": 3037
+  },
+  {
+    "path": "scratch/debates/.debate-work/Gemini-p5.out",
+    "sha256": "16FCEED19D3F55F9DA618F9B89FE69D717D6015113A0D8312AF96EA0EABEE312",
+    "bytes": 6
+  },
+  {
+    "path": "scratch/debates/.debate-work/Gemini-p6.instr",
+    "sha256": "B136D7794DCE34C85DFC322FB0BEAFDE091A0B07936E8E563D5FBF75476EADB3",
+    "bytes": 3037
+  },
+  {
+    "path": "scratch/debates/.debate-work/Gemini-p6.out",
+    "sha256": "1C22C5A5A2F85C0D5024BD257362218F60FD174FD6C18CC086F3FFCD1D137ED6",
+    "bytes": 268
+  },
+  {
+    "path": "scratch/debates/.debate-work/mimo-p1.instr",
+    "sha256": "2B924015D2A3752AE7FE4078FD613299FC0D65504FFFA15A5EF7AABEB96F47A9",
+    "bytes": 1493
+  },
+  {
+    "path": "scratch/debates/.debate-work/mimo-p1.out",
+    "sha256": "74181BB366B0F9178E06C647DD8B50DC931A21A8F640CF80C2B9767094EF332C",
+    "bytes": 167
+  },
+  {
+    "path": "scratch/debates/.debate-work/mimo-p2.instr",
+    "sha256": "C9C20BFAAAF4869CCDB26824A05F4749D041793C26783C0A890BE9D359F2F7B7",
+    "bytes": 3033
+  },
+  {
+    "path": "scratch/debates/.debate-work/mimo-p2.out",
+    "sha256": "1EC97C2345617D715AC32B18C640AC7EACFC9B0041EAB47941278084354148A8",
+    "bytes": 167
+  },
+  {
+    "path": "scratch/debates/.debate-work/mimo-p3.instr",
+    "sha256": "9D813E70A5C45648397C58BAE16F19E18CAA2EB15A80507AEA761CCEBA9B51EE",
+    "bytes": 3033
+  },
+  {
+    "path": "scratch/debates/.debate-work/mimo-p3.out",
+    "sha256": "B6C4C9ED56148CBDA22FE44221C18B50D0963A9327B7AA5EFAC763A0819A2411",
+    "bytes": 167
+  },
+  {
+    "path": "scratch/debates/.debate-work/mimo-p4.instr",
+    "sha256": "59EE50D1C21D457F3878E53B3D1B96E536AEF67487D957E73B5102E34CB456BD",
+    "bytes": 3033
+  },
+  {
+    "path": "scratch/debates/.debate-work/mimo-p4.out",
+    "sha256": "96DE4772A8D08F9A3D1D0961878A07A0D26C14C71C4606880EBA2E8167168DE4",
+    "bytes": 167
+  },
+  {
+    "path": "scratch/debates/.debate-work/mimo-p5.instr",
+    "sha256": "25EA08A44ECC0293DCA63884FB5EAF37DAB35FE1AE103A183383EE2EB11EECDC",
+    "bytes": 3033
+  },
+  {
+    "path": "scratch/debates/.debate-work/mimo-p5.out",
+    "sha256": "ADDA68474C761B06859608150D0E81D735A58F3E68863EDB8EC917FC6DB254C4",
+    "bytes": 167
+  },
+  {
+    "path": "scratch/debates/.debate-work/mimo-p6.instr",
+    "sha256": "1B5718ADEAA353AFD3A4A59446603F86C497F6090E625DE0307D8C50A4241C27",
+    "bytes": 3033
+  },
+  {
+    "path": "scratch/debates/.debate-work/mimo-p6.out",
+    "sha256": "92D726B946002B973D5DB5FF5060810586C3644D60C2C5AE1E183B5505F39CB4",
+    "bytes": 167
+  },
+  {
+    "path": "scratch/debates/.debate-work/muse-spark-p1.instr",
+    "sha256": "525EB3512B21EE8026EF42B1619BFE68706A628FF60DAC4B006CEBAA3C146CF2",
+    "bytes": 1505
+  },
+  {
+    "path": "scratch/debates/.debate-work/muse-spark-p1.out",
+    "sha256": "86AEE909A05289BAC8A1E876C5F5B7F0C68C97BE7D598B209FDA101EE1F53E23",
+    "bytes": 2744
+  },
+  {
+    "path": "scratch/debates/.debate-work/muse-spark-p2.instr",
+    "sha256": "CC69E90B6CB02358173BC87D7C3A43EAE7D47DC21B09AD4F29C90A54A193640C",
+    "bytes": 3045
+  },
+  {
+    "path": "scratch/debates/.debate-work/muse-spark-p2.out",
+    "sha256": "713D1A9356BFC0C4CBE61230557FF24929BDACC21DAA3C1E9A8D2D5C1075550F",
+    "bytes": 4629
+  },
+  {
+    "path": "scratch/debates/.debate-work/muse-spark-p3.instr",
+    "sha256": "39E287272A1735DD1896BF12E46A1127115AA3D95728743682B7513A4369786B",
+    "bytes": 3045
+  },
+  {
+    "path": "scratch/debates/.debate-work/muse-spark-p3.out",
+    "sha256": "E39D86CE0F96C1A13408AF6CBBAECCF1E8341539F5801AD8FAD186267F02098F",
+    "bytes": 2640
+  },
+  {
+    "path": "scratch/debates/.debate-work/muse-spark-p4.instr",
+    "sha256": "11BED941CC5B6F6DC484FB557CA5E1A0ADDC4153F0D1CB0B9B3D2F9B8B5FD125",
+    "bytes": 3045
+  },
+  {
+    "path": "scratch/debates/.debate-work/muse-spark-p4.out",
+    "sha256": "86273F58FB3528924591F17461B0FCC7FB62771D34E1FB69675623D39A5F1CF7",
+    "bytes": 823
+  },
+  {
+    "path": "scratch/debates/.debate-work/muse-spark-p5.instr",
+    "sha256": "3514C9C8895763EFE187E29F2D32136CCA88914359C77A4FE411D7526FF736BC",
+    "bytes": 3045
+  },
+  {
+    "path": "scratch/debates/.debate-work/muse-spark-p5.out",
+    "sha256": "8204DCE6CF18984D98851312806B15F11310CB02825FFB0FFB83B24A0AC8D232",
+    "bytes": 1558
+  },
+  {
+    "path": "scratch/debates/.debate-work/muse-spark-p6.instr",
+    "sha256": "5CFEF12C13DB844C7533B7EDE0DE6D36C6FB021D7656BC8CC9EDDC51FC088A22",
+    "bytes": 3045
+  },
+  {
+    "path": "scratch/debates/.debate-work/muse-spark-p6.out",
+    "sha256": "4B8C7343F034290BBF59CEB80F23635360FAF17D037B63F95660E79D3D8A5A7E",
+    "bytes": 1808
+  },
+  {
+    "path": "scratch/debates/.debate-work/p1-big-pickle.md",
+    "sha256": "E673713C731EA1A72E51170775BA8AB418FCCFAD3CC8F7B4607DC19ECE4B92B3",
+    "bytes": 1129
+  },
+  {
+    "path": "scratch/debates/.debate-work/p1-Gemini.md",
+    "sha256": "3AA5D1FE63299379D5A0B4CEAAF99136ECFC6AEB4B31C807C19AF51CFD4CF115",
+    "bytes": 906
+  },
+  {
+    "path": "scratch/debates/.debate-work/p1-muse-spark.md",
+    "sha256": "24AB00325FFF0816A2D3050FEB56A88CA54DBE897C7DDA4FF6871177A0F661BB",
+    "bytes": 1034
+  },
+  {
+    "path": "scratch/debates/jasper_weapon_CONTAMINATED.md",
+    "sha256": "34111A268091632D834AC3DBEE5DDCE8E997133DD018FD6DFDB162187B5C7AD0",
+    "bytes": 13802
+  },
+  {
+    "path": "scratch/debates/jasper_weapon_p2_CONTAMINATED.md",
+    "sha256": "68B84AB6C693319DD841C9C84052F5AAB94222F656DA4960C38D6F466041DCA1",
+    "bytes": 9927
+  },
+  {
+    "path": "scratch/debates/jasper_weapon_p2.log",
+    "sha256": "080F7CD3F050B016A85E7112CA8BD6D55E81C60A142800D396F53240126B7FA2",
+    "bytes": 2057
+  },
+  {
+    "path": "scratch/debates/jasper_weapon.log",
+    "sha256": "35BBA7CF4898A520D1A375F74B96B358F679C71D1E615637D9DCD73B863A8C97",
+    "bytes": 320
+  },
+  {
+    "path": "scratch/debates/jasper_weapon.md",
+    "sha256": "A614B617C9D1DE2746B05C5F32F26DF0EAF0DABDEF1159E18402CDA32C511249",
+    "bytes": 19530
+  },
+  {
+    "path": "scratch/B TEAM - WHITERUN ARRIVAL (working).txt",
+    "sha256": "AE5466EB504833E2696BE128D3F18FCF60B52944FDA3841049B6BEAAFDD0867B",
+    "bytes": 17790
+  },
+  {
+    "path": "scratch/B_TEAM_WHITERUN_RUNSHEET.html",
+    "sha256": "4974C3E10252585B33ABDF85EC50D56488F9B08194766CAD3887D1F59F8E2A6A",
+    "bytes": 167062
+  },
+  {
+    "path": "scratch/build_whiterun_runsheet.py",
+    "sha256": "46DA2DAA7DDF9E2C2EF5833DD2C0BF3D7222FF022995C2707930798DA8F891DC",
+    "bytes": 15904
+  },
+  {
+    "path": "scratch/CHAPTER 31 AUDIT (working).md",
+    "sha256": "84CD6E1BB8FA76B7CE868C28916D89CE2287FECC04D4B985FFBA6EE996A74014",
+    "bytes": 6211
+  },
+  {
+    "path": "scratch/congress_brief_gaelen_scene_implementation.md",
+    "sha256": "12049BBAFCC69031CB1C13D07FBC028E7C184C2DD47107440EA11FD1B01F0CBC",
+    "bytes": 4377
+  },
+  {
+    "path": "scratch/congress_brief_gm_app_html_console.md",
+    "sha256": "E5317FE7CA086F784510476F67BA23C364F26D3E52E9431C9CBE396E8BDB50CC",
+    "bytes": 9504
+  },
+  {
+    "path": "scratch/congress_brief_jasper_vyke.md",
+    "sha256": "5BE0DF15395E93C2CF18E038D376D7A1D931F54E8E977B1EBB39F198AAA20472",
+    "bytes": 7717
+  },
+  {
+    "path": "scratch/congress_brief_orion_stele.md",
+    "sha256": "BD8D77C34853B9B716C2FC318C0669D50F980F274DF72B5FC9D966CA085DC91D",
+    "bytes": 8506
+  },
+  {
+    "path": "scratch/congress_brief_stele_puzzle.md",
+    "sha256": "52A2EF32B116862610481B21A2EEBABF9A8842C16AED5C259ADE770CB501D150",
+    "bytes": 5515
+  },
+  {
+    "path": "scratch/congress_synthesis_gm_app_live_play.md",
+    "sha256": "28B09CF30E0008BC833415936DB31E5F699135F6BCBBBC8AC3ADCBA3A86B343A",
+    "bytes": 11826
+  },
+  {
+    "path": "scratch/giants_console.css",
+    "sha256": "67C1B599BED15001420E54F1E6E7BDCB12715CFABBFE815320BA04C891E7794E",
+    "bytes": 5638
+  },
+  {
+    "path": "scratch/giants_console.js",
+    "sha256": "2754DB17ED1FC28354D7F35291A3CAD0B6E4050C89AB6B70DACA3C927C1BE73B",
+    "bytes": 9416
+  },
+  {
+    "path": "scratch/giants_desktop.png",
+    "sha256": "D46F2F205FC77A81DC5DE4A40A46C4D9FF360F947553B7D1A989399885EC658B",
+    "bytes": 203047
+  },
+  {
+    "path": "scratch/giants_mobile.png",
+    "sha256": "4D1D724A4E16746BE05DCD5A1FE8CF95A0C0587C2191E4C3C9A84A13315E0E3D",
+    "bytes": 46346
+  },
+  {
+    "path": "scratch/jev_stele_question.json",
+    "sha256": "8784978A96A82EABD1BE96841CB1494E4FFD31AD4F159A60CF65475FED2472DA",
+    "bytes": 1344
+  },
+  {
+    "path": "scratch/jev_web_candidates.json",
+    "sha256": "7E9EA5C4388A5EC759AD23853FCE79BAA7AA5F53DF6C14D789B25EBF05DEBDD3",
+    "bytes": 28446
+  },
+  {
+    "path": "scratch/PLAYER GM APP REPAIR (working).md",
+    "sha256": "59C6BB0364566A1CADC81E378307F411BA78AED2360F6B808965961AB636040D",
+    "bytes": 7469
+  },
+  {
+    "path": "scratch/player_stele_context.md",
+    "sha256": "82B08FF31DED2D8CA2FCFA7FA79113FB660FE3474050AF23AE6000D99391D935",
+    "bytes": 3784
+  },
+  {
+    "path": "scratch/SCENE 22-23 PREP (working)",
+    "sha256": "9347FA5B251E9B03B84F52DD98421F008423883A1AA187AC67209364F98E0DC7",
+    "bytes": 1663
+  },
+  {
+    "path": "scratch/SCENE_22_GAELEN_CONFRONTATION_DESIGN.md",
+    "sha256": "7B806A34B04A992567293B12EE63C880FBA980440A983948A84D6528EF7AF0DF",
+    "bytes": 10901
+  },
+  {
+    "path": "scratch/test_giants_console.cjs",
+    "sha256": "D6C360622D4A129D4EDF3C3A0538740DD77D1C13DAAA6593DEE77870D3BADCA0",
+    "bytes": 17201
+  },
+  {
+    "path": "scratch/WHAT_THE_GIANTS_GUARD_DEVELOPMENT.md",
+    "sha256": "DE01A34F546234B58075D530147AAAF4C12712385A1F29F96BEFBB6EDFDA9240",
+    "bytes": 22092
+  },
+  {
+    "path": "scratch/WHAT_THE_GIANTS_GUARD_MODULE.txt",
+    "sha256": "902C917D7340730B87DAE0FFD888A1830B3CDD9AA5D88F1926A06B22277B3069",
+    "bytes": 99103
+  },
+  {
+    "path": "scratch/WHAT_THE_GIANTS_GUARD_READINESS.md",
+    "sha256": "D40A918307DE91C709983F4883E9AB88F2B4D71ED4C202D6C083F369820AE640",
+    "bytes": 10008
+  },
+  {
+    "path": "scratch/WHAT_THE_GIANTS_GUARD_RUNSHEET.html",
+    "sha256": "4974C3E10252585B33ABDF85EC50D56488F9B08194766CAD3887D1F59F8E2A6A",
+    "bytes": 167062
+  },
+  {
+    "path": "scripts/checkpoint-dashboard.ps1",
+    "sha256": "CE03452DEA14CC92D6A8A3FB644D499039E771CE2E375FCC99BB8B804E8E5318",
+    "bytes": 4336
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 1/7- race for the crown",
+    "sha256": "90A28C951FA6DD1EB13DE17A88757662F715D02352BA0EF04E44EC0C7646B3D6",
+    "bytes": 94858
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 1/8- the crowns weight",
+    "sha256": "337DBA1D676AEA7CD930FAD9E44D1F5A2F86D634C91C36040F36E6230C9C6D6F",
+    "bytes": 71950
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 1/gate 1",
+    "sha256": "EBD42A94E041155D7E1E751F20018C1A6321E784219A9DAC5ABA99522B68930C",
+    "bytes": 9107
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/10- the magical metropolis/part 1",
+    "sha256": "2BBE52ADD0C240D55EFBC190F633417F7AD40BF3B470D85A0CBC125A4E17A27B",
+    "bytes": 69616
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/10- the magical metropolis/part 2",
+    "sha256": "C048FF707C04E012F6853C1AEDE35F1C2A7CF0C94FC0F98E8AA1A61A7938A2C1",
+    "bytes": 175389
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/10- the magical metropolis/part 3",
+    "sha256": "F20D01931ED017D713DF7017472DEA2F02CD75FFF9C4643CBB7655BA5ADB9C55",
+    "bytes": 42276
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/11- the city that didnt need you/antoine journals",
+    "sha256": "2B675B70A4EAA50706203809585B4237FAAA071B4EDCAD52B5A52A9E985DC99B",
+    "bytes": 18933
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/11- the city that didnt need you/bjorn scene",
+    "sha256": "C6CA8C09700461FC1FF520C7E067C84B40098E96C97E9E3AA27B5E1CB71ABF48",
+    "bytes": 6168
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/11- the city that didnt need you/COMPANION - parallel beats and new scenes",
+    "sha256": "DBC14C58550AA8C76273AA0C047DE2BBC9259BE87136A5D29DAD6A8D53ADC933",
+    "bytes": 35567
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/11- the city that didnt need you/final-session-quick-notes.txt",
+    "sha256": "27884BAAD6F10E3A0C8F1380309BF5E9EF96B476CA46675EF345128956EF4F55",
+    "bytes": 4883
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/11- the city that didnt need you/forelhost lab battlemap.jpeg",
+    "sha256": "DD8CD003989AB989EDD6AAB91EA5E887FA0B6CF3AE7DAEDF585A99722FCF8EB0",
+    "bytes": 3300901
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/11- the city that didnt need you/forellhost",
+    "sha256": "BEA4868D87B810796D4C8C332578FC79F8637FD1CC5C4935265E01F23FFD3AFD",
+    "bytes": 68040
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/11- the city that didnt need you/hemming blackbriar",
+    "sha256": "3B95F16C3B784C173584B21EA2872F2EBDC595CAE02844DB7688AA178A70599F",
+    "bytes": 14704
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/11- the city that didnt need you/honor hall orphanage",
+    "sha256": "03779A31CAC84532921E957135E1E199318DD0627E6F44E034828C2EEDE78AF6",
+    "bytes": 37236
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/11- the city that didnt need you/LAST RIFTEN SESSION (planning)",
+    "sha256": "599A637285CA0C0FA0D99DC58861DE9A6B6D923F5B11FCF0B5B5F061D2A75E57",
+    "bytes": 11189
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/11- the city that didnt need you/main adventure",
+    "sha256": "5458E323E8510CB415C6E28A49E21A801FBE8B6910A1C0976CB6ACB2C55CC2ED",
+    "bytes": 60241
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/11- the city that didnt need you/maven blackbriar scene",
+    "sha256": "CEFFFED5CD3D6F2FCDF25AA9B1E474182075EB2C743992879D0799D991056D21",
+    "bytes": 17573
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/11- the city that didnt need you/NEXT SESSION - forelhost finale to gate 3.rtf",
+    "sha256": "89B7BA4A015E804FC3FD217AAD2E3978992FC534CE75FEB52FB60A311825370C",
+    "bytes": 110723
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/11- the city that didnt need you/RUNSHEET - riften finale and gate 3 choice",
+    "sha256": "9E5F0AA5B82FE112F01A55622D3159849A0A01C3FA48AD7123D3C6261BB09213",
+    "bytes": 103661
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/11- the city that didnt need you/warrens and ratways",
+    "sha256": "EE059F9A4EE3E910AAE636EDA4D222C82659733C68FA58CE5E1EB420327E7C1A",
+    "bytes": 55974
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/mzinchaleft and riften, needs clean up/v1",
+    "sha256": "283C89561F3C9FE7173871154D78720A33FD9FC7CBCFBC5B8973C04AFD79D240",
+    "bytes": 70389
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/mzinchaleft and riften, needs clean up/v2",
+    "sha256": "E1A77927A9BA4B6E702CE1F7558E7BA3B397122F993C7BF25F6290F1B97E1ACD",
+    "bytes": 34930
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/mzinchaleft and riften, needs clean up/v3",
+    "sha256": "26F26CC9E247AB601B16526FF3B6D34E62A77958646E2A7EDC83F8BEC889E900",
+    "bytes": 53376
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/9- the winter road",
+    "sha256": "4D0B90F7D3DEE9D66181CC53471803B6656C48A36710AE3153DA99201891B83C",
+    "bytes": 65445
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/gate 2",
+    "sha256": "AE60DF358778E381937C41CB11AC737EE120996AFC2CE586EB0E375C2635DB5B",
+    "bytes": 37545
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 2/gate 2 planning",
+    "sha256": "4BD9928AE7B8E8158C87A8F501D0025BA389BB501223D5A6E02C046F2742BBAA",
+    "bytes": 184591
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/DOVAHZUL_ARNGEIR_TRANSCRIPTION.docx",
+    "sha256": "08BCD01D7B1DB1A5C42CED39C9194728C444CC0CFB5289DAEFCF1690DDF9E38C",
+    "bytes": 15640
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/DOVAHZUL_ARNGEIR_TRANSCRIPTION.html",
+    "sha256": "1DD6707C7B26C48E697FDDF06002C76BC2C99CDF449D07EB0DD01D40BC7ACEAC",
+    "bytes": 44569
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/DOVAHZUL_ARNGEIR_TRANSCRIPTION.pdf",
+    "sha256": "C9A886D8C8922B5D220F5E60BCAA19E1DECE8B750F5392DD19B4415F8A78DE75",
+    "bytes": 126436
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/DOVAHZUL_THRESHOLD_HANDOUT.html",
+    "sha256": "B0283399A3DDA93E039581CC276775E55E583D40F0310E3E2C9AED7831642385",
+    "bytes": 24699
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/DOVAHZUL_THRESHOLD_RUBBING.docx",
+    "sha256": "178CABD542B86A221677FE3F3C90EF1D851EF457FF0BFC83F38A96914050FB20",
+    "bytes": 13836
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/DOVAHZUL_THRESHOLD_RUBBING.html",
+    "sha256": "08122412C7443D6445A50933B20C6195743A30D238AF948E56D35EC9980DE094",
+    "bytes": 22225
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/DOVAHZUL_THRESHOLD_RUBBING.pdf",
+    "sha256": "CF9B523CAE47C9D02BC5572B030D02A19CEC31EA5711BF0C6C221F42050FA940",
+    "bytes": 110396
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/dragon_alphabet.ttf",
+    "sha256": "D2EAEAACED47CFE3C03DE3DD0C7166DCE30C7C66705721E841974880F4F436BA",
+    "bytes": 14948
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/FIRE B - THE BLEEDING STAIR (full module).rtf",
+    "sha256": "DF36925CC01CDC844BB95FB610D2DD49A828174FEE6BEF7869881A3D810A1EE7",
+    "bytes": 77743
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/FIRE B - THE ROAD & THE BLEEDING STAIR (redraft).rtf",
+    "sha256": "7AD0D590D07828CB001056A4E785601103595E1A0B9617809A6A729363FC1C9C",
+    "bytes": 251075
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/FIRE_B_module.md",
+    "sha256": "B5457E132B94C3070DD7DCF946947CBAAB5B127CF83E6B93DA80F6A95462491B",
+    "bytes": 223431
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/FIRE_B_SESSION_RUNSHEET.html",
+    "sha256": "6B49914852B54A045290C2BECECAD45BFD20307C3EEA5233B89E8678CA39E7E6",
+    "bytes": 176663
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/GAELEN_CONVERSATION_DIRECTOR.html",
+    "sha256": "1774FF3BB625F42A15065BD059CE51FD4D28D2A2168C88AAC917B918D38A8D5D",
+    "bytes": 33115
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/gate 3",
+    "sha256": "1E67AAFEE7BF3EAAD51522F32D93FB766904B89736A5580630EF3A8CD9130197",
+    "bytes": 20299
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/Ismara's Note One -- Mechanics Companion (player handout).rtf",
+    "sha256": "FCC7A0AC3C894E69771DE32922C00DB488422EEC9E158B0F343310473FA0A295",
+    "bytes": 9388
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/Ismara's Note One (player handout).rtf",
+    "sha256": "C2B40E85C775D5586531EB35ADAA3D1F6FC0440EF892F8810D7181A0D3B5FBA6",
+    "bytes": 5719
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/IVARSTEAD - the bleeding stair (planning)",
+    "sha256": "E66AE14961226BBD7127823E99CA4A29496EE9B13A7E8B7C81757EAB709D28F7",
+    "bytes": 34359
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/JASPER_PLAYER_BRIEF.md",
+    "sha256": "8B7107B8CFB5BCDDF0D66A2D24C455B2930766E6387B117383768822F5B6BF20",
+    "bytes": 9624
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/JASPER_PLAYER_DASHBOARD.html",
+    "sha256": "18B0765B38E47775DD38976E2106F169EFC675E827CEB028C2305EB3E54F6BBE",
+    "bytes": 42190
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/map_22_undercroft.html",
+    "sha256": "CB39511D1FD19D4D60AB064ACB48E74587F664E379C78EE34CC644485BDC8AC5",
+    "bytes": 58475
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/map_22_undercroft.svg",
+    "sha256": "2559039094230AB85F4DA75A5F71BF60BE83E6184E7A07133BA54A89AFD97AAF",
+    "bytes": 53930
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/map_3B_wind_tunnel.svg",
+    "sha256": "4EC394A40FE212E1A3BA822FA0F4394B6F3B4F520A0D7E4E51AB7EE8D8A6EC18",
+    "bytes": 11775
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/PLANNING SCRATCH (working - live ideas)",
+    "sha256": "D18E18A9B85039191556FC11FAA50E91093629F22469971EC5054CFA631FD35A",
+    "bytes": 146856
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/RUNSHEET - the road to Ivarstead (draft)",
+    "sha256": "17C2A35474EDFE8E118F1F5E441EC493CDAF9A8EFA77B64A800AE2C929B20E1D",
+    "bytes": 36003
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/choice gate 3/THE FALL OF RIFTEN (future planning)",
+    "sha256": "E75FC6867611F444ABBB26AAD46F2AF8FEBAD83408FD093AEDD421822FBFC2F5",
+    "bytes": 6306
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/1- the pale ladys tomb",
+    "sha256": "A1F55D8B0B4352DEDD33D0D61D2C74478AC7234B3C773AAD34870ABFC5209ADF",
+    "bytes": 70185
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/2- thornheart grove",
+    "sha256": "2AC6632DFB091A6FC420DB6122CCBC173373ED20B3CD30D079E377CBDA568855",
+    "bytes": 35106
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/3- the honor of the holiest",
+    "sha256": "336EA58966273FFA870C4F1341C7ECB149156DE02D7706CA40ED319DC337D46A",
+    "bytes": 46561
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/4- blood on the pine",
+    "sha256": "739C1063254D251CD2E4E49991AC2B7FB4BE5BCFD54104F72C92901B8023EFDF",
+    "bytes": 73134
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/5- echoes of a fallen king",
+    "sha256": "5641A3749EE1D1692CA026ED91588AD8002BA39FE2D53021A6A48EC17BF803B2",
+    "bytes": 91243
+  },
+  {
+    "path": "Toryggs legacy/Adventure modules/6- the wardens wake",
+    "sha256": "64B9DBFC72B688245128710BD2866576CE7B3156BCB2E07F9E4E0074F1DDB21D",
+    "bytes": 81156
+  },
+  {
+    "path": "Toryggs legacy/art prompts/PROMPT LIBRARY.md",
+    "sha256": "85FF85F1FDDE3E80FFD64432977C412F91ED02A7D58A48C015ACF0A4BFED6FA3",
+    "bytes": 3045
+  },
+  {
+    "path": "Toryggs legacy/battlemaps/forelhost-laboratory.svg",
+    "sha256": "3D3F54FFE73B2C220E9F99305BABAABE3ABBB6C88B8D057048273EE8B1CC1AE2",
+    "bytes": 9508
+  },
+  {
+    "path": "Toryggs legacy/battlemaps/honorhall-orphanage.svg",
+    "sha256": "BA971969F719C1D5A05430523F6037CFA08BDE2F48700BA62C8665A90310DC8A",
+    "bytes": 12061
+  },
+  {
+    "path": "Toryggs legacy/factions/bards college",
+    "sha256": "D6BC64C51DE490BBA6F490D3E5E1B3F44D1A96A8F4E85C0E389E7F59465E78E4",
+    "bytes": 4971
+  },
+  {
+    "path": "Toryggs legacy/factions/dragon cult",
+    "sha256": "E079F6D01E2503E6EF9C3BBDC8C2AFFFCBE42FBEE79B1017A8C788C78EE5DDC4",
+    "bytes": 17457
+  },
+  {
+    "path": "Toryggs legacy/factions/new mythic dawn",
+    "sha256": "81EAFB5A45401BA4AFEA0F49E17D3B2B10E9490D71A1CB60850211D75446FB4F",
+    "bytes": 38778
+  },
+  {
+    "path": "Toryggs legacy/factions/thalmor",
+    "sha256": "BDEE1839A08B26761A7B82ABF021048678687B8F1A9BE11F2B9CEC40F53F8270",
+    "bytes": 45549
+  },
+  {
+    "path": "Toryggs legacy/factions/the black-briars",
+    "sha256": "209E5E85A5FD366BA432CE3E225EF53CCE9BA9D1705550AF28676968C30896F2",
+    "bytes": 17712
+  },
+  {
+    "path": "Toryggs legacy/factions/the blades",
+    "sha256": "7C91DBB4C577C1C4EAC3E93C0304C78283375D322F2C68C1EB86F789DCBA5B82",
+    "bytes": 106859
+  },
+  {
+    "path": "Toryggs legacy/factions/valerius and the pale court",
+    "sha256": "A74A4A16E66D0784BD1D9EA6D78D48EE681DB6F8C50FFAA60E7FA11ACE53DE64",
+    "bytes": 10085
+  },
+  {
+    "path": "Toryggs legacy/Npcs/Bjorn",
+    "sha256": "278CF4F13122F1D67290A135916529CC5F6BE9F9CABF4BB4797CCBA5D03E906A",
+    "bytes": 30573
+  },
+  {
+    "path": "Toryggs legacy/Npcs/BJORN_COMBAT_SHEET.html",
+    "sha256": "F1663D04367D8A96BDA2715AC3E41C1A2AEBF3FD85DC22FD511FF97341C5430B",
+    "bytes": 18785
+  },
+  {
+    "path": "Toryggs legacy/Npcs/Caelan the fox",
+    "sha256": "7C8A654C58146BA59CFE4BD6633CD888C5CF4D2A196887D1A520DAFF96736084",
+    "bytes": 14459
+  },
+  {
+    "path": "Toryggs legacy/Npcs/Danica",
+    "sha256": "52B7892715E0C08DEA13A73290289D49B32C0C0321E5A4F4A5648F960C745FB4",
+    "bytes": 7183
+  },
+  {
+    "path": "Toryggs legacy/Npcs/Dirge",
+    "sha256": "0011B1E156569FDDD40777FEC0BBE0D5DB3FFBF1875327682C16B1BD817A8799",
+    "bytes": 5680
+  },
+  {
+    "path": "Toryggs legacy/Npcs/dragon cult lieutenants",
+    "sha256": "7FE92E517CF17B9D8D20B14A9F4EB2DE84FD197CB3D81E9E9A39CC71DAF5EBAB",
+    "bytes": 38267
+  },
+  {
+    "path": "Toryggs legacy/Npcs/Elisif",
+    "sha256": "831D84428B450F7A0887DFBCBB9FEBAF5DF79905D4E1D739D0AD7C2DA83EA1B8",
+    "bytes": 8007
+  },
+  {
+    "path": "Toryggs legacy/Npcs/galmar stonefist",
+    "sha256": "6A80324A478418FA796A524A06B2F6EAC782475F7B99F2DBE19D6DE64CD04C11",
+    "bytes": 4183
+  },
+  {
+    "path": "Toryggs legacy/Npcs/Gear",
+    "sha256": "A9BD663240731F5398DF7D7A980DE87E9AA89EA965DB81591DCEE1FB0A76C903",
+    "bytes": 90758
+  },
+  {
+    "path": "Toryggs legacy/Npcs/Hirt",
+    "sha256": "9739AF05655539FD565F923A84B68693078AA66FC0C1F38680B5FB5E1968469F",
+    "bytes": 8890
+  },
+  {
+    "path": "Toryggs legacy/Npcs/Ismara",
+    "sha256": "55DB8562188F4496BCA8A109A5256A8288CC5992F9DE1FDD97791C3C36B138CF",
+    "bytes": 18040
+  },
+  {
+    "path": "Toryggs legacy/Npcs/Krusp Fanck- legendary hero",
+    "sha256": "4881EB97F1FB5FA514D181E5501240A3C83B3B7C692E1AEC7975BB4B9E862FD0",
+    "bytes": 21845
+  },
+  {
+    "path": "Toryggs legacy/Npcs/Mila",
+    "sha256": "4F2F9FA8694A9917166B8206AED567C8968C75ECABAD443459E5B7E9B3B912B4",
+    "bytes": 8628
+  },
+  {
+    "path": "Toryggs legacy/Npcs/new mythic dawn leader",
+    "sha256": "013DD6005DE2A8A0A4D3266FA8980B5B2A7C7F4DD831937A82EAE4D4C8B89415",
+    "bytes": 26358
+  },
+  {
+    "path": "Toryggs legacy/Npcs/Nora the haunted",
+    "sha256": "229222B2523494202357EC5B758001FA137BDCAD38A8A069E64E3C9FA2A80F22",
+    "bytes": 32824
+  },
+  {
+    "path": "Toryggs legacy/Npcs/the black mare",
+    "sha256": "F227003676023F1D58DB65696B8F8A3FBB1B82F5B53A32B4E877D7696E198577",
+    "bytes": 3946
+  },
+  {
+    "path": "Toryggs legacy/Npcs/Valerius",
+    "sha256": "83BB00179BAEF9B9B9AA7D558C22C56C2DC3141BBEC37E22630DC03D8836E5EF",
+    "bytes": 17731
+  },
+  {
+    "path": "Toryggs legacy/Npcs/Varon",
+    "sha256": "60EBDD155B8BAE6EA8353B7F5AD2DC925E967A492D6B7CC98F7FA2B6B40E858C",
+    "bytes": 40714
+  },
+  {
+    "path": "Toryggs legacy/Npcs/ylva the cleaver",
+    "sha256": "6A25E5ADD0D0F7252891C5EEF5B7927683C23B3057C35DD53728654E3A78EDE8",
+    "bytes": 32671
+  },
+  {
+    "path": "Toryggs legacy/Players/alfonso",
+    "sha256": "DC0292253D04A6CD072C8550F58D439B6BF4D85EC3E8034CE4334CB6BAA8C56D",
+    "bytes": 38073
+  },
+  {
+    "path": "Toryggs legacy/Players/alfonso 2",
+    "sha256": "587C1ADD4B8E08468B951EE8BBAAF154C083EE46A84A77F296512A76A22065A4",
+    "bytes": 30021
+  },
+  {
+    "path": "Toryggs legacy/Players/ALFONSO_OBSIDIAN_SKELETON_SHEET.html",
+    "sha256": "FB3E18092DD47780B9BFC634C10035889FE8490AFDFF2F3D9D09C8AD74070461",
+    "bytes": 27366
+  },
+  {
+    "path": "Toryggs legacy/Players/Davinia",
+    "sha256": "4502DBE980AADD582E88ADC25F4EFC36B8A99E8C2509ACAEFF077C3CB94F8BD5",
+    "bytes": 25290
+  },
+  {
+    "path": "Toryggs legacy/Players/kyboh-hjolmar",
+    "sha256": "AF944421D36BD509F2B0ED026A09FD23EAAB455E7E25577E0E6C9DDB12E4BB1D",
+    "bytes": 20338
+  },
+  {
+    "path": "Toryggs legacy/Players/orion",
+    "sha256": "AAB854EF40880ACA788CB5D7E78CF689E652F72A43CE245C5055FD27A4605F70",
+    "bytes": 11935
+  },
+  {
+    "path": "Toryggs legacy/Players/orion 2",
+    "sha256": "BA147478F41609252419F8EF8277AC6A1AA8BEEBD34E8CBF1BB8F9E0802EF139",
+    "bytes": 23995
+  },
+  {
+    "path": "Toryggs legacy/Players/saijah",
+    "sha256": "824963E669DDF6EEF02A0F513E30B5D4B8357F5D1E55423813A03FD7D6598C98",
+    "bytes": 17523
+  },
+  {
+    "path": "Toryggs legacy/Players/saijah 2",
+    "sha256": "F196CCEFE79941B65CEC996361F7F1F947A77731A56E4D3B94704908CBFD31C8",
+    "bytes": 21153
+  },
+  {
+    "path": "Toryggs legacy/Session clocks/Civil war clock",
+    "sha256": "ABC95442208C761F7E587B1B6009FB57FF1E5D33705631A96E22F0AC29CB5CF0",
+    "bytes": 24728
+  },
+  {
+    "path": "Toryggs legacy/Session clocks/current session track",
+    "sha256": "BD5478F79E6CF6D24769E4FF79F173347EAD5A57B6740FE0516B43ABE2E9AC92",
+    "bytes": 174
+  },
+  {
+    "path": "Toryggs legacy/Session clocks/Dragon Cult clock",
+    "sha256": "82AFA1B90F676E6F00983EE7C809BFCBC74F28132E84F0BB54CD5B8D67AB5D9B",
+    "bytes": 16733
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 1.txt",
+    "sha256": "CEC9F06925868C598D0D5021BA2A0AB8F0A0FE000944F5C26A369EB956C466B8",
+    "bytes": 36018
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 10.txt",
+    "sha256": "56BC74FF19E3FF67B8D3CC31F0C254569875AF7E028006F4064A8A43326024ED",
+    "bytes": 32267
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 11.txt",
+    "sha256": "908FFAA3760067C4F7B555432F93B1F222E0500ACDEFAEB504EF930EBD7C46FC",
+    "bytes": 27797
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 12.txt",
+    "sha256": "908F3B72AC1CD51C822A026627717765DF389EA6FCF6B229EA436E66C1295032",
+    "bytes": 61679
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 13.txt",
+    "sha256": "E1C10CB2A083F94AB1B8F805F03607E10BAF03E5D488B1DE0319DB2FAE0E9348",
+    "bytes": 37097
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 14.txt",
+    "sha256": "39B1BE2C683DEDD3E195CA29E953A3429CAB9C69C0FD3F4A56D6A6C6DD5A6AB9",
+    "bytes": 31987
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 15.txt",
+    "sha256": "ACA23D74904AE69458F87988CA71639B650CA9F22DEA8185452A7E46ED207A81",
+    "bytes": 49934
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 16.txt",
+    "sha256": "1E22072DE33584896201D3D37A7FC078D4F0F0EC80FF19154982A5657DAEC207",
+    "bytes": 30686
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 17.txt",
+    "sha256": "BCEB0547BFAD0BF83208285CFBB26FB1B38ADB24CB828C5891AB6424136F73C9",
+    "bytes": 55474
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 18.txt",
+    "sha256": "B66C7AFF3C3ECE1F404498CE371C0D13FC5BCF4154031F6DEC85013177EDCBB3",
+    "bytes": 56312
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 19.txt",
+    "sha256": "89DCF58DE8B80E7FC6DC550B95A6DD2824CEBC48F8F4F7ECA81E1A984A77DC06",
+    "bytes": 38266
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 2.txt",
+    "sha256": "E1B6B0DE4873990AF5A5CB5DFB23D7A28FE94EBE1F9F9EC9C7B49543F2D91640",
+    "bytes": 6987
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 20.txt",
+    "sha256": "E037C2FC10E6847AB67949B91586F161EAED1A28EDBE501377137FE3EB6D62C7",
+    "bytes": 71500
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 21.txt",
+    "sha256": "58AC67D5463FB4F78A3F9BA79EF1F022591373C0255595C768D7985AD6D991B3",
+    "bytes": 27975
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 22.txt",
+    "sha256": "1E9BD4408B326245B0F22A83283C4D50220E6E57A4F564D8A00F795085396293",
+    "bytes": 41942
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 23.txt",
+    "sha256": "15B34F5D886942E4A10C63E6BA736C954598B631C8A9FA42AF31052C22916545",
+    "bytes": 59293
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 24.txt",
+    "sha256": "37A81A10F91A9CF8D7F677DD38978DE62822F28963FE51D7703B5D963248756F",
+    "bytes": 58654
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 25.txt",
+    "sha256": "81E086963D85725A89B4AF6C19C01BB9FA9257A33B854AA28B21ED9E856D52D6",
+    "bytes": 32631
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 26.txt",
+    "sha256": "0C0FAB1FE6748727E0F48E305AC0793E8350FB3D607CAFC2290F6208A46B8585",
+    "bytes": 17926
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 27.txt",
+    "sha256": "8704B350F22A49924A31947D32ECE0B67C6C2C9AA33AABB89C7802357273BE3F",
+    "bytes": 21851
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 28.txt",
+    "sha256": "6157F5D5398F26FD71AEE7C66A9AAC940FB7CFF522B360260C26E805B3ED417B",
+    "bytes": 10405
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 29.txt",
+    "sha256": "50896B8DD149882914A93C27252CE50F2D9CD283F3B73D980708E504F3DF1504",
+    "bytes": 20929
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 3.txt",
+    "sha256": "061B93F887294565A19F236221CD13D2ED66863162DE8FFBB70A7DA91B8233F1",
+    "bytes": 16445
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 30.txt",
+    "sha256": "4707B7DB3DEE0723818DCBF5E380CC712F1B93255022F687BA5F63AE3F42DFF6",
+    "bytes": 43579
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 31.txt",
+    "sha256": "62AC027C4461F75C549D9D7B2BB3960F3B04774CB0C2A06ECE06A18F25964B3C",
+    "bytes": 26523
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 4.txt",
+    "sha256": "5202A84BFFDF69E6470EC23C9117CA83F6E47A4D77A92EFA886769CA14E30B4E",
+    "bytes": 20475
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 5.txt",
+    "sha256": "C085016CB590DE536F0152F24B410624F2536787C1D55EB52EADECF355A7ABFF",
+    "bytes": 21543
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 6.txt",
+    "sha256": "C2012A3245DC757D9A25B4C447300001237C5423F7C78B767F0C25BA1EA9683B",
+    "bytes": 37447
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 7.txt",
+    "sha256": "632E05D826AD06A57BCFF9C80E660CB4A804D4A27CF3FE31FA186C4CED2E57B7",
+    "bytes": 36232
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 8.txt",
+    "sha256": "1D1C6DBD52CD33680BC89ECCD5EAEC7672C6834BC0147FC2426E57E584B0BD06",
+    "bytes": 27196
+  },
+  {
+    "path": "Toryggs legacy/The Narrative/chapter 9.txt",
+    "sha256": "37FEC8CFD17B9DC74C45851B775EFB3EF15B1AB456BF1B997E90E4C7FEAF879F",
+    "bytes": 53373
+  },
+  {
+    "path": "Toryggs legacy/toryggs legacy campaign detail/overview",
+    "sha256": "0E6CF3F572B2C8A5C625AB9AF7C521A8E7F89F119D94B8DF659675A9E5533440",
+    "bytes": 50468
+  },
+  {
+    "path": "Toryggs legacy/toryggs legacy campaign detail/plan update",
+    "sha256": "2C1BFCB1F5078E33155F8F5EF2106E5C7372AA06720865D6B393C115C5EBAD24",
+    "bytes": 72450
+  },
+  {
+    "path": "Toryggs legacy/toryggs legacy campaign detail/regularly updated",
+    "sha256": "4A234B133089BA6B4E7D4279F214CCDE8DBBE47623833398893EBDA23A122178",
+    "bytes": 23274
+  },
+  {
+    "path": "Toryggs legacy/world state tracking/post korvanjund",
+    "sha256": "3089932365E039BC91A0DBC4A0A63373CA33BB5FA83E25266FCA4EB70B885AF1",
+    "bytes": 9575
+  },
+  {
+    "path": "Toryggs legacy/world state tracking/post kynsegrove",
+    "sha256": "27AC2E499735621E08A72B7F76743B38C9C12906BA71C1F5BC83EFB5CBEB21E3",
+    "bytes": 12559
+  },
+  {
+    "path": "Toryggs legacy/world state tracking/post riften",
+    "sha256": "6BF30ED22BE2E4A94B1404A9306371CFCDE25D80C122BFECC96016118C1A9D68",
+    "bytes": 8670
+  },
+  {
+    "path": "Toryggs legacy/world state tracking/present reality- update constantly",
+    "sha256": "CBF73E4B7D9F4ACF8BDFAF4FDFCBC0B2759D27442B18C34EEE09E79992AE7991",
+    "bytes": 26944
+  },
+  {
+    "path": "Toryggs legacy/world state tracking/regional map tracker",
+    "sha256": "1F1D05C216D405819B529F15F501F0CB8CDA8B2EE5EF575B0AD0E3307B83B4BF",
+    "bytes": 12476
+  },
+  {
+    "path": "Toryggs legacy/world state tracking/skyrim world map.svg",
+    "sha256": "535F325DFBD14BC333143443A3AED65036831E118DEC2341FD4D1850E35C33CA",
+    "bytes": 11443
+  },
+  {
+    "path": "Toryggs legacy/AI_README",
+    "sha256": "00F1518FB8EB8B2AF0B26CDEA3470384CACA5906F33092685A977D4BC8A5F24F",
+    "bytes": 35043
+  },
+  {
+    "path": "Toryggs legacy/Daedric path",
+    "sha256": "541234AF67714253BD219F1F48A0541CC4503088552DA0327404EFCFC25E173E",
+    "bytes": 11371
+  },
+  {
+    "path": "Toryggs legacy/DIALOGUE EVALUATION GUIDE",
+    "sha256": "DA5A317CE035C0A799606BBDCDC232560804A2AEDB2A6076B9E29DA5DD319C8A",
+    "bytes": 20786
+  },
+  {
+    "path": "Toryggs legacy/GM MASTER - Sovereign Gifts (spoilers - do not send).txt",
+    "sha256": "38A15EA46B4DF32E6387C061A0B2F7856F5641902CBE10794DECC4CF4EDA87A8",
+    "bytes": 10488
+  },
+  {
+    "path": "Toryggs legacy/HTML_CONSOLE_DESIGN_SYSTEM.md",
+    "sha256": "C953DE7B47F5BD52699F35D63765E996DD2F2CB5934C7113873711AD6D623927",
+    "bytes": 13391
+  },
+  {
+    "path": "Toryggs legacy/legendary difficulty",
+    "sha256": "AB136356DADA341212CEBCE4161BD0421DC37DFB8176E9091D302618D79C0A1F",
+    "bytes": 10165
+  },
+  {
+    "path": "Toryggs legacy/PLAYER HANDOUT - Sovereign Gifts.txt",
+    "sha256": "9E6DC97D88245D5462A15028E1F949DE7A3CF0C45E1D7AD1F34A92EF669A651A",
+    "bytes": 7439
+  },
+  {
+    "path": "Toryggs legacy/SESSION FORMAT SAMPLE.rtf",
+    "sha256": "D9BF02AFD8EB82ECB579C61312951ABADA6DE40622274D0B38CB5DAD1A928CF6",
+    "bytes": 3524
+  },
+  {
+    "path": "Toryggs legacy/SESSION SHEET FORMAT",
+    "sha256": "E87A66A9B5DC88D7FBB6ACC3CFFC797DFC22B4FEEC50C4557CEC4A735D67C8AD",
+    "bytes": 17557
+  },
+  {
+    "path": "Toryggs legacy/somatic swapping",
+    "sha256": "FF63E3805E27CFEBD16479056ADA9CFB1B22D21DBA876B351C8B66D33C2C1B80",
+    "bytes": 26579
+  },
+  {
+    "path": "Toryggs legacy/The Forelhost Codex — Ismara's Extract (player alchemy primer)",
+    "sha256": "0C179E930731F55AF047DCFC0592D3969D731347F8E80A474D6A9E965CE6D6FE",
+    "bytes": 12850
+  },
+  {
+    "path": "Toryggs legacy/The Hound and the Wolf",
+    "sha256": "2F9AF313D69E776DDE7C1B91C058AC3C8BD10D705A3F7B805C213075C78AA359",
+    "bytes": 14831
+  },
+  {
+    "path": "Toryggs legacy/The Jagged Crown of Namira",
+    "sha256": "FB7DDF436262D25AF970B7E1364A0DB940599BBBD9B4043D0F56CE944BF9FEF8",
+    "bytes": 8469
+  },
+  {
+    "path": "Toryggs legacy/The Liar and the Lock",
+    "sha256": "7299F9FD663F7461434F1066A90CD8F4BD0118E3C6417E3E94F9557414C18060",
+    "bytes": 12494
+  },
+  {
+    "path": "Toryggs legacy/The Rusting Phylactery",
+    "sha256": "7D09C9E8C75B6FD77AD8C925B48AFABEBD6D29DBD69916C7DE974412494C9679",
+    "bytes": 13643
+  },
+  {
+    "path": "Toryggs legacy/The Sentient Sword",
+    "sha256": "6007EEBA3F78E4664BE7D3121E91F100E3A0FBE2D4F9398E547D12236331A360",
+    "bytes": 33985
+  },
+  {
+    "path": "Toryggs legacy/The Winter Ledger",
+    "sha256": "068C2B45183248F44D8CB87E4217866DCB4BC4169F590211D42E69332EFB2158",
+    "bytes": 17938
+  },
+  {
+    "path": "Toryggs legacy/vampire tracking",
+    "sha256": "3F91582A88E0D302CE7D6890AA29AD09819A1699703091CF5F433854475D676A",
+    "bytes": 1061
+  },
+  {
+    "path": "Toryggs legacy/WRITING GUIDE",
+    "sha256": "0E918ABE67CBB7BAADB7FF207F8C610381926CD49BED4DFA34AF83598229474C",
+    "bytes": 42441
+  },
+  {
+    "path": "web/annotations.json",
+    "sha256": "FE2B2BB3539AB2623A86A0B4C7842DB0D6EAF789B74073B3BF843EFBD3834BA4",
+    "bytes": 65741
+  },
+  {
+    "path": "web/app-integration-plan.txt",
+    "sha256": "C1765514D8E17982DE5524FD269627A08E0D664A95600BC7A728BD6B1324989B",
+    "bytes": 12835
+  },
+  {
+    "path": "web/esbern_map.html",
+    "sha256": "AC6D6B10EFA5751793165306F1BC4A75782318D2940F4C75897E49AED6846750",
+    "bytes": 70720
+  },
+  {
+    "path": "web/registry.json",
+    "sha256": "90B61EBD397532E384B302C8CF00D1AD4559A704670024E442D920BF0478B65F",
+    "bytes": 49264
+  },
+  {
+    "path": "web/skyrimmap.jpg",
+    "sha256": "378F2C48EC3ACC02CD14C9CA79E1BB605FE4CBE19B1C5BFCA00A4024AB82C62A",
+    "bytes": 1236775
+  },
+  {
+    "path": "web/viewer_template.html",
+    "sha256": "2EA8BB6AF81AA3CB5D8380E597C2EFE47702E60B43E5AE1BCEBC85C672E5FEFA",
+    "bytes": 17908
+  },
+  {
+    "path": "web/web.html",
+    "sha256": "FF86637D65A54B82E3CE51A89750DC3B14C5A28A16035DB5F74A72E76A9730A4",
+    "bytes": 374389
+  },
+  {
+    "path": "web/web.json",
+    "sha256": "01D71A4BCCE9E6BB267BC0BD4A72F89A5E2E469F2CB12B8F3E105C25054D364D",
+    "bytes": 413615
+  },
+  {
+    "path": "_build_alteration.py",
+    "sha256": "BF0F77DF47C38F2FC44106DC10028283E92DE787A7A7169C51A066C6ADAC379E",
+    "bytes": 25118
+  },
+  {
+    "path": "_build_atronachs.py",
+    "sha256": "FA9938D0A0DF5B5B17425F26BE93F2A3B475B078A1240E4B5F67ED12275D5348",
+    "bytes": 25231
+  },
+  {
+    "path": "_build_codex.py",
+    "sha256": "BD51597DC721AE43BABF0B61B38EEB5D573940DFFF5F1C1AE76DEB0BC02A02A1",
+    "bytes": 29259
+  },
+  {
+    "path": "_build_conjuration.py",
+    "sha256": "6FCCEAFCEE21DBD6C936E1B49E40F37478201122B09407EDF00E76C0DFBE99DC",
+    "bytes": 24097
+  },
+  {
+    "path": "_build_dagon.py",
+    "sha256": "6B9151F8902BFD015B42E54B2068680B58CFFB2E965124A133F209A1CF64D5AE",
+    "bytes": 20009
+  },
+  {
+    "path": "_build_destruction.py",
+    "sha256": "20FC07BF3EB9CB35E51B86487A755C781CB84D6675AAC1C7849898AD3BD2E0BC",
+    "bytes": 24222
+  },
+  {
+    "path": "_build_dragonbreak.py",
+    "sha256": "423283D6D695772D11BDEAEA1698700CE6AF72B671BAE460C9B76A87131D5F8D",
+    "bytes": 18606
+  },
+  {
+    "path": "_build_elisif.py",
+    "sha256": "B85823F98DC87001386785808FBFE89DF120E42CBCB0BC309083AB42A226B4C5",
+    "bytes": 20007
+  },
+  {
+    "path": "_build_giants_rtf.py",
+    "sha256": "38DFA10937E4EABCD7AF6B42DBFEFD9C9A2CB20ADB1203289D03B09C9EAF48A0",
+    "bytes": 20294
+  },
+  {
+    "path": "_build_greybeards.py",
+    "sha256": "19E2427F9A93BC8F8B073583172F11F0F7DB2E9F2DC6FCF8B44F0D7B21BFB2F3",
+    "bytes": 25829
+  },
+  {
+    "path": "_build_hermaeusmora.py",
+    "sha256": "11C381AEAF1D3AE48FF23B78DB9A39358BBFF15EBE45BDA604A0C2C4891DF7F2",
+    "bytes": 32967
+  },
+  {
+    "path": "_build_ivarstead_rtf.py",
+    "sha256": "24BC4115F5B677BC72F8354F9E5B218968BEC836BCC4515B023DBA4795AC89B3",
+    "bytes": 58616
+  },
+  {
+    "path": "_build_mythicdawn.py",
+    "sha256": "26144D73E765342B4986D327A18A5CEC2D0BAECCE3454BB1868D2CDC37C5DE26",
+    "bytes": 30464
+  },
+  {
+    "path": "_build_session_rtf.py",
+    "sha256": "1686D01C68C1AFBB9D42A4B004453FCAA365C18D0A86B220D9891E7CE396D12D",
+    "bytes": 66765
+  },
+  {
+    "path": "_build_umbra.py",
+    "sha256": "EE8D9D8405ED4E6930FC7BF77654AEC1211E527017E1B849935FFE260CFDBC57",
+    "bytes": 24724
+  },
+  {
+    "path": "_build_web.py",
+    "sha256": "5CC7CFCC1995FF8D93434E9A562C7A2B69039F04A327F8234F2FEAF8CA00A036",
+    "bytes": 8471
+  },
+  {
+    "path": ".gitignore",
+    "sha256": "EDFEB98D4ABD4439F2A22850CDCE08268343A0BFDA5AADE2D7958E34EB47729A",
+    "bytes": 214
+  },
+  {
+    "path": "AGENTS.md",
+    "sha256": "6E256A8DB79C2E917386BC292CF7EB0B3533BFEE17B621C163A2A644846ECEA4",
+    "bytes": 20709
+  },
+  {
+    "path": "AI_REASONING_PATTERNS.md",
+    "sha256": "84CAD32A47CD3901D8158489C946D0FDE59EF25A68F0D90D999860BAAAB8C775",
+    "bytes": 42271
+  },
+  {
+    "path": "campaign advice",
+    "sha256": "38C916C1C92294E20D5B6229717194483972725192C0534AD172DE61A733AD85",
+    "bytes": 11751
+  },
+  {
+    "path": "campaign_status_update.md",
+    "sha256": "3FCDDBCEA0612B85B688380F1579E6FD09CE01766F939F3DDD3B2A8E50068706",
+    "bytes": 20639
+  },
+  {
+    "path": "CLAUDE.md",
+    "sha256": "CCF80135A54BB81C78424612C2B76C22B16DDDF72BB674A5A6A6E1751332DC1B",
+    "bytes": 24315
+  },
+  {
+    "path": "dragon_alphabet.ttf",
+    "sha256": "D2EAEAACED47CFE3C03DE3DD0C7166DCE30C7C66705721E841974880F4F436BA",
+    "bytes": 14948
+  },
+  {
+    "path": "extracted_full_redraft.txt",
+    "sha256": "5358F580F510A8AF336D6A78E4AA76AB6F8C768C4456AD7E1090D2A27E762A16",
+    "bytes": 220699
+  },
+  {
+    "path": "font_base64.txt",
+    "sha256": "FE1BBBC9910B449CB764ABDAA2D0D38C2D13EE5F9C17B17FF3B334591A62F59B",
+    "bytes": 19934
+  },
+  {
+    "path": "Gear, Consumables, and the forge",
+    "sha256": "A3440068D19F8B1B5D41402BABBAC23328F947C24BE25D6DA3DE9298331C9FBD",
+    "bytes": 39913
+  },
+  {
+    "path": "live_advisor.py",
+    "sha256": "4C03ADD308CF0C857F8DF1AE69EA6FF3EC3A830D4EBC78C278928BFE6B34FE2D",
+    "bytes": 12789
+  },
+  {
+    "path": "live_parakeet_bridge.py",
+    "sha256": "349AF2E80169A702DD0D278BE35AEA5386FCCB79BCA3B71C51F7BAB8636C7908",
+    "bytes": 4866
+  },
+  {
+    "path": "Location Reference",
+    "sha256": "F954B9783DDB64447343F0E35B56384EF34CD0CA21B1361A11CDCF9E97A9AD7F",
+    "bytes": 13687
+  },
+  {
+    "path": "old Bjorn",
+    "sha256": "FD18E2A742FA0461F9209B187B90BA204987E8A078794A7B9135AD4F2C31612B",
+    "bytes": 10556
+  },
+  {
+    "path": "players guide",
+    "sha256": "A49D7DA6CC65421E1011BB70C71B2AD2DCDC2EAC2E7E6BB2412CF4C892F0AB9C",
+    "bytes": 63343
+  },
+  {
+    "path": "README",
+    "sha256": "3061BA42BA8122AE299CE59FD9C3EFDEFB470B1193C771C01327542405BA9F43",
+    "bytes": 34496
+  },
+  {
+    "path": "redraft_final_report.txt",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    "bytes": 0
+  },
+  {
+    "path": "scratch_extracted_redraft.txt",
+    "sha256": "F3D7A241C9FCAC28846F7D98980C0CC9C77D928D580C076013F0D9FA7CA7DE36",
+    "bytes": 219660
+  },
+  {
+    "path": "setup_web_hook.py",
+    "sha256": "12E0E73FD470898A200239AAB2E2FFBB7A6C7A930B27500CAF2115BDFA4CE092",
+    "bytes": 902
+  },
+  {
+    "path": "Spell list",
+    "sha256": "8A13980C0D73A9240C1AA80799B56B4062EE107BE26A24E70FDBF343FBDA5197",
+    "bytes": 24139
+  },
+  {
+    "path": "start_live_advisor.bat",
+    "sha256": "98164C422B28A92858E6B8CD3F03B0B1F58EA1432E05622C548C56666778E357",
+    "bytes": 248
+  },
+  {
+    "path": "start_parakeet_live.bat",
+    "sha256": "D27E4C05C4D19C7508ECDB1FB128F8647A08AA5B8D1B69E2598A0B08B692A881",
+    "bytes": 260
+  }
+]
