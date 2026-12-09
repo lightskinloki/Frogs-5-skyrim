@@ -29,13 +29,13 @@ const makeScene = (key: string, title: string, subtitle: string, blocks: any[], 
   type: kind === 'combat' ? 'combat' : kind === 'conversation' ? 'social' : 'set-piece',
   blocks, enemies: [], exits: [], tags: ['Fire B', '9 December', 'final three rounds'], schemaVersion: 2
 });
-const moduleId = 'bleeding-return:finale-2026-12-09';
+const moduleId = 'bleeding-return:finale-2026-12-09:two-outcomes';
 const combatSource = oldScene('bleeding-return:combat');
 const oldCombat = combatSource.blocks.find((x: any) => x.kind === 'combat').combat;
 const ref = (title: string) => structuredClone(combatSource.blocks.find((x: any) => x.kind === 'card' && x.title === title));
 
 const m: any = {
-  id: moduleId, name: 'The Bleeding Stair — TONIGHT · 9 December · Three Rounds',
+  id: moduleId, name: 'The Bleeding Stair — TONIGHT · 9 December · Both Outcomes',
   badge: '9 DECEMBER · FINAL THREE ROUNDS', navTitle: 'ADDRESS → PICKUP → THREE ROUNDS → OUTCOME → CARE → ROAD',
   description: 'Post-November-30 continuation: Ismara next; shared array 175 remaining (GM recollection); Varon already cured, Nora contact already closed. Three full initiative cycles remain. New edition; prior saves untouched.',
   sourcePath: resolve(dir, 'The Bleeding Stair - Final Three Rounds.module.json'), schemaVersion: 2, tierTables: [], scenes: []
@@ -159,7 +159,7 @@ m.scenes.push(makeScene('needles', '04 — Needle Swarm: give players these rule
 const weather = ref('Tempo at this point of use');
 weather.items = weather.items.filter((x: string) => !x.startsWith('The alarm changes'));
 weather.items = weather.items.map((x: string) => x.replace(/Hidden alarm approximately 6 minutes\./, '').replace(/Alarm approximately 10 minutes\./, '').replace(/Alarm approximately 15 minutes\./, ''));
-weather.items.push('Tonight’s completion is the three-cycle clock, not a real-time alarm. Keep the saved weather zone through this final sequence; do not turn real table debate into extra aging or ritual progress. Shutdown ends this array’s weather. Completion ends this encounter’s weather-action rolls and applies the explicit story consequences on the completion page.');
+weather.items.push('Tonight’s completion is the three-cycle clock, not a real-time alarm. Keep the saved weather zone through this final sequence; do not turn real table debate into extra aging or ritual progress. Shutdown ends this array’s weather. On completion, time remains broken; if combat continues, retain the current weather rules. Once initiative ends, use the continuing temporal effects as fiction until further mechanics are established.');
 const keepers = ref('Dawn keepers — complete attacks and interception');
 keepers.items[0] = actorCards[1].items[0];
 keepers.items[1] = actorCards[1].items[1];
@@ -208,15 +208,16 @@ m.scenes.push(makeScene('shutdown', '07A — Shared zero: the working stops', 'I
 m.scenes.push(makeScene('completion', '07B — Third pulse: the ritual completes', 'Run only at the third full-cycle boundary with shared HP above zero.', [
   read('The sap reaches the tops of the three keystones. The shards ring together, one note, held.',
     'The red light in the floor goes white. The root splits along every black crack at once. Dust rises from the channels, falls, and rises along the same path again.'),
-  alert('Set Rounds remaining to 0 and mark COMPLETED, not disrupted. Tonight’s local working succeeds; the campaign does not instantly end and all of Tamriel is not erased in this room. Breaking anchors afterward cannot undo the pulse that already occurred. No invented completion-damage blast, automatic deaths or inevitable defeat of every survivor.'),
+  alert('Set Rounds remaining to 0 and mark COMPLETED, not disrupted. The Tower is fully corrupted and temporal flow across Tamriel breaks down. This is the same world outcome whether the party fought, withdrew, surrendered or negotiated. Breaking anchors afterward cannot undo the completed working. The campaign continues; do not invent an immediate damage blast or automatic deaths.'),
   choices('Gaelen at the release', [
     option('Alive and present', [read('Gaelen takes his hand off the anchor. Fire rises around him from the floor.'), stop('Give any eligible actual response before completing his departure. Do not use this sentence as immunity to a counter already established at the table.'), note('With no effective counter, the fire drops and he is gone. If prevented, keep him present and resolve his actual fate. His capture or death does not undo an already-completed pulse.')]),
     option('Dead, captured or already absent', [note('Completion occurs through the array; do not resurrect or teleport him. A captured Gaelen remains captured unless he actually escapes.')])
   ]),
   read('The white light runs up the split root and out of sight. Along the open channels, the black stain spreads beyond the grooves into the surrounding stone.'),
   b('list', { title: 'GM — exact consequence scope', items: [
-    'The Throat’s corruption has advanced instead of being staunched. End the encounter’s weather-action roller at this release; retain all actual aging, wounds and conditions. Do not invent a second completion clock to keep the same fight going.',
-    'The wider Unmaking accelerates. High Hrothgar’s Way of the Voice/sanctuary victory is not awarded. The Greybeards’ immediate condition must be discovered, not declared “all dead” from this room.',
+    'The working fully corrupts the Throat: the Tower remains present, but the temporal order it supports breaks down across all Tamriel. The mountain’s distortions were the warning; time is now affected beyond it. Exact effects, locations and pace remain to be established through play. This is not a lesser effect caused by damage to the array.',
+    'If combat continues, retain the current temporal weather rules. Once initiative ends, the corruption persists; do not keep rolling a combat action table for ordinary travel. Retain all actual aging, wounds and conditions. The ritual itself has finished.',
+    'The wider Unmaking accelerates. High Hrothgar’s Way of the Voice/sanctuary victory is not automatically awarded. The Greybeards’ immediate condition remains undecided and must be discovered, not declared “all dead” from this room.',
     'Saijah’s mountain-linked distress worsens unless her chosen Hircine trade already silenced that channel. Describe pain, not new numerical penalties or involuntary belief. Eldergleam remains threatened.',
     'No success-only altar dedication, AP reward or automatic loot. Already-earned evidence, Varon’s permanent cure and Nora’s working remain theirs. GEAR does not lose stored observations because the ritual won.'
   ] }),
