@@ -29,13 +29,13 @@ const makeScene = (key: string, title: string, subtitle: string, blocks: any[], 
   type: kind === 'combat' ? 'combat' : kind === 'conversation' ? 'social' : 'set-piece',
   blocks, enemies: [], exits: [], tags: ['Fire B', '9 December', 'final three rounds'], schemaVersion: 2
 });
-const moduleId = 'bleeding-return:finale-2026-12-09:two-outcomes';
+const moduleId = 'bleeding-return:finale-2026-12-09:reward';
 const combatSource = oldScene('bleeding-return:combat');
 const oldCombat = combatSource.blocks.find((x: any) => x.kind === 'combat').combat;
 const ref = (title: string) => structuredClone(combatSource.blocks.find((x: any) => x.kind === 'card' && x.title === title));
 
 const m: any = {
-  id: moduleId, name: 'The Bleeding Stair — TONIGHT · 9 December · Both Outcomes',
+  id: moduleId, name: 'The Bleeding Stair — TONIGHT · 9 December · Final Rewards',
   badge: '9 DECEMBER · FINAL THREE ROUNDS', navTitle: 'ADDRESS → PICKUP → THREE ROUNDS → OUTCOME → CARE → ROAD',
   description: 'Post-November-30 continuation: Ismara next; shared array 175 remaining (GM recollection); Varon already cured, Nora contact already closed. Three full initiative cycles remain. New edition; prior saves untouched.',
   sourcePath: resolve(dir, 'The Bleeding Stair - Final Three Rounds.module.json'), schemaVersion: 2, tierTables: [], scenes: []
@@ -70,7 +70,7 @@ m.scenes.push(makeScene('pickup', '01 — Where we actually stopped', 'Ismara ne
   ] }),
   stop('Restore the map together. Ask everyone for their actual HP/FP and active conditions. Ask Jasper’s player for his current defenses, potion stock and spent absorptions. Agree any missing number openly and write it in the ledger. No resources are reset.'),
   card('Continuity that stays settled', [
-    'GEAR chose the Lanterns because Davinia showed that the useful data was already in his records. Do not reopen his loyalty. Further scan/sample work is a separate reward track.',
+    'GEAR chose the Lanterns through Davinia’s existing-records argument. The Augur recorded and scanned the working: the False Dragonborn route is unlocked regardless of ritual outcome. GEAR and the Augur still need a little more data to synthesize a workable ritual, or the party can pursue the Mysterium Xarxes as another route.',
     'Varon accepted the cure. Nora accepted the contact and received the working; Saijah holds it. Do not stage another offer, ask for renewed consent, refund their earlier costs, or narrate the encounters as unplayed.',
     'Nora saw deterioration. The complete protection/battery mechanism was not clearly disclosed in the recovered play. Explain it only through a present examination or conversation, not as something every character already knew.',
     'Orion took skooma. Preserve his actual dose, effects and time remaining; none is refilled by the real-world break.',
@@ -100,6 +100,8 @@ const fields = [
 ].map(([key,label,initial]) => ({id: `${prefix}:field:${key}`,label,initial}));
 
 const actorCards = structuredClone(oldCombat.cards);
+actorCards[2].title = 'GEAR and the Augur — recorded working';
+actorCards[2].items = ['The Augur has recorded and scanned the working. The False Dragonborn route is unlocked regardless of the ritual outcome.', 'GEAR and the Augur still need a little more data and synthesis to make a workable ritual; the precise remaining research is not yet specified. The Mysterium Xarxes is another path to the ritual.', 'The old intact-scan / released-scan / sample checklist is not a gate. Do not charge its FP or actions unless GEAR actually chooses a separate action using his existing abilities.'];
 actorCards[0].items[0] = 'CURRENT: Jasper is paralyzed under the settled critical-cast exception. No purchased Tempo, reaction, Bonus or Free action bypasses the lost-action interval. After the full paralysis ends, his following turn has no Minors. Use actual saved HP/FP, potions and defense duration; never restore the earlier stock.';
 actorCards[1].items = actorCards[1].items.map((x: string) => x.replace('They use their Major maintaining their actual station; this does not heal anchors, increase theirDR, or add a secret countdown.', 'Their station Major maintains their position in the working; it does not heal anchors, increase DR or alter tonight’s three-round clock. The array now completes independently unless its shared pool reaches zero.'));
 actorCards[3].items[0] = 'Responds briefly while the final sequence runs. Never attacks, summons, uses Nymic Scream or acquires a new combat phase. Help already given remains real if he dies, escapes or loses. Quiet Wish only if not already heard.';
@@ -248,7 +250,7 @@ m.scenes.push(makeScene('aftermath', '09 — After danger: give them room', 'Use
     'Nora has just cried through the contact. Ask Orion/Saijah/Alfonso whether they sit with her, look at the sheet or need space. Do not assign their feelings. Varon’s decision needs a present conversation, not a hidden affection check.',
     'If Bjorn needs help, bring that need to a player: Mable’s preserved remains and Balthazar are still in the upper den, and burial in the marsh remains promised. Do not leave them behind when selecting the next road.',
     'Mila and Ylva stay with the company under the established ruling. Do not manufacture defections to repeat the companion argument. Wounds and practical requests can still need attention.',
-    'Actual intact scan/released scan/sample remain obtainable only where physically possible. Give GEAR a chance to take a released reading after shutdown. Keep partial evidence when the full set is impossible.'
+    'The Augur’s recording has unlocked the False Dragonborn route regardless of ritual outcome. GEAR and the Augur need a little more data to synthesize a usable ritual, or the party can pursue the Mysterium Xarxes as another route. Do not require the former intact-scan/released-scan/sample checklist.'
   ]),
   jump('Varon — stay or go', 'varon'), jump('Nora — the living next step', 'nora'), jump('GEAR — evidence and earned route', 'gear-reward'),
   jump('Successful disruption only: Saijah’s altar', 'altar'), jump('Successful disruption only: Greybeards', 'greybeards'), jump('Return to Esbern and choose the road', 'close')
@@ -307,13 +309,23 @@ for (const [oldKey,key,title] of [
 ]) {
   const s = oldScene(oldKey);
   s.id = `${prefix}:${key}`; s.title = title;
-  if (key === 'gear-reward') s.blocks.unshift(card('Get the evidence without withholding the scene', [
-    'Intact scan: Major, 6 FP, 60 feet and line of sight to a still-active anchor. Released scan: another Major, 6 FP, same range to the released array/fragments. Actual sample: Minor at reach or an ally’s actual handoff. Spend from GEAR’s actual resources. All three together grant the full officiant competence.',
-    'If the intact scan happened before shutdown, it stays recorded. A released scan after shutdown is valid; take time once immediate danger allows. If no intact reading was ever taken and all intact anchors are gone, preserve partial evidence rather than invent a scan or strip his pre-existing records. Missing evidence is not a new betrayal or loyalty debate.',
-    'The read-aloud below requires a sample actually in his hand and the full comparison completed. With partial evidence instead, GEAR tells a PC: “I need the intact reading to compare it with this.” Let players propose a real surviving source; do not announce the full reward as earned.'
-  ]));
+  if (key === 'gear-reward') {
+    const dissonance = s.blocks.find((x:any) => x.kind === 'card' && x.title.startsWith('Soul Dissonance'));
+    s.subtitle = 'The Augur’s recording unlocks the route on either outcome. Further synthesis and materials remain.';
+    s.blocks = [
+      alert('UNLOCKED REGARDLESS OF THE RITUAL OUTCOME. The Augur recorded and scanned the working. The party has the foundational data; do not gate the route behind separate intact/released scans or a fragment.'),
+      read('GEAR turns toward you. His lenses shift as he speaks.'),
+      note('GEAR and the Augur need a little more data and collaborative synthesis to turn the recorded work into a ritual that will work. The precise additional data and synthesis procedure have not yet been specified: do not invent a mandatory checklist, duration, cost or completed ritual. The Mysterium Xarxes is an alternative way to obtain the ritual. Neither route grants the materials automatically.'),
+      say('GEAR', 'The Augur recorded the working. We have the data. With more study, the Augur and I can use it to make a ritual for the soul.'),
+      stop('Let the players ask questions and decide whether to pursue the work. They may instead seek the Mysterium Xarxes. This is an available path, not a transformation already performed.'),
+      b('handout', {title:'The False Dragonborn — established requirements and costs', text:'The ritual requires Mehrunes’ Razor, a Lorkhan-touched site and a defining aspect of self named aloud and renounced. The Augur and GEAR must synthesize their method using a little more data; the Mysterium Xarxes is another way to obtain the ritual.\n\nA completed forgery can absorb dragon souls and learn Shouts. The established costs are −2 maximum HP, −2 maximum FP, −2 Persuasion TN, +2 Intimidation TN, and Restoration healing deals 1 irreducible damage instead of healing. The named sacrifice is lost. Each Shout uses a Major, costs 0 FP and is followed by a roll on the Soul Dissonance table. Explain the terms before anyone commits.'}),
+      dissonance,
+      jump('Return to aftermath', 'aftermath')
+    ];
+  }
   if (key === 'altar') s.blocks.unshift(alert('SUCCESS ONLY: array neutralized, fighting over, Talon not traded to Hircine. If ritual completed, skip this scene. The images below are offers, not PC actions.'));
   if (key === 'greybeards') s.blocks.unshift(alert('SUCCESS ONLY: use after actual shutdown, not after completion. Do not declare the masters dead on the failure branch; their condition remains to be learned.'));
+  if (key === 'greybeards') for (const block of s.blocks) if (block.kind === 'card' && Array.isArray(block.items)) block.items = block.items.map((item:string) => item.replace('GEAR knowledge only if earned;', 'The Augur’s recording unlocks the False Dragonborn route either way; further data and synthesis remain;'));
   if (key === 'hircine') s.blocks.unshift(alert('Give the ENTIRE price and all offered effects BEFORE asking for consent. Do not hide terms in a closed acceptance button. Read both acceptance notes aloud in plain language before she decides.'));
   m.scenes.push(s);
 }
@@ -333,7 +345,7 @@ m.scenes.push(makeScene('close', '16 — Esbern, the promises and the road', 'Cl
     'Gaelen and Jasper: alive/dead/escaped/captured; actual keeper survivors; actual deaths and rescues. No automatic return of a dead NPC.',
     'Each sheet: current HP/FP, needles, paralysis and other conditions, spent powers/absorptions/potions, active substances, actual aging. Use the existing save/export; do not press Reset encounter.',
     'Varon: permanent cure, 3 total Minors, Stage 0/practice earned, stay/leave/open and how the company treated him. Nora: working holder, Augur contact, observed findings, next research promise; no invented parent rescue.',
-    'GEAR: intact/released/sample each separate; officiant competence only if earned. Saijah: altar dedication/trade only if actually chosen. AP once on success only; collected loot only.',
+    'False Dragonborn route unlocked by the Augur’s recording in either outcome; record remaining data and synthesis work, or the Mysterium Xarxes route. Saijah: altar dedication/trade only if actually chosen. AP once on success only; collected loot only.',
     'Mable/Balthazar/Mila and all companions accounted for. Burial promise, rest location, player-chosen next intention. New prep is not entered as played canon.'
   ]}),
   stop('Ask each player for a final action or next-session intention. End once those actions and the actual saves are recorded. The campaign continues beyond this ritual.'),
