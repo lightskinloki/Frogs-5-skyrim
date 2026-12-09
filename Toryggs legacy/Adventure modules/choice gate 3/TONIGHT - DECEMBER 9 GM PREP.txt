@@ -3,9 +3,9 @@ FINAL THREE ROUNDS / NEW FORGE–LIVE PLAY EDITION
 Preparation, not a record of tonight's outcomes.
 
 OPEN
-http://localhost:8080/
+https://skyrim-codex.frankbrown8810.workers.dev/
 Enter as GM -> Forge -> Ready to run ->
-The Bleeding Stair — TONIGHT · 9 December · Three Rounds -> Open -> Run it for real.
+The Bleeding Stair — TONIGHT · 9 December · Three Rounds · Companions -> Open -> Run it for real.
 Use the December 9 entry, not an older adopted November adventure.
 Opening it adopts a separate edition; it does not overwrite an old saved module.
 Do not press Reset encounter or deploy new enemies to reconstruct the pickup.
@@ -19,7 +19,12 @@ THE ORDER YOU RUN
 07A: Shared zero immediately stops the array, even on the final action of round3.
 07B: Third pulse with positive shared HP completes the ritual. No extra grace round.
 08: Retreat and rescue support when needed. Do not invent a locked exit or a TPK.
-09–11: Immediate care, Varon's own decision, Nora's next research step with the Augur.
+09: Immediate care and visible companion openings.
+09A: Bjorn — Mable's journey home, his changed body, replies to help/delay/questions.
+09B: Mila — recognize the fire spell, attend to her hands, a player-led next lesson.
+09C: Ylva — company/help with Alfonso, actual body/form branches and responses.
+09D: Varon — first shaping experiment, full success/equality/failure/natural20 text.
+10–11: Varon's own decision; Nora's next research step with the Augur.
 12: Hircine only on an actual new Saijah0HP trigger. Not the old doorway replay.
 13: Root altar only after disruption, danger ended, and no Talon trade.
 14: GEAR's officiant reward only after actual intact/released/sample evidence.
@@ -82,7 +87,12 @@ separate selves survive. No fresh recruitment tour is needed in these three roun
 Quiet Wish only if it has not already been heard. Let an earned victory interrupt
 any planned dialogue. No protected departure or resurrection for a final speech.
 
-Varon: have the present conversation. Does the party respect his choice and offer
+Varon: give the first small-change experiment its own moment with a PC. Existing
+Stage0 rule: one Standard Magic practice per in-fiction day; one success credit,
+not a full disguise unlock. A successful attempt visibly lengthens and rounds one
+ear tip. Failure spends the attempt without returning pain; natural20 is only a
+temporary harmless cosmetic mismatch. The full scene has all result branches.
+Then have the present conversation. Does the party respect his choice and offer
 practical support? If he stays, his respect for Gaelen remains. If he leaves, he
 chooses Valenwood/heritage, not the Dawn. His separate exit panel includes the Orion
 contract warning and the awkward Saijah farewell, with stops for replies.
@@ -101,6 +111,17 @@ Released reading after shutdown is valid. All three grant competence to execute
 the future harmonic False Dragonborn procedure once the Razor is obtained; site,
 sacrifice and permanent costs still apply. No added Tonal Resonator prerequisite.
 Partial data stays partial, without reopening loyalty or erasing existing records.
+
+BJORN / MILA / YLVA — LOYALTY SETTLED, SCENES STILL LIVE
+Give the visible openings on the aftermath page without waiting for a correctly
+phrased question. Follow the PC's response rather than running an NPC-only cutscene.
+Bjorn asks for company back to Mable; the party chooses practical arrangements.
+Mila shows her hands and wants recognition and help learning. Actual healing still
+costs its normal resources; no new burns or mentor unlock are awarded from a chat.
+Ylva approaches Alfonso as he actually is. If she is still a wolf and speech in
+that form is not established, use the wordless approach; the talk can wait for an
+actual return to human form. No forced romance or Saijah/Hircine reconciliation.
+All four scenes work after either ritual result once immediate danger is over.
 
 END ON PEOPLE, THEN THE ROAD
 Who needs treatment? Who is carrying the wounded? Who has Mable and Balthazar?
@@ -124,10 +145,11 @@ authored preparation, not statements that those events have already happened.
 VERIFICATION
 Native module lint: zero warnings; unique block IDs; all scene jumps resolve.
 Fresh runtime IDs and module ID protect older saved encounters.
-Isolated browser: all18 scenes render without horizontal overflow; opening address
+Isolated browser: all22 scenes render without horizontal overflow; opening address
 first; HP/round fields persist after navigation/reload; both ending pages and
 separate Varon branches tested; Nora clue and finding visible without replay.
-Typecheck and production build pass. Browser test is NOT a real-player playthrough.
+New companion response panels and Varon result branches also checked. Typecheck
+and production build pass. Browser test is NOT a real-player playthrough.
 
 Branch walkthrough performed against the actual content:
 1. Counter-tone100 then another legal100:175->75->0; immediate shutdown; no third
@@ -142,7 +164,12 @@ Branch walkthrough performed against the actual content:
    research conversation still playable, without requiring gratitude or conversion.
 
 FILES / REBUILD
-build_final_three_rounds.ts is the December9 content build. Do NOT run the old
+build_final_three_rounds.ts is the December9 content build; it now includes
+build_companion_aftermath.ts. The Companions revision has a distinct module name/id
+because Forge intentionally reopens an already-adopted copy instead of replacing
+it. Refresh, then open the new Companions library entry. The old edition and user
+edits remain intact. Existing combat block/field IDs are retained by assertion.
+Do NOT run the old
 build_return_session.ts or build_continuation_review.ts over tonight's app data.
 bun "Toryggs legacy/Adventure modules/choice gate 3/build_final_three_rounds.ts"
 generates the portable .module.json/.data.ts/.validation.json in this folder.

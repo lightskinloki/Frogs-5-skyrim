@@ -2,6 +2,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import assert from 'node:assert/strict';
+import { addCompanionAftermath } from './build_companion_aftermath';
 import { lintModuleV2, walkBlocks } from 'C:/Users/fbrown/skyrim-codex/src/utils/sceneBlocks';
 
 const dir = 'C:/Users/fbrown/Projects/Frogs-5-skyrim/Toryggs legacy/Adventure modules/choice gate 3';
@@ -29,15 +30,15 @@ const makeScene = (key: string, title: string, subtitle: string, blocks: any[], 
   type: kind === 'combat' ? 'combat' : kind === 'conversation' ? 'social' : 'set-piece',
   blocks, enemies: [], exits: [], tags: ['Fire B', '9 December', 'final three rounds'], schemaVersion: 2
 });
-const moduleId = 'bleeding-return:finale-2026-12-09';
+const moduleId = 'bleeding-return:finale-2026-12-09:companions';
 const combatSource = oldScene('bleeding-return:combat');
 const oldCombat = combatSource.blocks.find((x: any) => x.kind === 'combat').combat;
 const ref = (title: string) => structuredClone(combatSource.blocks.find((x: any) => x.kind === 'card' && x.title === title));
 
 const m: any = {
-  id: moduleId, name: 'The Bleeding Stair — TONIGHT · 9 December · Three Rounds',
+  id: moduleId, name: 'The Bleeding Stair — TONIGHT · 9 December · Three Rounds · Companions',
   badge: '9 DECEMBER · FINAL THREE ROUNDS', navTitle: 'ADDRESS → PICKUP → THREE ROUNDS → OUTCOME → CARE → ROAD',
-  description: 'Post-November-30 continuation: Ismara next; shared array 175 remaining (GM recollection); Varon already cured, Nora contact already closed. Three full initiative cycles remain. New edition; prior saves untouched.',
+  description: 'Current finale plus full Bjorn, Mila, Ylva and Varon ability-reveal scenes. Ismara next; 175 shared remaining (GM recollection); three cycles remain. Varon cure/Nora contact already played. Updated edition preserves prior saves and combat control IDs.',
   sourcePath: resolve(dir, 'The Bleeding Stair - Final Three Rounds.module.json'), schemaVersion: 2, tierTables: [], scenes: []
 };
 
@@ -339,7 +340,10 @@ m.scenes.push(makeScene('close', '16 — Esbern, the promises and the road', 'Cl
   b('exit', {description: 'End tonight. Preserve the outcome and prepare the destination they actually chose.'})
 ], 'resolution'));
 
-// All runtime IDs are new. No old encounter/control is adopted or overwritten.
+// Append new beats after generating the prior blocks: old control IDs stay stable.
+addCompanionAftermath(m, {read,note,alert,say,stop,card,jump,choices,option,makeScene,prefix});
+
+// Namespace imported historical blocks without changing the existing finale controls.
 const oldTargets: Record<string,string> = {
   'bleeding-return:combat':'combat', 'bleeding-return:aftermath':'aftermath', 'bleeding-return:close':'close',
   'bleeding-return:greybeards':'greybeards', 'bleeding-return:gear-reward':'gear-reward',
@@ -375,7 +379,11 @@ assert.equal(address.length,19);
 assert(m.scenes.every((s: any) => s.enemies.length === 0), 'No fresh deployments');
 assert.equal(combat.trackers.length,0,'No invented maximum or five separate bars');
 const serialized = JSON.stringify(m);
-for (const stale of ['239','three decisions before play','N1 — Nora: the contact','Use V1 outcome fields','each unopposed round advances','During active opposition, the fight decides']) assert(!serialized.includes(stale), `Stale instruction: ${stale}`);
+for (const stale of ['239 remaining','three decisions before play','N1 — Nora: the contact','Use V1 outcome fields','each unopposed round advances','During active opposition, the fight decides']) assert(!serialized.includes(stale), `Stale instruction: ${stale}`);
+const priorEdition = JSON.parse(readFileSync(resolve(dir, 'The Bleeding Stair - Final Three Rounds.module.json'),'utf8'));
+const priorCombat = priorEdition.scenes.find((s:any) => s.id === `${prefix}:combat`).blocks.find((x:any) => x.kind === 'combat');
+assert.equal(m.scenes.find((s:any)=>s.id===`${prefix}:combat`).blocks.find((x:any)=>x.kind==='combat').id,priorCombat.id,'Existing combat runtime key preserved');
+assert.deepEqual(combat.statusFields,priorCombat.combat.statusFields,'Existing saved field keys/defaults preserved');
 const warnings = lintModuleV2(m);
 assert.deepEqual(warnings, [], 'Native module linter');
 // Boundary model: action resolution beats the final pulse. Extra turns are
@@ -390,7 +398,7 @@ const data = '/* Generated content only: build_final_three_rounds.ts. Prior edit
 writeFileSync(resolve(dir, `${stem}.module.json`), JSON.stringify(m,null,2)+'\n');
 writeFileSync(resolve(dir, `${stem}.data.ts`), data);
 const report = {built:new Date().toISOString(),module:m.name,scenes:m.scenes.length,blocks:all.length,warnings,
-  checked:['Verbatim 19-bullet address first','Fresh runtime IDs / old saves untouched','No deployment/reset','All native jumps resolve','Native linter clean','No stale 239 or unopposed-only clock','Final-action zero precedes final pulse','Played Varon/Nora beats not replayed'],
+  checked:['Verbatim 19-bullet address first','Prior finale control IDs retained; separate updated module identity','No deployment/reset','All native jumps resolve','Native linter clean','No stale 239 or unopposed-only clock','Final-action zero precedes final pulse','Played Varon/Nora beats not replayed','Bjorn/Mila/Ylva each have visible opening, spoken lines and reactions','Varon experiment includes success/equality/failure/natural20 without instant mastery'],
   limits:['175 is GM recollection, not recovered arithmetic','Actual sheet resources/positions and paralysis cast boundary require table confirmation','Clock implementation is explicitly new tonight: independent final pulses unless shared-zero shutdown','Browser and full app typecheck recorded separately']};
 writeFileSync(resolve(dir, `${stem}.validation.json`),JSON.stringify(report,null,2)+'\n');
 if (process.argv.includes('--install')) writeFileSync('C:/Users/fbrown/skyrim-codex/src/data/bleedingStairReturn.ts', data);

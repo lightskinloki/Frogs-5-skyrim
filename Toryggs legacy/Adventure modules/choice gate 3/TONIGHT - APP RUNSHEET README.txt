@@ -2,7 +2,10 @@ CURRENT EDITION — DECEMBER 9, 2026
 Use TONIGHT - DECEMBER 9 GM PREP.txt and
 The Bleeding Stair - Final Three Rounds.module.json.
 The app library entry is:
-The Bleeding Stair — TONIGHT · 9 December · Three Rounds
+The Bleeding Stair — TONIGHT · 9 December · Three Rounds · Companions
+22 scenes, including full Bjorn/Mila/Ylva aftermath and Varon's first change.
+Refresh the hosted app and open this new library entry; an already-adopted copy
+does not automatically replace itself. Prior editions and user edits stay intact.
 Address first; Ismara pickup;175 shared remaining; three full initiative cycles.
 Varon's cure and Nora's contact have ALREADY happened. Do not replay them.
 The November instructions below are an archived edition, NOT tonight's pickup.
