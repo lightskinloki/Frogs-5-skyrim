@@ -1,0 +1,397 @@
+// Content-only finale edition. Original editions and browser saves stay intact.
+import { readFileSync, writeFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import assert from 'node:assert/strict';
+import { lintModuleV2, walkBlocks } from 'C:/Users/fbrown/skyrim-codex/src/utils/sceneBlocks';
+
+const dir = 'C:/Users/fbrown/Projects/Frogs-5-skyrim/Toryggs legacy/Adventure modules/choice gate 3';
+const old = JSON.parse(readFileSync(resolve(dir, 'The Bleeding Stair - Continuation Review.module.json'), 'utf8'));
+const address = JSON.parse(readFileSync(resolve(dir, 'TONIGHT - TABLE ADDRESS.json'), 'utf8'));
+const nora = readFileSync(resolve(dir, 'NORA - TONIGHT.txt'), 'utf8');
+const form = readFileSync(resolve(dir, 'VARON - FREEDOM OF FORM.txt'), 'utf8');
+const ns = (name: string) => nora.split(`=== ${name} ===`)[1].split('\n=== ')[0].trim();
+const paras = (s: string) => s.split(/\r?\n\s*\r?\n/).map(p => p.replace(/\r?\n/g, ' ').trim()).filter(Boolean);
+const oldScene = (key: string) => structuredClone(old.scenes.find((s: any) => s.id === key));
+const prefix = 'bleeding-finale-1209';
+let seq = 0;
+const b = (kind: string, data: any) => ({ id: `${prefix}:b${++seq}`, kind, ...data });
+const read = (...paragraphs: string[]) => b('readAloud', { paragraphs });
+const note = (text: string) => b('gmNote', { text });
+const alert = (text: string) => b('gmAlert', { text });
+const say = (speaker: string, line: string) => b('spoken', { speaker, line });
+const stop = (text: string) => b('stop', { text });
+const card = (title: string, items: string[], open = false) => b('card', { title, items, open });
+const jump = (description: string, key: string) => b('exit', { description, targetSceneId: `${prefix}:${key}` });
+const option = (label: string, blocks: any[]) => ({ id: `${prefix}:o${++seq}`, label, blocks });
+const choices = (prompt: string, options: any[]) => b('choices', { prompt, options });
+const makeScene = (key: string, title: string, subtitle: string, blocks: any[], kind = 'scene') => ({
+  id: `${prefix}:${key}`, moduleId: '', title, subtitle, kind,
+  type: kind === 'combat' ? 'combat' : kind === 'conversation' ? 'social' : 'set-piece',
+  blocks, enemies: [], exits: [], tags: ['Fire B', '9 December', 'final three rounds'], schemaVersion: 2
+});
+const moduleId = 'bleeding-return:finale-2026-12-09';
+const combatSource = oldScene('bleeding-return:combat');
+const oldCombat = combatSource.blocks.find((x: any) => x.kind === 'combat').combat;
+const ref = (title: string) => structuredClone(combatSource.blocks.find((x: any) => x.kind === 'card' && x.title === title));
+
+const m: any = {
+  id: moduleId, name: 'The Bleeding Stair — TONIGHT · 9 December · Three Rounds',
+  badge: '9 DECEMBER · FINAL THREE ROUNDS', navTitle: 'ADDRESS → PICKUP → THREE ROUNDS → OUTCOME → CARE → ROAD',
+  description: 'Post-November-30 continuation: Ismara next; shared array 175 remaining (GM recollection); Varon already cured, Nora contact already closed. Three full initiative cycles remain. New edition; prior saves untouched.',
+  sourcePath: resolve(dir, 'The Bleeding Stair - Final Three Rounds.module.json'), schemaVersion: 2, tierTables: [], scenes: []
+};
+
+const clock = [
+  'GM CHANGE FOR TONIGHT: exactly THREE full initiative cycles from this pickup. Mark the boundary immediately BEFORE Ismara’s current turn. Round 1 ends when initiative returns to that boundary after every scheduled participant has had its turn opportunity. Lost/skipped/paralyzed turns still occupy their place. Do not end a round just because Ismara acts. Preserve the existing order.',
+  'Implementation for the fixed finish: the already-running array now carries its own final three pulses. Ordinary opposition, attacking Gaelen, his incapacity or his departure does not pause those pulses. Shared zero is the explicit shutdown. This replaces the old unopposed-only / Major-maintenance completion procedure; it is a new GM pacing ruling, not recovered play. Tell the players the rule before resuming. Keepers cannot secretly add time or restore array HP.',
+  'Resolve the ENTIRE final action of the cycle, all damage and immediate triggered effects, before its pulse. If that action reaches shared zero, shutdown wins; completion does not occur. If the pool remains above zero at the third pulse, completion happens immediately. No extra grace round, pending mandatory speech, or protected villain departure.',
+  'Round 1: 3 remaining → 2. Round 2: 2 → 1. Round 3: 1 → 0 and completion if array still active. Update the Rounds remaining field manually. The app’s Advance round advances the log number ONLY; it does not decrement that field or run the ending. Do not press it mid-cycle.',
+  'Jasper’s purchased Tempo, Unmoored extra turns, delayed actions and changed initiative NEVER create additional clock pulses. If an initiative reroll crosses the boundary, finish each actor’s one scheduled opportunity for this cycle, then establish the new order for the next cycle. No duplicated or lost turns from a reroll.',
+  'Address, recap, rules clarification, safety pause and breaks consume no fictional rounds. In-character conversation uses brief exchanges on real turns; a truce does not stop the array. If they withdraw, keep counting the same rounds while resolving actual movement and pursuit. No new environmental damage or blocked exit is added merely to force a finale.'
+];
+
+m.scenes.push(makeScene('address', '00 — Before we start: table address', 'Read these bullets first, outside the fiction. No clock is running.', [
+  b('list', { title: 'READ TO THE TABLE', items: address }),
+  stop('Hear questions and concerns. Agree the conduct expectations before entering initiative. This is not a character speech or a loyalty test.'),
+  note('Approved address preserved verbatim. The staff comparison uses the previously checked 2025 Hasbro worldwide headcount (4,520); no new claim about the size of a dedicated D&D team.'),
+  jump('Restore the actual pickup', 'pickup')
+], 'endings'));
+
+m.scenes.push(makeScene('pickup', '01 — Where we actually stopped', 'Ismara next. 175 shared HP. Three cycles remain. No companion-scene replay.', [
+  alert('START HERE AFTER THE ADDRESS. 175 remaining is the GM’s provisional recollection, not a reconstructed maximum. Retain actual character sheets, positions, dead keepers and spent resources. The fight has not ended.'),
+  read('You are still in the undercroft beneath the mountain. Red light runs through the channels joining the obsidian anchors. The note beneath the floor is still sounding.',
+    'Varon’s scars have closed. You saw him turn his wrist and run his thumb along his jaw, testing where the pain had been. He said it had stopped.',
+    'Nora’s contact with her parents has ended. The broken shapes above her hands disappeared when Gaelen closed the connection. Saijah took the sheet he wrote and put it in her satchel. The anchors were still active when we stopped.'),
+  b('list', { title: 'SAY THE MECHANICAL PICKUP ALOUD', items: [
+    'We resume on Ismara’s turn. The five obelisks have ONE shared pool, currently 175 remaining. Their DR is 10. Damage to any one reduces that same pool; one area attack does not multiply across the obelisks.',
+    'The ritual now has three full initiative rounds left. The array is carrying the final sequence; stopping Gaelen’s actions alone will not stop it. Bringing that shared pool to zero shuts it down immediately. I will mark the end of each round so the deadline is clear.',
+    'Jasper is under the paralysis ruling we settled: one full round paralyzed, followed by his next turn without Minor Actions. Attacks that hit him during that full paralysis are critical hits, as announced at the table. The effect is already in place; we are not making you cast or pay for it again.',
+    'Ismara had seven lodged needles at the last recorded count. Adjust only for a removal that actually happened. Varon now has three TOTAL Minor Actions on an ordinary turn. His cure does not refill HP or FP.'
+  ] }),
+  stop('Restore the map together. Ask everyone for their actual HP/FP and active conditions. Ask Jasper’s player for his current defenses, potion stock and spent absorptions. Agree any missing number openly and write it in the ledger. No resources are reset.'),
+  card('Continuity that stays settled', [
+    'GEAR chose the Lanterns because Davinia showed that the useful data was already in his records. Do not reopen his loyalty. Further scan/sample work is a separate reward track.',
+    'Varon accepted the cure. Nora accepted the contact and received the working; Saijah holds it. Do not stage another offer, ask for renewed consent, refund their earlier costs, or narrate the encounters as unplayed.',
+    'Nora saw deterioration. The complete protection/battery mechanism was not clearly disclosed in the recovered play. Explain it only through a present examination or conversation, not as something every character already knew.',
+    'Orion took skooma. Preserve his actual dose, effects and time remaining; none is refilled by the real-world break.',
+    'Ylva, Bjorn and Mila are settled companions. Mila remains aged. Mable’s remains are preserved in the upper den with Balthazar. Esbern is outside the bronze doors, not in this fight.',
+    'The dust cloud may be amorphous in description; its board footprint is 10 feet by 10 feet (2×2 squares). It does not follow targets or grow without the actual action/ability. That boundary is already settled.'
+  ]),
+  jump('Open the live round ledger and run Ismara’s turn', 'combat')
+], 'opening'));
+
+const fields = [
+  ['rounds', 'Ritual rounds remaining', '3'], ['pool', 'Shared obelisk HP remaining', '175'],
+  ['boundary', 'Round boundary / initiative', 'Immediately before Ismara; preserve existing initiative'],
+  ['paralysis', 'Jasper paralysis boundary', 'Mark one full cycle from the cast; then next Jasper turn has no Minors'],
+  ['needles', 'Lodged needles', 'Ismara 7; other victims use actual counts'],
+  ['jasper', 'Jasper current HP / FP / defense', 'Read actual sheet; no reset'],
+  ['spent', 'Spent absorptions / potions / powers', 'Read actual sheet; critical paralysis exception already resolved'],
+  ['zone', 'Current weather zone', 'Use saved zone; keep it until shutdown or completion'],
+  ['stations', 'Living keepers / stations', 'Only actual survivors and map positions'],
+  ['intact', 'GEAR intact scan', 'Unknown — check actual actions'],
+  ['released', 'GEAR released scan', 'Unknown — check actual actions'],
+  ['sample', 'GEAR sample', 'Unknown — check inventory'],
+  ['quiet', 'Quiet Wish already heard?', 'Unknown — deliver at most once if not already played'],
+  ['varon', 'Varon outcome', 'Cured; 3 total Minors; Stage 0; stay/leave unresolved'],
+  ['nora', 'Nora / working / Augur', 'Contact closed; Saijah has working; Augur lead not yet played'],
+  ['result', 'Ritual / Gaelen / Jasper result', 'Unresolved'],
+  ['reconstruct', 'Agreed reconstructions / promises', 'Record any agreed numbers, not assumed facts']
+].map(([key,label,initial]) => ({id: `${prefix}:field:${key}`,label,initial}));
+
+const actorCards = structuredClone(oldCombat.cards);
+actorCards[0].items[0] = 'CURRENT: Jasper is paralyzed under the settled critical-cast exception. No purchased Tempo, reaction, Bonus or Free action bypasses the lost-action interval. After the full paralysis ends, his following turn has no Minors. Use actual saved HP/FP, potions and defense duration; never restore the earlier stock.';
+actorCards[1].items = actorCards[1].items.map((x: string) => x.replace('They use their Major maintaining their actual station; this does not heal anchors, increase theirDR, or add a secret countdown.', 'Their station Major maintains their position in the working; it does not heal anchors, increase DR or alter tonight’s three-round clock. The array now completes independently unless its shared pool reaches zero.'));
+actorCards[3].items[0] = 'Responds briefly while the final sequence runs. Never attacks, summons, uses Nymic Scream or acquires a new combat phase. Help already given remains real if he dies, escapes or loses. Quiet Wish only if not already heard.';
+const combat = {
+  title: 'FINAL THREE ROUNDS — persistent ledger', objective: '175 SHARED remaining · DR 10 · three cycles from Ismara boundary · shared zero stops the array immediately · final pulse resolves only after the cycle’s last action.',
+  statusFields: fields, trackers: [], cards: actorCards, triggers: [], enemies: [],
+  tierNote: 'Weather rolls are per character turn. Advance round is only a log control; manually update Ritual rounds remaining.'
+};
+
+m.scenes.push(makeScene('combat', '02 — LIVE: three rounds', 'Keep this open for initiative. Reference cards and both endings are one jump away.', [
+  alert('Each cycle has one end pulse, not one pulse per action. Resolve final-action damage first. Zero pool at any time → shutdown. Third pulse with positive pool → completion. Do not wait for a companion scene.'),
+  b('combat', { combat }),
+  card('Clock — exact execution', clock),
+  card('Current paralysis / absorption — settled table exception', [
+    'The critical Mass Paralysis is already resolved. Jasper lost one complete round of actions; on his next turn after that interval he loses his Minors. Keep the exact cast boundary if known; otherwise agree the one-cycle boundary before Ismara resumes. Do not restart the duration every round.',
+    'During the full paralysis, successful attacks on Jasper are critical, as the GM announced. They still need to hit and still apply DR. No free hits or retrospective re-roll of completed damage.',
+    'The absorption charge used on that interaction stays spent. Refund only the spell’s actual base FP cost if that refund was not already recorded. Do not apply Unmaking again to erase the settled paralysis or forbid its caster from acting again.',
+    'This is the table’s specific critical-cast / PC-on-PC absorption resolution. Other absorption charges retain their written behavior. Do not silently change a PC’s ability to match a new universal exception.'
+  ]),
+  choices('At the end of the full cycle', [
+    option('First pulse — mark 2 remaining', [read('The red sap rises another span along the obsidian. The note beneath the floor grows louder. Dust lifts from the channels and hangs above them.'), note('Set Rounds remaining to 2. Advance the log round once. Return to the established boundary; no interruption or free actions are granted by this description.')]),
+    option('Second pulse — mark 1 remaining', [read('The sap reaches the upper edges of the keystones. The separate notes settle into one. Red light gathers at the tips of the anchors.'), b('text', {text: 'SAY: One round remains. The next pulse completes the ritual if the array is still active.'}), note('Set Rounds remaining to 1. Advance the log once. Give every scheduled actor its final round opportunity before the last pulse.')]),
+    option('Third pulse — array still above zero', [jump('Completion: run it now', 'completion')]),
+    option('Array reached zero, including on the cycle’s last action', [jump('Immediate shutdown: no completion pulse', 'shutdown')])
+  ]),
+  jump('Jasper — complete usable rules', 'jasper'), jump('Needles — player-readable control rules', 'needles'),
+  jump('Weather, keepers and common actions', 'rules'), jump('Gaelen: a response, truce or early exit', 'gaelen'),
+  jump('Saijah at zero HP only', 'hircine'), jump('Withdrawal or party down', 'withdrawal')
+], 'combat'));
+
+const jasper = ref('Jasper — complete spell, Tempo, and defense reference');
+jasper.items[0] = actorCards[0].items[0];
+jasper.items = jasper.items.map((x: string) => x.startsWith('Two separate absorptions:') ? x + ' CURRENT EXCEPTION: the critical paralysis already resolved at the table persists for one full round, then no Minors on the next turn. The charge is already spent; do not rerun Unmaking on that cast.' : x);
+m.scenes.push(makeScene('jasper', '03 — Jasper: assistant-player reference', 'Current sheet controls remaining resources. Full costs, action economy and defenses.', [
+  alert('No actions while fully paralyzed. Personal Tempo does not bypass it. His guest player still chooses every target, action, surrender or final word.'),
+  jasper,
+  card('Defense and targeting: do not reprice the past', [
+    'The last session announced a current defense value and duration. Use the actual saved current DR; do not promote a theoretical stacking maximum to his current DR. The printed spell reference is for a future legal cast, not proof those spells are all running now.',
+    'Complete already-resolved casts and table exceptions stand. Future Fire Storm is centered on Jasper as printed; do not charge someone retroactively or replay the earlier dispute. Before an improvised expansion, state its exact action, area and limits, then settle once.'
+  ]), jump('Needles — full handout', 'needles'), jump('Back to live initiative', 'combat')
+], 'combat'));
+
+m.scenes.push(makeScene('needles', '04 — Needle Swarm: give players these rules', 'Approved four-needle volley and full control ladder. No redesign tonight.', [
+  b('handout', {title: 'Bound Needle Swarm — player rules', text: [
+    'VOLLEY: Major; up to FOUR needles total, allocated before rolling; 30 feet and line of sight. Roll Jasper’s Magic separately for each. Each hit deals 8 fire. Add hits per victim, then subtract that victim’s DR once. Successful needles lodge even when DR absorbs the fire.',
+    'BASIC COMMAND: one Minor; one victim; Jasper rolls Magic alone. 1 lodged needle: pull up to 10 feet toward him. 2: pull horizontally up to 10 feet in a chosen direction. 3: pull up to 10 feet in any direction. A basic pull remains basic even if more needles are present. Failure does nothing.',
+    'FINE COMMAND: one Major; one victim. 4 needles: precise limb control such as opening a hand. 5: direct whole-body movement up to 10 feet. 6+: compel ONE ordinary weapon attack against a target within the victim’s actual reach.',
+    'FINE RESISTANCE: Jasper rolls Magic; victim rolls Might, each against their own score. Jasper fails: nothing happens, no tearing. Jasper succeeds and victim fails: command occurs. Both succeed: lower die wins; a tie favors the resisting victim. If the victim resists a successful command, the victim takes 8 IRREDUCIBLE damage, once per command.',
+    'A compelled attack uses the victim’s ordinary attack roll and weapon damage. It cannot force spells, powers, FP spending, power attacks, automatic critical hits, or payment from the victim’s future actions. Physical reach and walls still matter.',
+    'REMOVE: one Minor removes one lodged needle. RECALL: Jasper’s existing Free recall removes them without free damage. No passive damage per needle and no new upkeep. Update the count immediately; it changes the available tier.',
+    'SUMMON: Bonus, 5 FP; already summoned at this pickup. His absorption-triggered Bonus shot is ONE needle using its own Magic roll and 8 fire, not another four-needle volley. Extra Major slots may each buy a volley; one volley never exceeds four. Bonus/Free actions do not multiply with his Tempo.'
+  ].join('\n\n') }),
+  b('list', { title: 'Tell each victim their actual count before the next command', items: ['Ismara: 7 at the last recorded count, minus only removals actually made.', 'All other victims: actual table count. No invented transfer or restoration.', 'Three hits against DR16: 24 − 16 = 8 damage, with three needles lodged. Two hits on A and one on B: 16 against A and 8 against B, each with its own DR application.'] }),
+  jump('Return to live initiative', 'combat')
+], 'combat'));
+
+const weather = ref('Tempo at this point of use');
+weather.items = weather.items.filter((x: string) => !x.startsWith('The alarm changes'));
+weather.items = weather.items.map((x: string) => x.replace(/Hidden alarm approximately 6 minutes\./, '').replace(/Alarm approximately 10 minutes\./, '').replace(/Alarm approximately 15 minutes\./, ''));
+weather.items.push('Tonight’s completion is the three-cycle clock, not a real-time alarm. Keep the saved weather zone through this final sequence; do not turn real table debate into extra aging or ritual progress. Shutdown ends this array’s weather. Completion ends this encounter’s weather-action rolls and applies the explicit story consequences on the completion page.');
+const keepers = ref('Dawn keepers — complete attacks and interception');
+keepers.items[0] = actorCards[1].items[0];
+keepers.items[1] = actorCards[1].items[1];
+const common = ref('Net damage, counter-tone, and common actions');
+m.scenes.push(makeScene('rules', '05 — Weather, keepers and actions', 'Reference only: these pages never restart the encounter.', [
+  weather, keepers, common,
+  card('The shared array — point-of-use arithmetic', [
+    'Five positions, ONE pool of 175 remaining. No separate bars, no invented maximum, no three-down threshold. DR10 is subtracted from each normal hit. Area damage counts ONCE against the linked array, even if it overlaps several obelisks. Separate attacks each count.',
+    'Orion’s counter-tone: Major, Hard Magic (−4), 60 feet and line of sight, 100 bypass damage on success. Failure spends the action. Equality is success with an actual complication; do not turn it into no damage.',
+    'Example from this pickup: a successful counter-tone leaves 75. A second successful counter-tone shuts down the array. It need not come from a new round if Orion actually has another legal Major. No mandatory extra phase.',
+    'One ordinary 30-damage hit deals 20 after DR10, leaving 155 from the pickup. An area attack with that value also deals 20 to the ONE pool, not 100 because five locations were caught.'
+  ]), jump('Return to live initiative', 'combat')
+], 'combat'));
+
+m.scenes.push(makeScene('gaelen', '06 — Gaelen: answer the person in front of him', 'Short responses on real turns. His help is real; the ritual’s risk is real.', [
+  read('The red light keeps moving through the channels while you speak.'),
+  alert('No opening recruitment circuit. Varon’s cure and Nora’s contact already happened. Gaelen never asks them to repay his help. Do not require every argument or scene before an earned shutdown.'),
+  card('Portrayal and knowledge', [
+    'He sincerely believes he is saving the world by freeing it from fixed forms. His care is real, sustained after refusal, not a villain mask. He knowingly accepts ending the world as it is; he does not guarantee its inhabitants keep separate selves or memories.',
+    'He was surprised by Nora’s request and tried without knowing whether he could help. He has observed the contact’s deterioration; he has no sudden exhaustive Soul Cairn knowledge. He cannot restore her parents.',
+    'Varon’s permanent cure does not depend on keeping Gaelen alive, agreeing with him or sparing the working. Do not add a curse, debt or hidden withdrawal clause.',
+    'Gaelen’s current HP/FP are whatever remains. Template if needed for an actual attack: HP maximum40, FP maximum35, M8/A17/Magic21/Guile15, DR22 physical/23 spells, start-turn regeneration5 (Burning doubles it; Frost or Purifying Strike stops next regeneration). First zero uses Avoid Death→5 if unspent. No new phase.'
+  ]),
+  choices('Closest actual player response', [
+    option('They ask whether people survive as themselves', [say('GAELEN', 'I don’t know whether we will remember. I don’t know whether we will remain separate.'), stop('Let the player answer. Their objection does not require discovering a lie. He does not acquire certainty to win the exchange.')]),
+    option('They acknowledge his help, but still oppose the ritual', [say('GAELEN', 'You can still stop me.'), note('Give them the actual shared-array vulnerability in plain GM language if unclear. Kindness is not a demand for their conversion. Continue real turns.')]),
+    option('They offer a truce or want to help', [stop('Ask EACH participating player what they actually do. Jasper’s player makes his own decision. Agree extraction, treatment or study in concrete actions. The array continues its three-cycle sequence unless shut down; a conversation does not freeze it.'), jump('Return to the clock', 'combat')]),
+    option('They attack, restrain or block his departure', [note('Use actual actions, reach and effects. He does not retaliate. Cornered, he may attempt the already-established phase departure. State that his outline is separating, give eligible players the floor, and resolve their real counters before declaring escape. No new immunity, automatic successful escape, or invented free killing blow.'), read('Gaelen’s outline draws away from his body as he steps across the channel.'), stop('Ask the players with a legal response what they do. If there is no response, he leaves. If their actual effect prevents it, he remains. His death is honored; the active array still has its remaining pulses.' )]),
+    option('A nearby PC can overhear the Quiet Wish — only if not already heard', [say('GAELEN', 'I want it to be perfect. Please... let it be perfect.'), note('Said over the work, to himself. Not performed to persuade a PC. Mark heard and do not repeat it as a required revelation.')])
+  ]), jump('Back to initiative', 'combat')
+], 'conversation'));
+
+m.scenes.push(makeScene('shutdown', '07A — Shared zero: the working stops', 'Immediate, including on the final action of the third round.', [
+  read('The final shard breaks. The last red channel dims, and the black sap draws back into the fissure beneath it. The note beneath the floor falls away. Loose dust drops onto the stone.'),
+  alert('Mark ARRAY NEUTRALIZED, set shared HP to 0 and write STOPPED in Rounds remaining. Cancel all remaining ritual pulses and this array’s weather rolls. No automatic death, resurrection, resource refill, reversal of aging or cure of Eldergleam. Resolve effects already due from the actions actually taken.'),
+  choices('Gaelen’s actual state', [
+    option('Alive and present — departure attempt', [read('Gaelen releases the shard. His arm shifts a fraction ahead of his body. He steps across the red channel, and his outline draws out behind him.'), stop('This is an attempt, not a completed escape. Give eligible players their real counter opportunity now. A counter that actually prevents departure keeps him present. His death or capture stands.'), note('If no effective counter, mark escaped. If held, continue actual initiative or negotiate custody. No new combat phase, reinforcements or resurrection. He continues to offer no attacks.')]),
+    option('Already dead, absent, escaped or captured', [note('Omit the departure text. Keep the earned state. If captured, hear the captors’ terms, resolve actual restraints and continue whatever danger remains. No resurrection to deliver a closing speech.')])
+  ]),
+  choices('Jasper and the surviving keepers', [
+    option('Still fighting', [note('Continue their real turns under their remaining conditions. Jasper’s personal paid Tempo remains his own ability; mountain weather is off. Broken-array success does not automatically kill him or end the paralysis early. Keepers may defend themselves or withdraw; there is no station to maintain now.'), jump('Use combat references; clock remains STOPPED', 'jasper')]),
+    option('Surrender, withdrawal or death has actually settled the danger', [note('Hear actual terms. The guest player controls Jasper’s surrender and last words. Keep dead keepers dead, living captives alive. Pick up only real loot.'), jump('After immediate danger', 'aftermath')])
+  ]), jump('Conditional aftermath once the danger is resolved', 'aftermath')
+], 'endings'));
+
+m.scenes.push(makeScene('completion', '07B — Third pulse: the ritual completes', 'Run only at the third full-cycle boundary with shared HP above zero.', [
+  read('The sap reaches the tops of the three keystones. The shards ring together, one note, held.',
+    'The red light in the floor goes white. The root splits along every black crack at once. Dust rises from the channels, falls, and rises along the same path again.'),
+  alert('Set Rounds remaining to 0 and mark COMPLETED, not disrupted. Tonight’s local working succeeds; the campaign does not instantly end and all of Tamriel is not erased in this room. Breaking anchors afterward cannot undo the pulse that already occurred. No invented completion-damage blast, automatic deaths or inevitable defeat of every survivor.'),
+  choices('Gaelen at the release', [
+    option('Alive and present', [read('Gaelen takes his hand off the anchor. Fire rises around him from the floor.'), stop('Give any eligible actual response before completing his departure. Do not use this sentence as immunity to a counter already established at the table.'), note('With no effective counter, the fire drops and he is gone. If prevented, keep him present and resolve his actual fate. His capture or death does not undo an already-completed pulse.')]),
+    option('Dead, captured or already absent', [note('Completion occurs through the array; do not resurrect or teleport him. A captured Gaelen remains captured unless he actually escapes.')])
+  ]),
+  read('The white light runs up the split root and out of sight. Along the open channels, the black stain spreads beyond the grooves into the surrounding stone.'),
+  b('list', { title: 'GM — exact consequence scope', items: [
+    'The Throat’s corruption has advanced instead of being staunched. End the encounter’s weather-action roller at this release; retain all actual aging, wounds and conditions. Do not invent a second completion clock to keep the same fight going.',
+    'The wider Unmaking accelerates. High Hrothgar’s Way of the Voice/sanctuary victory is not awarded. The Greybeards’ immediate condition must be discovered, not declared “all dead” from this room.',
+    'Saijah’s mountain-linked distress worsens unless her chosen Hircine trade already silenced that channel. Describe pain, not new numerical penalties or involuntary belief. Eldergleam remains threatened.',
+    'No success-only altar dedication, AP reward or automatic loot. Already-earned evidence, Varon’s permanent cure and Nora’s working remain theirs. GEAR does not lose stored observations because the ritual won.'
+  ] }),
+  stop('Return to the actual combatants. Does Jasper keep fighting, stop, or leave? Ask his player. Do the Lanterns retreat, attempt capture, or continue fighting? Do not move any PC for them.'),
+  note('Extraction remains the known stair to the bronze doors. Use actual movement, carried wounded and opponents’ choices. No new falling ceiling or locked door is authored here. If the party chooses to inspect the upper monastery, play that investigation later; this room gives no omniscient death report.'),
+  jump('Withdrawal / wounded extraction', 'withdrawal'), jump('When immediate danger has ended, care and next choices', 'aftermath')
+], 'endings'));
+
+m.scenes.push(makeScene('withdrawal', '08 — Retreat, truce or party down', 'A real exit and real rescues. Neither a forced win nor a surprise TPK.', [
+  read('The stairs behind you lead back toward the bronze doors.'),
+  choices('What is happening now?', [
+    option('They leave while the array is still active', [note('Use actual movement and transport of wounded along the known stair. Keep the three-cycle clock at its existing remainder; do not reset it because the camera moves. Jasper chooses actual pursuit; Gaelen does not chase. No free movement for either side. If an ally stays to attack the array, resolve that action before the relevant end pulse.'), jump('At the third pulse with pool above zero', 'completion')]),
+    option('They leave after completion or shutdown', [note('The ritual outcome is already settled. Continue any real pursuit and outstanding harmful effect, then let them reach Esbern if they actually do. Stable travel does not require replaying every empty stair as combat. No automatic heal on arrival.'), jump('Safe enough to speak and treat wounds', 'aftermath')]),
+    option('Some are down and others can still act', [note('Name the actual downed characters and surviving rescuers. Ask for actions: healing they actually possess, potion at reach, carrying or dragging, real surrender terms. Do not erase an ally’s opportunity for a speech. The active clock still uses scheduled turn opportunities, including incapacitated slots.'), jump('Use the live ledger', 'combat')]),
+    option('Nobody on the party side can act', [note('Check surviving companions and actual established rescue powers first; do not forget NPCs. Jasper’s player chooses whether to stop attacking. Gaelen offers freely given help if alive, physically present and capable; he has no invented mass resurrection. If all real rescue is impossible, honor actual deaths and end at that state. Do not label unconscious PCs dead or conjure a reset.'), jump('Record the actual result', 'close')])
+  ]), jump('Live clock if still active', 'combat')
+], 'endings'));
+
+m.scenes.push(makeScene('aftermath', '09 — After danger: give them room', 'Use the outcome they earned. Then Varon, Nora, evidence and the road.', [
+  note('Read the appropriate opening below, never both. Do not imply the Lanterns won if the ritual completed. Companion interactions do not reverse the outcome.'),
+  choices('Actual ritual result', [
+    option('Array shut down', [read('The channels hold a dull red trace between the broken fragments. The floor has stopped vibrating. Beyond the chamber, the bronze doors stand where you left them.')]),
+    option('Ritual completed / they withdrew', [read('Beyond the chamber, the bronze doors stand where you left them. Red light shows along the stair behind you.')])
+  ]),
+  stop('Name each survivor’s visible condition using their actual sheets. Ask: What does everyone do now? Let the party treat wounds, gather people, talk, leave or inspect. Do not begin an NPC-to-NPC cutscene while players wait.'),
+  card('Care and logistics that cannot disappear', [
+    'Use real healing, potions and rest rules; no automatic full recovery. Varon can suffer new ordinary injuries despite the cure. Jasper’s corpse/captive/survivor is whatever play produced.',
+    'Nora has just cried through the contact. Ask Orion/Saijah/Alfonso whether they sit with her, look at the sheet or need space. Do not assign their feelings. Varon’s decision needs a present conversation, not a hidden affection check.',
+    'If Bjorn needs help, bring that need to a player: Mable’s preserved remains and Balthazar are still in the upper den, and burial in the marsh remains promised. Do not leave them behind when selecting the next road.',
+    'Mila and Ylva stay with the company under the established ruling. Do not manufacture defections to repeat the companion argument. Wounds and practical requests can still need attention.',
+    'Actual intact scan/released scan/sample remain obtainable only where physically possible. Give GEAR a chance to take a released reading after shutdown. Keep partial evidence when the full set is impossible.'
+  ]),
+  jump('Varon — stay or go', 'varon'), jump('Nora — the living next step', 'nora'), jump('GEAR — evidence and earned route', 'gear-reward'),
+  jump('Successful disruption only: Saijah’s altar', 'altar'), jump('Successful disruption only: Greybeards', 'greybeards'), jump('Return to Esbern and choose the road', 'close')
+], 'resolution'));
+
+m.scenes.push(makeScene('varon', '10 — Varon chooses what comes next', 'His cure is settled. His future still belongs to him.', [
+  read('Varon flexes his hand again. His thumb passes over the smooth skin behind his ear.'),
+  say('VARON', 'It still doesn’t hurt.'),
+  stop('Address Saijah or Alfonso, whichever is actually with him. Give them the floor. He can appreciate Gaelen and still oppose the ritual or stay with the Lanterns.'),
+  card('Decide from actual treatment of him', [
+    'Permanent and unconditional cure; three TOTAL Minors per ordinary turn; no allegiance, racial package or refill. Free Form remains Stage 0. Their respect for his choice and concrete support determine whether he stays, not the GM’s demand that they praise Gaelen.',
+    'If they offer to travel, learn or help with his obligations, hear actual promises and scope. If he chooses to leave, give them an actual chance to answer before resolving departure. No single hidden loyalty TN, automatic Dawn recruitment or reversion to pain.'
+  ]),
+  choices('Run only his actual choice', [
+    option('He stays', [say('VARON', 'I want to stay with you.'), stop('Hear the PC he addresses. If they ask him to deny the cure or condemn all Gaelen’s ideas, he can disagree without leaving automatically.'), say('VARON', 'He helped me. I’m going to remember that.'), note('Use the second line only if that subject is actually raised. Let future practical use of his new body carry his continuing interest. Do not turn him into a recurring philosophical lecture.')]),
+    option('He chooses Valenwood', [say('VARON', 'I’m going to Valenwood. I want to see where I come from.'), stop('Let the addressed PC respond. Hear a concrete invitation before finalizing departure. Friendship and departure can coexist.'), note('When he can speak privately with Orion, deliver the following warning. This is the planned present development, not a retroactively discovered letter.'), say('VARON', 'Finish Hroki’s contract. The Brotherhood is discussing a contract on you. Grelod drew attention, and you’ve kept them waiting. You can still put this right. Be careful.'), stop('Give Orion room to answer; invent no dispatched assassin, named informant or new deadline.'), say('VARON', 'Good luck.'), read('Varon stops beside Saijah. His hand rises toward the scar behind his ear, then drops to his side.'), say('VARON', 'Vena. I…'), stop('Saijah has the next words. Do not script a kiss, pursuit or rejection. After her response, resolve his real farewell and record when/how he leaves safely.')]),
+    option('They need more time / practical safety first', [note('Keep retention OPEN. Resolve wounds and extraction. He is not secretly defecting while the players rescue him; the cure persists. Return to this conversation at the first safe opportunity.')])
+  ]),
+  card('Free Form — complete present learning limits', paras(form.split('FREE FORM -- LEARNING CARD (IMPLEMENTATION DEFAULTS)')[1].split('III. THE LIVE SCENE')[0])),
+  jump('Return to the company', 'aftermath')
+], 'conversation'));
+
+m.scenes.push(makeScene('nora', '11 — Nora: keep the notes, stay with her', 'The contact is over. The working is in Saijah’s satchel. This is the next step, not a second reveal.', [
+  read('Nora touches one of the stones at her throat, then lowers her hand.'),
+  say('NORA', 'Saijah, could we look at what he wrote?'),
+  stop('Saijah chooses whether to take out the sheet. Give Orion and Alfonso room to join. Do not take an item out of a PC’s satchel for them. Nora wants company and understanding, not another immediate parental response.'),
+  card('Give this clue now, not behind the right question', [
+    'Once they look at the working, remind them aloud: You have contacted the Augur through a crystal. His mind remained in the College’s stone when the crystal was removed.',
+    'The Augur is a concrete research partner. The crystal contacts him; it does not hold his entire soul. His continued existence is not proof that Nora’s consumed parents can be restored. Let the players form the comparison before he explains its limit.'
+  ]),
+  b('readAloud', {tag: 'GM REMINDER — when they inspect the sheet', paragraphs: ['You have contacted the Augur through a crystal. His mind remained in the College’s stone when the crystal was removed. You still have that possible source of help.']}),
+  say('NORA', 'Could we ask him about this?'),
+  choices('What help they actually offer', [
+    option('They contact the Augur and the crystal is available', [note('Use the crystal’s actual availability. Do not restore a spent use. Where unknown, agree the state openly before spending it.'), say('AUGUR', 'Let me see the working. Tell me what happened when she spoke to them.'), stop('Let players describe the observed contact. Their evidence is the starting point, not a fresh narrated replay.'), say('NORA', 'They kept trying to hold my hand.'), stop('Let the players respond. Proceed to the research card; no test consumes the parents just to prove the cost.')]),
+    option('Contact is unavailable / they preserve the evidence first', [say('NORA', 'Yes. Please keep the notes. I want to remember what happened.'), note('Document the visible fragments, Gaelen’s closure and the five operations. Preserve that for the next available contact. No new fetch quest or compulsory Winterhold journey blocks all progress.')]),
+    option('They examine the bond or compare it to the Augur', [b('readAloud', {tag: 'GM FINDING — explain on examination', paragraphs: ['The protection attached to Nora and the attempted replies draw on the same finite remainder. The added communication can close while the protection remains. Each attempt to answer spends something that does not replenish. The Augur’s soul remained in Mundus; Nora’s parents were removed from that cycle. What they have already spent cannot be restored.']}), note('This is a finding available now, not information every character secretly knew last session. No test consumes the parents merely to prove it. If the Augur is actually in contact, he can give the distinction in his own words: “My soul remained here. What they have spent is gone.” Otherwise no voice from an unavailable crystal. No fluent parental goodbye, soul rescue or disguised resurrection.')])
+  ]),
+  card('GM truth — never a compulsory lore dump', paras(ns('TRUTH'))),
+  b('handout', {title: 'Gaelen’s working — the sheet Saijah holds', text: ns('WORKING CARD')}),
+  card('Concrete research tonight', [
+    'Master Conjuration is required to attempt creation; Nora already has it. That is not an automatically learned spell. Spell-creation rules are not yet a published subsystem; do not invent a single-roll unlock, AP price or quota to make this scene seem finished.',
+    'Tonight’s useful work: identify which gem/bond is being addressed, compare the five linked operations, mark where the translation preserved errors, and write a safe-closure condition. Ask the participating player what they inspect or contribute. Their actual school mastery and learned expertise determine what they can attempt; no requirement that every helper be a Master simply to keep notes.',
+    'The Augur can help analyze continuity, identification and closure. He cannot replenish parental integrity, supply missing words, craft the entire spell for them or guarantee a rescue. Reopening the channel spends the parents; disclose that cost before any voluntary test.',
+    'If they examine protection: it and the attempted replies draw on the same finite remainder. The protection still operates when the added communication closes. No new revival counter is assigned, and unknown remaining uses stay unknown. Give the observable causal finding, not an invented battery percentage.',
+    'Her grief arc continues through the living. Nora may value Gaelen while working with the party. No demand that she renounce him as the price of care. End the scene on the help the players actually offer.'
+  ]), jump('Return to the company', 'aftermath')
+], 'conversation'));
+
+// Retain already-built conditional reward scenes verbatim except navigation and
+// edition labels. These are future outcomes, never asserted as already played.
+for (const [oldKey,key,title] of [
+  ['bleeding-return:hircine','hircine','12 — Only if Saijah reaches zero'],
+  ['bleeding-return:altar','altar','13 — After shutdown: the root altar'],
+  ['bleeding-return:gear-reward','gear-reward','14 — GEAR: the earned Razor route'],
+  ['bleeding-return:greybeards','greybeards','15 — After shutdown: the Greybeards']
+]) {
+  const s = oldScene(oldKey);
+  s.id = `${prefix}:${key}`; s.title = title;
+  if (key === 'gear-reward') s.blocks.unshift(card('Get the evidence without withholding the scene', [
+    'Intact scan: Major, 6 FP, 60 feet and line of sight to a still-active anchor. Released scan: another Major, 6 FP, same range to the released array/fragments. Actual sample: Minor at reach or an ally’s actual handoff. Spend from GEAR’s actual resources. All three together grant the full officiant competence.',
+    'If the intact scan happened before shutdown, it stays recorded. A released scan after shutdown is valid; take time once immediate danger allows. If no intact reading was ever taken and all intact anchors are gone, preserve partial evidence rather than invent a scan or strip his pre-existing records. Missing evidence is not a new betrayal or loyalty debate.',
+    'The read-aloud below requires a sample actually in his hand and the full comparison completed. With partial evidence instead, GEAR tells a PC: “I need the intact reading to compare it with this.” Let players propose a real surviving source; do not announce the full reward as earned.'
+  ]));
+  if (key === 'altar') s.blocks.unshift(alert('SUCCESS ONLY: array neutralized, fighting over, Talon not traded to Hircine. If ritual completed, skip this scene. The images below are offers, not PC actions.'));
+  if (key === 'greybeards') s.blocks.unshift(alert('SUCCESS ONLY: use after actual shutdown, not after completion. Do not declare the masters dead on the failure branch; their condition remains to be learned.'));
+  if (key === 'hircine') s.blocks.unshift(alert('Give the ENTIRE price and all offered effects BEFORE asking for consent. Do not hide terms in a closed acceptance button. Read both acceptance notes aloud in plain language before she decides.'));
+  m.scenes.push(s);
+}
+
+const oldClose = oldScene('bleeding-return:close');
+const largeStory = oldClose.blocks.filter((x: any) => x.kind === 'card');
+m.scenes.push(makeScene('close', '16 — Esbern, the promises and the road', 'Close on actual results and player intentions. Do not force the next adventure.', [
+  note('Stage this when they actually reach Esbern at the bronze doors. If he has moved through play, use that position. Success and failure both reach this conversation if survivors get out.'),
+  read('Esbern stands beside his notes at the bronze doors. He looks toward the undercroft, then counts the people coming back.'),
+  say('ESBERN', 'What happened in there?'),
+  stop('Let the players report it. If a PC died, give their player room. Do not interrupt a farewell to deliver a hook.'),
+  say('ESBERN', 'I still need the Dragonstone. Without that map, I’m guessing at graves.'),
+  note('Bleak Falls remains a continuing story objective, not a newly expiring emergency. His request does not move the party. Burial, rest, companion research and other urgent obligations remain real choices.'),
+  ...largeStory,
+  b('list', {title: 'SAVE THE ACTUAL ENDING', items: [
+    'Ritual: disrupted / completed / still active at voluntary stop; final shared HP and elapsed full cycles. No claim that the combat ended merely because a transcript ended.',
+    'Gaelen and Jasper: alive/dead/escaped/captured; actual keeper survivors; actual deaths and rescues. No automatic return of a dead NPC.',
+    'Each sheet: current HP/FP, needles, paralysis and other conditions, spent powers/absorptions/potions, active substances, actual aging. Use the existing save/export; do not press Reset encounter.',
+    'Varon: permanent cure, 3 total Minors, Stage 0/practice earned, stay/leave/open and how the company treated him. Nora: working holder, Augur contact, observed findings, next research promise; no invented parent rescue.',
+    'GEAR: intact/released/sample each separate; officiant competence only if earned. Saijah: altar dedication/trade only if actually chosen. AP once on success only; collected loot only.',
+    'Mable/Balthazar/Mila and all companions accounted for. Burial promise, rest location, player-chosen next intention. New prep is not entered as played canon.'
+  ]}),
+  stop('Ask each player for a final action or next-session intention. End once those actions and the actual saves are recorded. The campaign continues beyond this ritual.'),
+  b('exit', {description: 'End tonight. Preserve the outcome and prepare the destination they actually chose.'})
+], 'resolution'));
+
+// All runtime IDs are new. No old encounter/control is adopted or overwritten.
+const oldTargets: Record<string,string> = {
+  'bleeding-return:combat':'combat', 'bleeding-return:aftermath':'aftermath', 'bleeding-return:close':'close',
+  'bleeding-return:greybeards':'greybeards', 'bleeding-return:gear-reward':'gear-reward',
+  'bleeding-return:hircine':'hircine', 'varon-free-form:cure':'varon', 'varon-free-form:aftermath':'varon'
+};
+function namespace(o: any): void {
+  if (!o || typeof o !== 'object') return;
+  if (Array.isArray(o)) { o.forEach(namespace); return; }
+  if (typeof o.id === 'string' && !o.id.startsWith(prefix)) o.id = `${prefix}:legacy:${o.id}`;
+  if (o.targetSceneId && oldTargets[o.targetSceneId]) o.targetSceneId = `${prefix}:${oldTargets[o.targetSceneId]}`;
+  Object.values(o).forEach(namespace);
+}
+namespace(m.scenes);
+m.scenes.forEach((s: any) => { s.moduleId = moduleId; s.schemaVersion = 2; });
+// Route dedicated altar/GEAR aftermath navigation back to the care hub rather
+// than silently invoking the success-only Greybeards on a failed ritual.
+for (const key of ['altar','gear-reward']) {
+  const s = m.scenes.find((x: any) => x.id === `${prefix}:${key}`);
+  for (const x of s.blocks) if (x.kind === 'exit') {
+    x.description = 'Return to aftermath; choose the earned outcome'; x.targetSceneId = `${prefix}:aftermath`;
+  }
+}
+// Legacy close cards contain historical state, not new instructions to replay.
+for (const x of largeStory) x.items = x.items.map((text: string) => text.replace('TONIGHT CLOSES FIRE B:', 'TONIGHT CLOSES THIS RITUAL:'));
+
+const all: any[] = [];
+for (const s of m.scenes) walkBlocks(s.blocks, (x: any) => all.push(x));
+const ids = new Set(m.scenes.map((s: any) => s.id));
+assert.equal(new Set(all.map(x => x.id)).size, all.length, 'Unique block ids');
+for (const x of all) if (x.kind === 'exit' && x.targetSceneId) assert(ids.has(x.targetSceneId), `Broken jump ${x.targetSceneId}`);
+assert.deepEqual(m.scenes[0].blocks[0].items, address, 'Verbatim opening address');
+assert.equal(address.length,19);
+assert(m.scenes.every((s: any) => s.enemies.length === 0), 'No fresh deployments');
+assert.equal(combat.trackers.length,0,'No invented maximum or five separate bars');
+const serialized = JSON.stringify(m);
+for (const stale of ['239','three decisions before play','N1 — Nora: the contact','Use V1 outcome fields','each unopposed round advances','During active opposition, the fight decides']) assert(!serialized.includes(stale), `Stale instruction: ${stale}`);
+const warnings = lintModuleV2(m);
+assert.deepEqual(warnings, [], 'Native module linter');
+// Boundary model: action resolution beats the final pulse. Extra turns are
+// deliberately not represented as a clock transition.
+function pulse(pool: number, remaining: number) { return pool <= 0 ? {state:'stopped',remaining} : remaining === 1 ? {state:'completed',remaining:0} : {state:'active',remaining:remaining-1}; }
+assert.equal(pulse(0,1).state,'stopped');
+assert.equal(pulse(1,1).state,'completed');
+assert.equal(pulse(75,3).remaining,2);
+assert.equal(pulse(175,2).remaining,1);
+const stem = 'The Bleeding Stair - Final Three Rounds';
+const data = '/* Generated content only: build_final_three_rounds.ts. Prior editions remain in the campaign archive. */\nimport type { CampaignModule } from "@/types/campaign";\nexport const BLEEDING_STAIR_RETURN: CampaignModule = ' + JSON.stringify(m,null,2) + ';\n';
+writeFileSync(resolve(dir, `${stem}.module.json`), JSON.stringify(m,null,2)+'\n');
+writeFileSync(resolve(dir, `${stem}.data.ts`), data);
+const report = {built:new Date().toISOString(),module:m.name,scenes:m.scenes.length,blocks:all.length,warnings,
+  checked:['Verbatim 19-bullet address first','Fresh runtime IDs / old saves untouched','No deployment/reset','All native jumps resolve','Native linter clean','No stale 239 or unopposed-only clock','Final-action zero precedes final pulse','Played Varon/Nora beats not replayed'],
+  limits:['175 is GM recollection, not recovered arithmetic','Actual sheet resources/positions and paralysis cast boundary require table confirmation','Clock implementation is explicitly new tonight: independent final pulses unless shared-zero shutdown','Browser and full app typecheck recorded separately']};
+writeFileSync(resolve(dir, `${stem}.validation.json`),JSON.stringify(report,null,2)+'\n');
+if (process.argv.includes('--install')) writeFileSync('C:/Users/fbrown/skyrim-codex/src/data/bleedingStairReturn.ts', data);
+console.log(JSON.stringify(report,null,2));

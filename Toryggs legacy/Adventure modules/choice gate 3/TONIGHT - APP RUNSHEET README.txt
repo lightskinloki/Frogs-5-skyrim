@@ -1,3 +1,15 @@
+CURRENT EDITION — DECEMBER 9, 2026
+Use TONIGHT - DECEMBER 9 GM PREP.txt and
+The Bleeding Stair - Final Three Rounds.module.json.
+The app library entry is:
+The Bleeding Stair — TONIGHT · 9 December · Three Rounds
+Address first; Ismara pickup;175 shared remaining; three full initiative cycles.
+Varon's cure and Nora's contact have ALREADY happened. Do not replay them.
+The November instructions below are an archived edition, NOT tonight's pickup.
+Do not rebuild/install their older generators over the December9 app content.
+
+==========================================================================
+ARCHIVED NOVEMBER README — RETAINED AS HISTORY
 THE BLEEDING STAIR — RETURN SESSION
 Built for November 23, 2026. Preparation, not a record of new play.
 

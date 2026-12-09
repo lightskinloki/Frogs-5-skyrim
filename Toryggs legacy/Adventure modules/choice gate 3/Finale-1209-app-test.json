@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-09T20:21:41.733Z",
+  "errors": [],
+  "checks": [
+    "Library entry opens",
+    "Address first and full",
+    "18 pages render without overflow",
+    "One shared remaining ledger, no false max",
+    "3-round field and both warning panels",
+    "Shared-zero and completion outcomes render",
+    "Varon stay/leave panels separate",
+    "Nora Augur clue and new finding visible, no contact replay",
+    "Field edits persist across navigation and reload"
+  ],
+  "limits": [
+    "Isolated test browser only",
+    "Not a real player playthrough; manual clock updates remain GM responsibility"
+  ]
+}
