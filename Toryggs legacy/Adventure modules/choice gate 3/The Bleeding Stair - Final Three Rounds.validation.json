@@ -1,18 +1,21 @@
 {
-  "built": "2026-12-09T23:25:13.094Z",
+  "built": "2026-12-09T23:29:57.245Z",
   "module": "The Bleeding Stair — TONIGHT · 9 December · Finale Ready",
   "scenes": 23,
   "blocks": 308,
   "warnings": [],
   "checked": [
     "Verbatim 19-bullet address first",
-    "Fresh runtime IDs / old saves untouched",
+    "Fresh edition / old saves untouched / existing ledger IDs retained",
     "No deployment/reset",
     "All native jumps resolve",
     "Native linter clean",
     "No stale 239 or unopposed-only clock",
     "Final-action zero precedes final pulse",
-    "Played Varon/Nora beats not replayed"
+    "Played Varon/Nora beats not replayed",
+    "Bjorn/Mila/Ylva directly linked from combat",
+    "Greybeards actively resist using reality-shaping Voice",
+    "Troll AP1 either way; shutdown adds1; total failure1/success2"
   ],
   "limits": [
     "175 is GM recollection, not recovered arithmetic",

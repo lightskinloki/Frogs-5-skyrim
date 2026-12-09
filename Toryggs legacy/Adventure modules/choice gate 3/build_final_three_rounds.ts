@@ -459,7 +459,7 @@ completedState.options[0].blocks.unshift(
   stop('Give the Lanterns the choice to accept, refuse, attack or ask questions. If they accept, ask whom he may approach and what they need. Use only his remaining resources and established healing; no full-party refill, resurrection or claim he can fix broken time. Resolve offered help before a voluntary departure. If nobody wants him to stay, proceed to the actual departure attempt.')
 );
 // The offer can defer departure; the existing exit remains only an attempt.
-completedState.options[0].blocks.splice(6,0,note('Read the departure below only when he actually attempts to leave, after accepted care or the party’s refusal. If restrained, keep him present and resolve those restraints first.'));
+completedState.options[0].blocks.splice(5,0,note('Read the departure below only when he actually attempts to leave, after accepted care or the party’s refusal. If restrained, keep him present and resolve those restraints first.'));
 
 // The reward is visible and fully explained without guessing the right question.
 fracture.blocks.splice(2,0,read('Five fragments lie along the open channels. Dust beside them rises and falls in repeated trails. Light catches each black edge several times as it turns on the stone.'));
@@ -538,7 +538,7 @@ for (const key of ['altar','gear-reward']) {
   }
 }
 // Legacy close cards contain historical state, not new instructions to replay.
-for (const x of largeStory) x.items = x.items.map((text: string) => text.replace('TONIGHT CLOSES FIRE B:', 'TONIGHT CLOSES THIS RITUAL:'));
+for (const x of largeStory) x.items = x.items.map((text: string) => text.replace('TONIGHT CLOSES FIRE B:', 'TONIGHT CLOSES THIS RITUAL:').replace('GEAR’s earned officiant competence opens the existing False Dragonborn route;', 'The Augur’s recording unlocks the False Dragonborn route in either outcome; GEAR and the Augur still need a little more data and synthesis, or the party can pursue the Mysterium Xarxes;'));
 
 const all: any[] = [];
 for (const s of m.scenes) walkBlocks(s.blocks, (x: any) => all.push(x));
@@ -570,7 +570,7 @@ const data = '/* Generated content only: build_final_three_rounds.ts. Prior edit
 writeFileSync(resolve(dir, `${stem}.module.json`), JSON.stringify(m,null,2)+'\n');
 writeFileSync(resolve(dir, `${stem}.data.ts`), data);
 const report = {built:new Date().toISOString(),module:m.name,scenes:m.scenes.length,blocks:all.length,warnings,
-  checked:['Verbatim 19-bullet address first','Fresh runtime IDs / old saves untouched','No deployment/reset','All native jumps resolve','Native linter clean','No stale 239 or unopposed-only clock','Final-action zero precedes final pulse','Played Varon/Nora beats not replayed'],
+  checked:['Verbatim 19-bullet address first','Fresh edition / old saves untouched / existing ledger IDs retained','No deployment/reset','All native jumps resolve','Native linter clean','No stale 239 or unopposed-only clock','Final-action zero precedes final pulse','Played Varon/Nora beats not replayed','Bjorn/Mila/Ylva directly linked from combat','Greybeards actively resist using reality-shaping Voice','Troll AP1 either way; shutdown adds1; total failure1/success2'],
   limits:['175 is GM recollection, not recovered arithmetic','Actual sheet resources/positions and paralysis cast boundary require table confirmation','Clock implementation is explicitly new tonight: independent final pulses unless shared-zero shutdown','Browser and full app typecheck recorded separately']};
 writeFileSync(resolve(dir, `${stem}.validation.json`),JSON.stringify(report,null,2)+'\n');
 if (process.argv.includes('--install')) writeFileSync('C:/Users/fbrown/skyrim-codex/src/data/bleedingStairReturn.ts', data);

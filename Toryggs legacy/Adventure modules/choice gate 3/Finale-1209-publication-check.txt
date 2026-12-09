@@ -1,0 +1,40 @@
+DECEMBER 9 — FINALE READY / PUBLICATION CHECK
+
+Hosted app: https://skyrim-codex.frankbrown8810.workers.dev/
+Forge entry: The Bleeding Stair — TONIGHT · 9 December · Finale Ready
+23 scenes, 308 blocks. Native lint: zero warnings. All jumps resolve.
+App typecheck and production build pass.
+
+HOSTED UI CHECK
+Cloudflare Workers Builds reported success for app commit58ea246.
+The hosted Forge library displayed the exact Finale Ready title and23 scenes.
+Opened it in Live Play; all23 scene navigation buttons opened their pages.
+Confirmed these actual rendered contents:
+- Bjorn's objection about Mila's identity.
+- Mila's wish to remember the people she loves.
+- Ylva's speaking/non-speaking form branches.
+- Greybeards holding High Hrothgar together with reality-shaping Thu'um.
+- Direct explanation of the five Tempo shards, without a question/check gate.
+- Failure1 / success2 AP, with no duplicate troll award.
+- Gaelen's request to Jasper and unconditional offer of care before departure.
+
+At desktop1440x900, all23 pages rendered without horizontal overflow.
+At the user's narrow319px in-app panel, the existing GM header extends to405px;
+this is an app-header responsive issue, not missing runsheet text. Temporary
+viewport override was reset after the test. No UI architecture was changed.
+
+The native Forge wizard's slot checklist does not recognize every rich block as
+its matching wizard field, so it displays incomplete-slot labels on some pages.
+The actual dialogue, alternatives, stops and exits are present in Live Play.
+Run the finished module there; do not replace its blocks with empty wizard slots.
+
+After UI inspection, a final content-only pass moved the departure guard before
+the departure description and updated an old GEAR closing summary. Neither adds
+or removes a scene, changes a ledger identifier, or alters an approved mechanic.
+The final main commit and hosted asset were checked separately after that push.
+
+LIMITS
+This is a content/navigation/render check, not a simulated real-player session.
+The GM still restores actual HP/FP, map positions and paralysis boundary, and
+manually marks the three full initiative cycles.175 remains the GM's recollection.
+Tonight's prepared events are not entered into the narrative as played history.
