@@ -29,13 +29,13 @@ const makeScene = (key: string, title: string, subtitle: string, blocks: any[], 
   type: kind === 'combat' ? 'combat' : kind === 'conversation' ? 'social' : 'set-piece',
   blocks, enemies: [], exits: [], tags: ['Fire B', '9 December', 'final three rounds'], schemaVersion: 2
 });
-const moduleId = 'bleeding-return:finale-2026-12-09:reward';
+const moduleId = 'bleeding-return:finale-2026-12-09:fractured-time';
 const combatSource = oldScene('bleeding-return:combat');
 const oldCombat = combatSource.blocks.find((x: any) => x.kind === 'combat').combat;
 const ref = (title: string) => structuredClone(combatSource.blocks.find((x: any) => x.kind === 'card' && x.title === title));
 
 const m: any = {
-  id: moduleId, name: 'The Bleeding Stair — TONIGHT · 9 December · Final Rewards',
+  id: moduleId, name: 'The Bleeding Stair — TONIGHT · 9 December · Fractured Time',
   badge: '9 DECEMBER · FINAL THREE ROUNDS', navTitle: 'ADDRESS → PICKUP → THREE ROUNDS → OUTCOME → CARE → ROAD',
   description: 'Post-November-30 continuation: Ismara next; shared array 175 remaining (GM recollection); Varon already cured, Nora contact already closed. Three full initiative cycles remain. New edition; prior saves untouched.',
   sourcePath: resolve(dir, 'The Bleeding Stair - Final Three Rounds.module.json'), schemaVersion: 2, tierTables: [], scenes: []
@@ -351,6 +351,39 @@ m.scenes.push(makeScene('close', '16 — Esbern, the promises and the road', 'Cl
   stop('Ask each player for a final action or next-session intention. End once those actions and the actual saves are recorded. The campaign continues beyond this ritual.'),
   b('exit', {description: 'End tonight. Preserve the outcome and prepare the destination they actually chose.'})
 ], 'resolution'));
+
+// Add the completion-only reward and consequences after building the existing
+// scenes so existing combat and ledger block identifiers do not move.
+const fracture = makeScene('fractured-time', '07C — Completion: the shards and broken time', 'Use only after the ritual completes. The reward and the global consequence both endure.', [
+  alert('FAILURE ONLY: the array completed. Temporal flow across Tamriel is broken. The same world consequence follows fighting, withdrawal, surrender or negotiation. The ritual is not weakened by damage short of shutdown.'),
+  read('The light inside the obsidian shifts. For a moment, a crack crosses the surface of one shard. It closes, then opens again.'),
+  note('There are five usable fragments, enough for the five players, distributed across the array. They must actually be recovered when accessible; do not put one in a character’s possession without their action. If the party leaves the chamber, the pieces remain at the array until events establish otherwise. The fragments are permanent items; record who has each.'),
+  stop('Let the party decide whether to examine or recover the shards. If the Augur or GEAR can actually examine them, they can explain the ability. Give the complete rules before anyone commits HP.'),
+  b('handout', {title:'Dawn Obsidian — personal Tempo', text:[
+    'A character carrying one empowered shard can choose their own personal Tempo anywhere, at the start of each turn. Choose once for that turn; this replaces the weather’s action-economy result for that bearer. The shard does not protect anyone else or make the bearer immune to other temporal effects.',
+    '1×: 1 Major and 1 Minor; no HP cost. 2×: 2 Majors and 2 Minors; pay 10 irreducible HP. 3×: 3 Majors and 3 Minors; pay 20 irreducible HP and take −4 to all rolls that turn. 4×: 4 Majors and 4 Minors; pay 30 irreducible HP and take −6 to all rolls that turn; lose the next Major.',
+    'Pay before acting. The HP cost cannot be reduced and cannot reduce you to 0 HP. Bonus Actions, Reactions and Free Actions do not multiply. After choosing 4×, your next turn is capped at 2×. Extra turns do not create extra ritual pulses. Conditions and actual action restrictions still apply.',
+    'Each shard serves its current bearer. A shard grants no extra HP and no immunity to aging, injury, or the consequences of broken time.'
+  ].join('\n\n')}),
+  note('These are the Jasper-scale prices discussed for the reward; the highest levels may be unaffordable at current HP. Higher HP later can make them possible. No additional charge, attunement quest or per-adventure limit is established.'),
+  card('Across Tamriel — GM guidance', [
+    'Time breaks down across Tamriel as soon as the ritual completes; effects are uneven across places and people. The mountain’s existing distortions were the warning, not the limit of the new condition.',
+    'Show effects through travel, food and medicine, separated loved ones, messengers and orders arriving out of sequence. Let people investigate and react. Keep the Dragon Cult, Dagon and other threats distinct; broken time can disrupt their existing plans without making them allies.',
+    'The shards control the bearer’s combat Tempo. They do not automatically synchronize the group, prevent aging, repair the Tower or erase other temporal effects. Do not impose new aging rolls or numerical penalties without an established rule.',
+    'The exact timing of wider manifestations and the Greybeards’ condition remain GM decisions. The campaign continues; do not narrate the end of Tamriel, automatic deaths or a fixed immediate global schedule.'
+  ]),
+  choices('What the party actually does', [
+    option('They reach Esbern at the bronze doors', [read('Esbern stands by the bronze doors with his notes open. He looks up as you approach.'), say('ESBERN', 'How long were you in there?'), stop('Let the party answer. Esbern experienced a different interval from theirs. Choose and record his elapsed time when this scene is run; the exact number has not been established. If he moved or cannot be here, use his actual position and condition.')]),
+    option('They reach the den and Mable’s remains', [note('Mable and Balthazar remain where events placed them. Let the players check the preserved remains and animal and decide how to honor their burial promise. Do not add a surprise aging roll or decide their condition without established play.')]),
+    option('They reach Ivarstead and the people can be met', [read('The smell of warm bread reaches the common room. A plate on the counter holds a loaf with green mold across its cut face. Beside it, a second loaf is warm to the touch.'), say('INNKEEPER', 'Klimmek came back this morning.'), note('If Klimmek is present and the actual timeline permits, he says he has been back for days. Treat both accounts as what those people experienced; do not force the party to settle the discrepancy immediately. If a character is absent or events contradict this setup, adapt the same local time discrepancy to people actually present.'), stop('Let the players question them, inspect the food, help, or choose their next destination.')])
+  ]),
+  jump('After danger: people, evidence and choices', 'aftermath'), jump('Return to Esbern and the road', 'close')
+], 'resolution');
+m.scenes.push(fracture);
+for (const key of ['completion','aftermath','close']) {
+  const scene = m.scenes.find((x:any) => x.id === `${prefix}:${key}`);
+  scene.blocks.push(jump('Completed ritual only: obsidian reward and broken time', 'fractured-time'));
+}
 
 // All runtime IDs are new. No old encounter/control is adopted or overwritten.
 const oldTargets: Record<string,string> = {
