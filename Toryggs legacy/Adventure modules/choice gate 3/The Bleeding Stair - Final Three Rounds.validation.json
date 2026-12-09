@@ -1,20 +1,18 @@
 {
-  "built": "2026-12-09T20:51:37.246Z",
-  "module": "The Bleeding Stair — TONIGHT · 9 December · Three Rounds · Companions",
-  "scenes": 22,
-  "blocks": 332,
+  "built": "2026-12-09T20:20:49.901Z",
+  "module": "The Bleeding Stair — TONIGHT · 9 December · Three Rounds",
+  "scenes": 18,
+  "blocks": 211,
   "warnings": [],
   "checked": [
     "Verbatim 19-bullet address first",
-    "Prior finale control IDs retained; separate updated module identity",
+    "Fresh runtime IDs / old saves untouched",
     "No deployment/reset",
     "All native jumps resolve",
     "Native linter clean",
     "No stale 239 or unopposed-only clock",
     "Final-action zero precedes final pulse",
-    "Played Varon/Nora beats not replayed",
-    "Bjorn/Mila/Ylva each have visible opening, spoken lines and reactions",
-    "Varon experiment includes success/equality/failure/natural20 without instant mastery"
+    "Played Varon/Nora beats not replayed"
   ],
   "limits": [
     "175 is GM recollection, not recovered arithmetic",

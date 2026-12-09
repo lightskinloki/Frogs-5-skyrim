@@ -1,19 +1,14 @@
 {
-  "at": "2026-12-09T20:52:28.063Z",
-  "url": "http://localhost:8080/",
+  "at": "2026-12-09T20:21:41.733Z",
   "errors": [],
   "checks": [
-    "Companions library edition opens",
+    "Library entry opens",
     "Address first and full",
-    "22 pages render without overflow",
+    "18 pages render without overflow",
     "One shared remaining ledger, no false max",
     "3-round field and both warning panels",
     "Shared-zero and completion outcomes render",
     "Varon stay/leave panels separate",
-    "Bjorn promise and reply panel",
-    "Mila accomplishment and lesson response",
-    "Ylva assembled/wolf conditional openings",
-    "Varon first shaping success/failure/natural20 panels separate",
     "Nora Augur clue and new finding visible, no contact replay",
     "Field edits persist across navigation and reload"
   ],
