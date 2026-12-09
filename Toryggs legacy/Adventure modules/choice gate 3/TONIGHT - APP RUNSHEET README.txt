@@ -2,7 +2,15 @@ CURRENT EDITION — DECEMBER 9, 2026
 Use TONIGHT - DECEMBER 9 GM PREP.txt and
 The Bleeding Stair - Final Three Rounds.module.json.
 The app library entry is:
-The Bleeding Stair — TONIGHT · 9 December · Three Rounds
+The Bleeding Stair — TONIGHT · 9 December · Finale Ready
+HOSTED: https://skyrim-codex.frankbrown8810.workers.dev/
+GM -> Forge -> Ready to run -> select this exact edition -> Open -> Run it for real.
+Refresh before opening. An older adopted edition remains its own saved copy.
+Do not reset the encounter; transfer actual sheet/ledger values at pickup.
+Three Gaelen-turn companion pages are linked directly from the live combat page.
+Completion branch includes active Greybeard resistance through the Voice.
+AP: troll 1 either way, plus 1 for shutdown. Failure 1 total; success 2 total.
+Count each award once and subtract any AP already recorded.
 Address first; Ismara pickup;175 shared remaining; three full initiative cycles.
 Varon's cure and Nora's contact have ALREADY happened. Do not replay them.
 The November instructions below are an archived edition, NOT tonight's pickup.

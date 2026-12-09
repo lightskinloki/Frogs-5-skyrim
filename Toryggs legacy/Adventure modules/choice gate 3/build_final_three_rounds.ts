@@ -29,13 +29,13 @@ const makeScene = (key: string, title: string, subtitle: string, blocks: any[], 
   type: kind === 'combat' ? 'combat' : kind === 'conversation' ? 'social' : 'set-piece',
   blocks, enemies: [], exits: [], tags: ['Fire B', '9 December', 'final three rounds'], schemaVersion: 2
 });
-const moduleId = 'bleeding-return:finale-2026-12-09:fractured-time';
+const moduleId = 'bleeding-return:finale-2026-12-09:ready';
 const combatSource = oldScene('bleeding-return:combat');
 const oldCombat = combatSource.blocks.find((x: any) => x.kind === 'combat').combat;
 const ref = (title: string) => structuredClone(combatSource.blocks.find((x: any) => x.kind === 'card' && x.title === title));
 
 const m: any = {
-  id: moduleId, name: 'The Bleeding Stair — TONIGHT · 9 December · Fractured Time',
+  id: moduleId, name: 'The Bleeding Stair — TONIGHT · 9 December · Finale Ready',
   badge: '9 DECEMBER · FINAL THREE ROUNDS', navTitle: 'ADDRESS → PICKUP → THREE ROUNDS → OUTCOME → CARE → ROAD',
   description: 'Post-November-30 continuation: Ismara next; shared array 175 remaining (GM recollection); Varon already cured, Nora contact already closed. Three full initiative cycles remain. New edition; prior saves untouched.',
   sourcePath: resolve(dir, 'The Bleeding Stair - Final Three Rounds.module.json'), schemaVersion: 2, tierTables: [], scenes: []
@@ -385,6 +385,135 @@ for (const key of ['completion','aftermath','close']) {
   scene.blocks.push(jump('Completed ritual only: obsidian reward and broken time', 'fractured-time'));
 }
 
+// Append the final preparation after the original block construction. Existing
+// ledger/control IDs are deliberately retained; new speeches do not delay pulses.
+const scene = (key:string) => m.scenes.find((s:any) => s.id === `${prefix}:${key}`);
+const turnGuard = 'One opportunity on Gaelen’s real turn, in the order that fits the table. Use each once, only while he and the addressed companion are present and able to respond. Pause for PCs. This is not an extra turn, a loyalty test, or a prerequisite to either ending. If the array ends early, follow the earned result instead of finishing the speeches.';
+m.scenes.push(makeScene('bjorn-turn', '06A — Gaelen’s turn: Bjorn', 'Loss, Mila, and the people he is protecting now.', [
+  alert(turnGuard),
+  read('Gaelen turns toward Bjorn.'),
+  note('Address Bjorn where he actually stands. Gaelen can see his care for Mila; he cannot know Bjorn’s undisclosed marriage or name Mable unless told of her. Delivery: an offer made to a grieving man, not a diagnosis of his entire life.'),
+  say('GAELEN', 'You’ve lost people. I can see how carefully you watch her. I want a world where you don’t have to lose anyone else.'),
+  say('BJORN', 'What happens to her? When your world comes?'),
+  stop('Let a player answer or interrupt. Bjorn means Mila’s own self and memories. If that question remains unanswered, continue below; do not require the players to ask the exact question again.'),
+  say('GAELEN', 'I don’t know what she will remember. I can’t promise she will remain as she is.'),
+  say('BJORN', 'Then I can’t let you make that choice for her.'),
+  stop('Give the players the next words or actions. Bjorn remains with the Lanterns. Gaelen hears the objection; his uncertainty is real. If asked why he continues: “I see what people endure here. I believe we can make something better.” He cannot promise continuity to win the argument.'),
+  jump('Return to the current turn and clock', 'combat')
+], 'conversation'));
+m.scenes.push(makeScene('mila-turn', '06B — Gaelen’s turn: Mila', 'Her questions concern the people she loves.', [
+  alert(turnGuard),
+  read('Mila looks from Gaelen to the person beside her.'),
+  note('Mila asks a trusted person actually beside her first. Mable’s death and her own aging are known; her mother’s private history is not material for Gaelen to reveal. If Bjorn’s exchange already answered memory, start with her care question rather than replaying the same uncertainty.'),
+  say('MILA', 'Does Mable come with us?'),
+  stop('Let the person she addresses answer. If Gaelen is asked, he says: “I don’t know what remains of us afterward.” No fabricated reunion, guarantee that Mable returns, or parental rescue.'),
+  say('MILA', 'Do we remember? Who takes care of us?'),
+  stop('Let the players answer. If they turn the question to Gaelen, or leave it with him, use his answer below. They can address her fear without solving the metaphysics.'),
+  say('GAELEN', 'I want everyone to be free of pain. I don’t know what caring for one another will look like afterward.'),
+  say('MILA', 'I want to remember them.'),
+  stop('Give the room back to the players. Mila remains with the Lanterns. She is asking for people and memories, not conducting a philosophy debate. If a previous answer changes her next question, follow that answer rather than reading through it.'),
+  jump('Return to the current turn and clock', 'combat')
+], 'conversation'));
+m.scenes.push(makeScene('ylva-turn', '06C — Gaelen’s turn: Ylva', 'The hunt, judgment, and Alfonso’s acceptance.', [
+  alert(turnGuard),
+  note('Check her actual form. She was fighting as a werewolf. Spoken lines require established speech or her own legal return to a speaking form. Do not grant wolf speech, shift her for a speech, or delay the ritual. The nonverbal branch below works if she stays transformed.'),
+  say('GAELEN', 'Rules are the bars, hunter. I am unbending them.'),
+  choices('Ylva’s actual ability to answer', [
+    option('She can speak in her present form', [
+      say('YLVA', 'The rules are what make the hunt HOLY. Prey runs, hunter chases, the fastest wins—that is the whole church. You are not freeing anything. You are pissing on the game.'),
+      stop('Let Alfonso and the others answer. Her objection belongs to her existing faith; it is not a new bargain with Hircine.'),
+      note('If judgment or her expulsion is actually raised, use the personal answer; otherwise do not tack on a second argument.'),
+      say('YLVA', 'Alfonso knows what I am. He stays. You’re looking at the whole world and deciding it isn’t good enough.'),
+      stop('Give Alfonso the next words if he wants them. Ylva’s acceptance of herself and the party’s acceptance of her remain settled.')
+    ]),
+    option('She remains a werewolf without established speech', [
+      read('Ylva turns her head toward Alfonso, then faces Gaelen again. Her lips lift from her teeth.'),
+      stop('Give Alfonso or another present player the floor. Use her actual controller’s next legal action; the gesture grants no movement, attack or new power. If nobody answers, let her refusal stand and continue the turn. Save the spoken argument for a real speaking opportunity, if one occurs.')
+    ])
+  ]),
+  note('Gaelen’s answer if needed: “I want to end the suffering. I know there are things here you love.” He does not belittle her faith or demand that Alfonso reject her. This moment does not resolve her later Hircine reckoning.'),
+  jump('Return to the current turn and clock', 'combat')
+], 'conversation'));
+const companionLinks = () => [jump('Gaelen’s turn: Bjorn — loss and Mila', 'bjorn-turn'), jump('Gaelen’s turn: Mila — memory and care', 'mila-turn'), jump('Gaelen’s turn: Ylva — the hunt and acceptance', 'ylva-turn')];
+scene('combat').blocks.splice(2,0,
+  alert('GAELEN’S THREE REMAINING TURN OPPORTUNITIES: Bjorn, Mila, Ylva. Choose their order; use each once. These happen DURING initiative, not in the aftermath. Resolve his existing incapacity and any player interruption. An early shutdown ends the circuit.'),
+  ...companionLinks(),
+  note('Before Varon’s next legal turn, tell his controller: he has THREE TOTAL Minor Actions now, subject to conditions and Tempo. Let the controller use his new ease in actual movement/actions; no scripted rescue or guaranteed attack. Shape-changing mastery still requires learning.')
+);
+scene('gaelen').blocks[1].text = 'Varon’s cure and Nora’s contact already happened. The three remaining companion exchanges are Bjorn, Mila and Ylva, one per available Gaelen turn, not a replay of earlier offers. He never asks anyone to repay his help. An earned ending interrupts preparation.';
+scene('gaelen').blocks.push(...companionLinks());
+
+// Spoken closing responses precede the previously prepared counterable exits.
+const shutdownState = scene('shutdown').blocks.find((b:any) => b.kind === 'choices');
+shutdownState.options[0].blocks.unshift(
+  read('Gaelen lowers his hand from the anchor. He looks along the broken channels.'),
+  say('GAELEN', 'All right.'),
+  stop('Hear the players. He accepts that they have stopped him; he does not pretend to agree with their judgment or demand another debate. If they let him leave, continue the departure attempt. If they restrain or attack him, use their real actions first. No protected final speech.')
+);
+const completedState = scene('completion').blocks.find((b:any) => b.kind === 'choices');
+completedState.options[0].blocks.unshift(
+  read('Gaelen lets out a breath. His shoulders lower.'),
+  say('GAELEN', 'Jasper. Let them go.'),
+  stop('Jasper’s player answers for Jasper. This is a request, not a compulsory surrender or end to combat.'),
+  say('GAELEN', 'If anyone needs help, I can stay.'),
+  stop('Give the Lanterns the choice to accept, refuse, attack or ask questions. If they accept, ask whom he may approach and what they need. Use only his remaining resources and established healing; no full-party refill, resurrection or claim he can fix broken time. Resolve offered help before a voluntary departure. If nobody wants him to stay, proceed to the actual departure attempt.')
+);
+// The offer can defer departure; the existing exit remains only an attempt.
+completedState.options[0].blocks.splice(6,0,note('Read the departure below only when he actually attempts to leave, after accepted care or the party’s refusal. If restrained, keep him present and resolve those restraints first.'));
+
+// The reward is visible and fully explained without guessing the right question.
+fracture.blocks.splice(2,0,read('Five fragments lie along the open channels. Dust beside them rises and falls in repeated trails. Light catches each black edge several times as it turns on the stone.'));
+const rewardStop = fracture.blocks.find((b:any) => b.kind === 'stop');
+rewardStop.text = 'Tell the table now: these are five recoverable permanent Tempo shards, one for each player. Read the full handout below before anyone spends HP; access to the rule does not require a check or the right question. Players still choose whether to retrieve and carry them. If danger remains, retrieval uses their actual legal actions. The visible dust is a clue, not general temporal immunity.';
+fracture.blocks.splice(fracture.blocks.indexOf(rewardStop)+1,0,
+  choices('A safe first demonstration, if they choose to handle one', [
+    option('A character retrieves and carries a shard', [
+      note('Offer a free 1× trial at that bearer’s next turn. Ask whether they choose it; never charge 10/20/30 HP to demonstrate the reward. The test uses their actual chosen action and existing injuries.'),
+      read('The dust beside the channel repeats its fall.'),
+      stop('Let the bearer choose a legal action at the stated 1× economy. Other characters keep their actual Tempo. Give the remaining costs and limits from the handout before any higher setting.')
+    ]),
+    option('They leave the fragments where they are', [note('Record the location. They remain recoverable unless later events change that. Do not place them secretly in inventories or force a return trip now.')])
+  ])
+);
+const fractureChoices = fracture.blocks.find((b:any) => b.kind === 'choices' && b.prompt === 'What the party actually does');
+fractureChoices.options[0].blocks = [jump('At their actual reunion: Esbern’s report and time discrepancy', 'close')];
+const close = scene('close');
+close.blocks.splice(2,0,
+  choices('At this first actual reunion with Esbern', [
+    option('The ritual completed', [
+      say('ESBERN', 'How long were you in there?'),
+      stop('Let the party answer before giving his interval. This occurs once, at the first reunion; skip it if already played from this page.'),
+      say('ESBERN', 'An hour passed here after that last note. I counted the pages. I thought you were coming up the stairs.'),
+      note('NEW PREP: one hour elapsed for Esbern after the completion pulse, against the party’s actual shorter extraction if that is what happened. It adds to, rather than replaces, his prior wait. If they deliberately spent an hour or more before returning, do not assert a discrepancy this evidence cannot establish; his hour is simply his report. The other prepared manifestations can show broken time. The pages are his ongoing notes, not a new cipher or hidden lead. No HP/FP, aging or cooldown reset is granted by his elapsed hour.'),
+      stop('Let them compare accounts, inspect the notes, check the stairs or ask him to accompany them. He knows what he heard and counted; he cannot already report a surveyed continent-wide chronology.')
+    ]),
+    option('The array was shut down', [note('Use his ordinary report below. No new post-completion discrepancy is added to the successful branch.')])
+  ])
+);
+
+m.scenes.push(makeScene('greybeards-completion', '15B — Completion: High Hrothgar remains', 'Only if the party actually returns to the monastery. No evacuation.', [
+  alert('The Greybeards remain at High Hrothgar. Paarthurnax remains on the Throat; do not relocate, kill or prematurely reveal him. This is a new prepared response to completion, not a record that the party visited. Preserve any different condition actually established through play.'),
+  read('Voices carry through the open inner door. The masters kneel facing the stone, speaking in measured turns. Dust lifts from a seam in the floor. At the next word it settles.', 'Arngeir braces one hand against the floor and rises. The others continue.'),
+  note('GM TRUTH: their Thu’um reshapes reality. They are actively resisting the Tower’s fall here, maintaining the monastery and their place on the mountain against the disorder. This is why they can remain. Their work does not undo the completed corruption or repair time across Tamriel. Keep the Voice directed into that work, not a casual greeting shouted at visitors. Do not invent Shout names, a new player-usable containment spell, automatic immunity, or an extra countdown.'),
+  say('ARNGEIR', 'Tell me what happened below.'),
+  stop('Hear the party’s account. If this is their first reunion with these witnesses, let them report the outcome rather than having Arngeir know who did what.'),
+  say('ARNGEIR', 'We are holding this place together. The words must continue.'),
+  stop('Give the players their next action: seek aid, ask about the mountain, accuse him, rest, or leave. He does not demand that they defend their choices to earn basic conversation.'),
+  choices('Questions and practical requests', [
+    option('They ask the masters to evacuate', [say('ARNGEIR', 'Our Voices can resist it here. We will remain.'), note('They are the people equipped to resist a Tower’s fall, not helpless evacuees. No evacuation quest, substitute monastery, transport of Paarthurnax or new mechanical containment ritual. Their continued work preserves High Hrothgar and the later summit route.')]),
+    option('They ask whether it can be repaired', [say('ARNGEIR', 'We can resist what it is doing. Tell me what you saw when it changed.'), stop('Their observations matter. Resistance and local stability are real; they are not a claim that the Tower is repaired. He can hear and preserve the report; no instant global cure, free Word, or unresearched repair quest is invented tonight.')]),
+    option('They need somewhere to tend the wounded', [say('ARNGEIR', 'Bring them inside.'), note('Ordinary shelter and a place to use their actual supplies. No victory bow, ceremonial Way-of-the-Voice admission, free scholar reward, automatic healing or resource reset. Use rest only if they actually take it under the existing rules.')])
+  ]),
+  jump('Return to companions and belongings', 'aftermath'), jump('Esbern and the chosen road', 'close')
+], 'conversation'));
+for (const key of ['completion','fractured-time','aftermath','close']) scene(key).blocks.push(jump('Completed ritual only: return to High Hrothgar', 'greybeards-completion'));
+const consequence = scene('completion').blocks.find((b:any) => b.kind === 'list');
+consequence.items[2] = 'The wider Unmaking accelerates. The Greybeards actively resist the Tower’s fall through reality-shaping Thu’um, maintaining High Hrothgar rather than evacuating. Paarthurnax remains on the Throat. Their immediate encounter is prepared in15B if the party visits. This local resistance does not reverse the ritual or repair Tamriel. No automatic death report or success-only sanctuary/scholarship reward.';
+const across = fracture.blocks.find((b:any) => b.kind === 'card');
+across.items[3] = 'Wider effects emerge through people and places actually encountered. High Hrothgar and its residents remain available in scene15B; the summit and later campaign route remain intact. Do not narrate the end of Tamriel, automatic deaths or a fixed immediate global schedule.';
+scene('greybeards').blocks[0].text = 'SUCCESS ONLY: actual shutdown. After completion use15B instead. The Greybeards stay at High Hrothgar in either outcome; use only the reward earned.';
+scene('aftermath').blocks.splice(2,0,b('list',{title:'TELL THE PLAYERS THEIR AP AWARD',items:['The troll awards 1 AP per player in either outcome. Stopping the ritual awards 1 additional AP per player. Total: 1 AP on failure, 2 AP on success. Count each award once; if the troll AP is already recorded, add only the outstanding ritual AP.']}));
+
 // All runtime IDs are new. No old encounter/control is adopted or overwritten.
 const oldTargets: Record<string,string> = {
   'bleeding-return:combat':'combat', 'bleeding-return:aftermath':'aftermath', 'bleeding-return:close':'close',
@@ -421,7 +550,12 @@ assert.equal(address.length,19);
 assert(m.scenes.every((s: any) => s.enemies.length === 0), 'No fresh deployments');
 assert.equal(combat.trackers.length,0,'No invented maximum or five separate bars');
 const serialized = JSON.stringify(m);
-for (const stale of ['239','three decisions before play','N1 — Nora: the contact','Use V1 outcome fields','each unopposed round advances','During active opposition, the fight decides']) assert(!serialized.includes(stale), `Stale instruction: ${stale}`);
+// Search human-facing text, not generated block IDs (b239 is a valid ID).
+const visible = all.flatMap(x => [x.text,x.line,x.title,x.description,...(x.paragraphs ?? []),...(x.items ?? [])]).filter(x => typeof x === 'string').join('\n');
+for (const stale of ['239','three decisions before play','N1 — Nora: the contact','Use V1 outcome fields','each unopposed round advances','During active opposition, the fight decides']) assert(!visible.includes(stale), `Stale instruction: ${stale}`);
+assert(visible.includes('Total: 1 AP on failure, 2 AP on success.'), 'Explicit corrected AP award');
+assert(scene('greybeards-completion').blocks.some((x:any) => x.kind === 'gmNote' && x.text.includes('actively resisting')), 'Greybeards actively resist with the Voice');
+for (const key of ['bjorn-turn','mila-turn','ylva-turn']) assert(scene('combat').blocks.some((x:any) => x.kind === 'exit' && x.targetSceneId === `${prefix}:${key}`), `Direct live-turn link: ${key}`);
 const warnings = lintModuleV2(m);
 assert.deepEqual(warnings, [], 'Native module linter');
 // Boundary model: action resolution beats the final pulse. Extra turns are

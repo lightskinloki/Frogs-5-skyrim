@@ -3,9 +3,9 @@ FINAL THREE ROUNDS / NEW FORGE–LIVE PLAY EDITION
 Preparation, not a record of tonight's outcomes.
 
 OPEN
-http://localhost:8080/
+https://skyrim-codex.frankbrown8810.workers.dev/
 Enter as GM -> Forge -> Ready to run ->
-The Bleeding Stair — TONIGHT · 9 December · Fractured Time -> Open -> Run it for real.
+The Bleeding Stair — TONIGHT · 9 December · Finale Ready -> Open -> Run it for real.
 Use the December 9 entry, not an older adopted November adventure.
 Opening it adopts a separate edition; it does not overwrite an old saved module.
 Do not press Reset encounter or deploy new enemies to reconstruct the pickup.
@@ -15,7 +15,10 @@ THE ORDER YOU RUN
 01: Restore the map and actual sheets, briefly recap the events that DID happen,
     announce the three-round rule, the shared pool and settled paralysis.
 02: Run initiative from Ismara. This is the working live ledger.
-03–06: References, not mandatory new scenes. Jasper / needles / weather / Gaelen.
+03–06: Jasper / needles / weather / Gaelen references.
+06A–06C: Bjorn, Mila, Ylva: one exchange on each available Gaelen turn.
+         Links are beside the live ledger. Choose order; pause for players.
+         Early shutdown interrupts these opportunities. No loyalty rerolls.
 07A: Shared zero immediately stops the array, even on the final action of round3.
 07B: Third pulse with positive shared HP completes the ritual. No extra grace round.
 07C: Completion only: five recoverable Tempo shards and time broken across Tamriel.
@@ -24,7 +27,11 @@ THE ORDER YOU RUN
 12: Hircine only on an actual new Saijah0HP trigger. Not the old doorway replay.
 13: Root altar only after disruption, danger ended, and no Talon trade.
 14: The Augur's recording unlocks the False Dragonborn route in either outcome.
-15: Greybeards only after successful disruption. Otherwise their state is unknown.
+15: Successful disruption: Greybeards and earned sanctuary/scholarship.
+15B: Completion: Greybeards actively resist with reality-shaping Thu'um at
+     High Hrothgar. They remain there, maintaining the place against disorder.
+     Paarthurnax remains on the Throat. No evacuation, new death, summit reveal
+     or reversal of the completed corruption. Ordinary aid is not a victory reward.
 16: Esbern at his real watch; hear the party's report; save and choose intentions.
 You do not run every numbered page in sequence. Use the earned branches.
 
@@ -75,7 +82,7 @@ sanctuary/scholarship, not an instant Shout or uncollected loot.
 
 Completion is a real loss of this local objective, not an instant campaign-ending
 erasure. Corruption spreads; no victory altar or Greybeard reward. Their current
-condition must be discovered rather than narrated dead from another room. No new
+resistance is encountered if the party visits, not narrated from another room. No new
 completion-damage blast is invented. The known stairs remain an exit. Help already
 given, retained notes and earned observations remain real on the failure branch.
 
@@ -85,14 +92,21 @@ HP), 3x (3/3, 20 HP, -4 to rolls), or 4x (4/4, 30 HP, -6 to rolls, lose next
 Major). Pay first; cannot reduce user to 0. Bonus/Free/Reactions do not multiply.
 The turn after 4x is capped at 2x. Usable anywhere after time breaks; this does
 not grant general immunity to temporal effects. Full handout is in scene 07C.
-Esbern's elapsed time and the Greybeards' condition remain to be chosen. Ivarstead
-has a prepared uneven-time scene if events allow the party to encounter it.
+At the first reunion after completion, Esbern experienced one hour after the final
+note; compare that with the party's actual elapsed extraction. Do not replace his
+prior wait or reset resources. If the party really lingered that long, do not
+claim this particular report proves a discrepancy. Other manifestations remain.
+Ivarstead has a prepared uneven-time scene if events allow the party to encounter it.
 
 Gaelen is sincere throughout. He gives help without requiring gratitude, loyalty,
 forgiveness or support for his ritual. He admits he cannot guarantee remembered,
-separate selves survive. No fresh recruitment tour is needed in these three rounds.
+separate selves survive. The remaining turns address Bjorn, Mila and Ylva without
+replaying Varon or Nora. The questions are about present relationships and beliefs.
 Quiet Wish only if it has not already been heard. Let an earned victory interrupt
 any planned dialogue. No protected departure or resurrection for a final speech.
+On completion he asks Jasper to let them go, offers care without a price, and stays
+if help is accepted. Jasper's player decides for Jasper. On shutdown he accepts
+their refusal, hears their response, and attempts his counterable departure.
 
 Varon: have the present conversation. Does the party respect his choice and offer
 practical support? If he stays, his respect for Gaelen remains. If he leaves, he
@@ -136,11 +150,14 @@ authored preparation, not statements that those events have already happened.
 
 VERIFICATION
 Native module lint: zero warnings; unique block IDs; all scene jumps resolve.
-Fresh runtime IDs and module ID protect older saved encounters.
-Isolated browser: all18 scenes render without horizontal overflow; opening address
+Fresh edition ID protects older saved encounters; existing ledger block IDs remain
+stable within the current builder. Earlier isolated browser test: all18 scenes then
+present rendered without horizontal overflow; opening address
 first; HP/round fields persist after navigation/reload; both ending pages and
 separate Varon branches tested; Nora clue and finding visible without replay.
-Typecheck and production build pass. Browser test is NOT a real-player playthrough.
+That earlier test is not proof of the newly added pages. Current edition has23
+scenes; see the current validation/publication report for fresh checks. A browser
+test is NOT a real-player playthrough.
 
 Branch walkthrough performed against the actual content:
 1. Counter-tone100 then another legal100:175->75->0; immediate shutdown; no third
