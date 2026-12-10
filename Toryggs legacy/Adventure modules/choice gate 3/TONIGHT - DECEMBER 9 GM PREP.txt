@@ -5,7 +5,7 @@ Preparation, not a record of tonight's outcomes.
 OPEN
 https://skyrim-codex.frankbrown8810.workers.dev/
 Enter as GM -> Forge -> Ready to run ->
-The Bleeding Stair — TONIGHT · 9 December · Finale Ready -> Open -> Run it for real.
+The Bleeding Stair — TONIGHT · 9 December · Finale & Aftermath -> Open -> Run it for real.
 Use the December 9 entry, not an older adopted November adventure.
 Opening it adopts a separate edition; it does not overwrite an old saved module.
 Do not press Reset encounter or deploy new enemies to reconstruct the pickup.
@@ -24,6 +24,8 @@ THE ORDER YOU RUN
 07C: Completion only: five recoverable Tempo shards and time broken across Tamriel.
 08: Retreat and rescue support when needed. Do not invent a locked exit or a TPK.
 09–11: Immediate care, Varon's own decision, Nora's next research step with the Augur.
+09B: Esbern at the bronze doors as they leave the undercroft. First reunion only.
+09C: Back through the vault to the upper den: casket, Balthazar, Bjorn and Mila.
 12: Hircine only on an actual new Saijah0HP trigger. Not the old doorway replay.
 13: Root altar only after disruption, danger ended, and no Talon trade.
 14: The Augur's recording unlocks the False Dragonborn route in either outcome.
@@ -32,7 +34,8 @@ THE ORDER YOU RUN
      High Hrothgar. They remain there, maintaining the place against disorder.
      Paarthurnax remains on the Throat. No evacuation, new death, summit reveal
      or reversal of the completed corruption. Ordinary aid is not a victory reward.
-16: Esbern at his real watch; hear the party's report; save and choose intentions.
+16: Departure arrangements and the continuing Dragonstone request. The first
+    Esbern reunion is09B; do not replay it here. Continue into the descent next.
 You do not run every numbered page in sequence. Use the earned branches.
 
 WHAT YOU HAVE TO REMEMBER
@@ -155,7 +158,7 @@ stable within the current builder. Earlier isolated browser test: all18 scenes t
 present rendered without horizontal overflow; opening address
 first; HP/round fields persist after navigation/reload; both ending pages and
 separate Varon branches tested; Nora clue and finding visible without replay.
-That earlier test is not proof of the newly added pages. Current edition has23
+That earlier test is not proof of the newly added pages. Current edition has25
 scenes; see the current validation/publication report for fresh checks. A browser
 test is NOT a real-player playthrough.
 
@@ -176,6 +179,8 @@ Branch walkthrough performed against the actual content:
 FILES / REBUILD
 build_final_three_rounds.ts is the December9 content build. Do NOT run the old
 build_return_session.ts or build_continuation_review.ts over tonight's app data.
+build_finale_aftermath.ts supplies the expanded scenes, response branches and
+descent handoff; it is imported by the main build, not a separate installer.
 bun "Toryggs legacy/Adventure modules/choice gate 3/build_final_three_rounds.ts"
 generates the portable .module.json/.data.ts/.validation.json in this folder.
 The --install flag also writes the generated module to:

@@ -2,11 +2,16 @@ CURRENT EDITION — DECEMBER 9, 2026
 Use TONIGHT - DECEMBER 9 GM PREP.txt and
 The Bleeding Stair - Final Three Rounds.module.json.
 The app library entry is:
-The Bleeding Stair — TONIGHT · 9 December · Finale Ready
+The Bleeding Stair — TONIGHT · 9 December · Finale & Aftermath
 HOSTED: https://skyrim-codex.frankbrown8810.workers.dev/
 GM -> Forge -> Ready to run -> select this exact edition -> Open -> Run it for real.
 Refresh before opening. An older adopted edition remains its own saved copy.
 Do not reset the encounter; transfer actual sheet/ledger values at pickup.
+This edition expands the aftermath into full runnable scenes. Select this name,
+not the earlier adopted Finale Ready copy. Existing saved editions are preserved.
+09B is the first Esbern reunion at the bronze doors;09C is the upper den.
+16 now prepares departure rather than ending the session. Descent/introspection
+is the next writing pass; the GM's permission to narrate feelings applies there.
 Three Gaelen-turn companion pages are linked directly from the live combat page.
 Completion branch includes active Greybeard resistance through the Voice.
 AP: troll 1 either way, plus 1 for shutdown. Failure 1 total; success 2 total.

@@ -2,6 +2,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import assert from 'node:assert/strict';
+import { completeAftermath } from './build_finale_aftermath';
 import { lintModuleV2, walkBlocks } from 'C:/Users/fbrown/skyrim-codex/src/utils/sceneBlocks';
 
 const dir = 'C:/Users/fbrown/Projects/Frogs-5-skyrim/Toryggs legacy/Adventure modules/choice gate 3';
@@ -29,13 +30,13 @@ const makeScene = (key: string, title: string, subtitle: string, blocks: any[], 
   type: kind === 'combat' ? 'combat' : kind === 'conversation' ? 'social' : 'set-piece',
   blocks, enemies: [], exits: [], tags: ['Fire B', '9 December', 'final three rounds'], schemaVersion: 2
 });
-const moduleId = 'bleeding-return:finale-2026-12-09:ready';
+const moduleId = 'bleeding-return:finale-2026-12-09:aftermath';
 const combatSource = oldScene('bleeding-return:combat');
 const oldCombat = combatSource.blocks.find((x: any) => x.kind === 'combat').combat;
 const ref = (title: string) => structuredClone(combatSource.blocks.find((x: any) => x.kind === 'card' && x.title === title));
 
 const m: any = {
-  id: moduleId, name: 'The Bleeding Stair — TONIGHT · 9 December · Finale Ready',
+  id: moduleId, name: 'The Bleeding Stair — TONIGHT · 9 December · Finale & Aftermath',
   badge: '9 DECEMBER · FINAL THREE ROUNDS', navTitle: 'ADDRESS → PICKUP → THREE ROUNDS → OUTCOME → CARE → ROAD',
   description: 'Post-November-30 continuation: Ismara next; shared array 175 remaining (GM recollection); Varon already cured, Nora contact already closed. Three full initiative cycles remain. New edition; prior saves untouched.',
   sourcePath: resolve(dir, 'The Bleeding Stair - Final Three Rounds.module.json'), schemaVersion: 2, tierTables: [], scenes: []
@@ -513,6 +514,8 @@ const across = fracture.blocks.find((b:any) => b.kind === 'card');
 across.items[3] = 'Wider effects emerge through people and places actually encountered. High Hrothgar and its residents remain available in scene15B; the summit and later campaign route remain intact. Do not narrate the end of Tamriel, automatic deaths or a fixed immediate global schedule.';
 scene('greybeards').blocks[0].text = 'SUCCESS ONLY: actual shutdown. After completion use15B instead. The Greybeards stay at High Hrothgar in either outcome; use only the reward earned.';
 scene('aftermath').blocks.splice(2,0,b('list',{title:'TELL THE PLAYERS THEIR AP AWARD',items:['The troll awards 1 AP per player in either outcome. Stopping the ritual awards 1 additional AP per player. Total: 1 AP on failure, 2 AP on success. Count each award once; if the troll AP is already recorded, add only the outstanding ritual AP.']}));
+
+completeAftermath(m,{makeScene,prefix});
 
 // All runtime IDs are new. No old encounter/control is adopted or overwritten.
 const oldTargets: Record<string,string> = {
