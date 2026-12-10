@@ -1,0 +1,72 @@
+DECEMBER 9 -- NEXT CHOICE GATE
+Forward preparation, not played narrative. New delivery design authorized:
+"do it quick. how do they discover each thing how does this happen"
+
+HOW IT HAPPENS
+After the actual descent and immediate care, at a real road stop near Ivarstead,
+one courier offers two public appeals and a letter addressed to Davinia.
+The courier is travelling below the mountain, following the last reported road.
+No tracking of the secret vault, no synchronized trio of arrivals, no restored inn.
+If they bypass the town, the next actual road stop serves. If they stay on the
+mountain, defer physical delivery. No forced movement or automatic rest.
+
+17 gives each public appeal aloud and in full. Markarth asks for help holding
+the gates; a College apprentice asks outside mages to investigate the Eye's
+disturbances and restricted entry. Neither writer knows the concealed villain.
+Valerius's sealed summons goes to Davinia's current controller. Its sender and
+Blue Palace destination are disclosed by the delivery instruction even if she
+keeps the letter private; the terms are hers to share. No forced opening.
+
+18 gives the fourth option: Esbern still needs the Dragonstone at Bleak Falls.
+They choose a road and their practical arrangements. No city falls, companion
+departs, or extra AP is awarded because they click an option. The selected
+adventures are future preparation, not contained inside this choice scene.
+
+SOURCE CHECKS
+campaign detail/regularly updated:52-54:
+"Fire A: Siege of the Reach (Markarth)"
+"Fire B: The Silent Academy (Winterhold)"
+"Fire C: The Blood of a Prince (Solitude)"
+Lines55-57 and140-142 establish Otar's siege, College crisis, and Valerius's
+court/claim ambitions. The header explicitly labels this historical planning:
+use it as the next-gate design, not evidence the crises already happened.
+
+factions/new mythic dawn:219-221:
+"currently embedded within the College of Winterhold under a false identity"
+"Sildonia is aware of Ancano. She views him as a useful distraction"
+The apprentice cannot expose Sildonia or turn the Thalmor/Dawn into allies.
+
+FIRE_B_module.md:630:
+"You will be at the Blue Palace, in Solitude, by the eighth of Sun's Height."
+Line591 gives the SAME date on the Ismara-reveal branch. Reuse the date without
+inventing a new countdown or claiming every prepared audience line was played.
+
+The Narrative/chapter26: the town has ten residents sheltering in a barricaded
+inn, endangered in daylight and at night. It is not a restored safe tavern.
+chapter27 opening: "the cart locked in the stable, crystal now".
+Neither delivery nor decision silently recovers it or changes survivors.
+
+GM current instruction: three emergency choices plus Bleak Falls as a fourth;
+the Dragonstone persists as a story objective rather than expiring on delay.
+The fictional calendar, not real-world session dates, governs the summons.
+
+WHOLE SCENE AND DIALOGUE CHECK (WRITING GUIDE IX.0-8)
+Whole departure scene reread before editing: it establishes the upper-mountain
+arrangements, with descent still to be played. The new gate is downstream.
+0 PASS: visible papers and courier actions; interpretations are GM-only.
+1 PASS: courier consistently reports documents rather than claiming eyewitness.
+2 PASS: appeals request help; nobody reprimands the party.
+3 PASS: in-world messages; staging/production instructions stay GM-only.
+4 PASS: no performance interrupted by self-commentary.
+5 PASS: plain requests rather than reversal stingers or moral punchlines.
+6 PASS: no invented retelling of the Lanterns' deeds or hidden knowledge.
+7 PASS: courier completes delivery; authors seek defense/investigation/attendance;
+Esbern seeks the stone. Each speaker has an immediate purpose.
+8 PASS: nobody narrates the rhetorical justification for their own line.
+
+VALIDATION
+27 native scenes,507 blocks, zero native lint warnings; every jump resolves.
+App typecheck and production build passed. Existing combat block compared with
+committed baseline: identical. New module identity preserves adopted old saves.
+These checks are not a real-player playthrough or a new browser-rendering test.
+GitHub/publication verification is reported separately after publication.

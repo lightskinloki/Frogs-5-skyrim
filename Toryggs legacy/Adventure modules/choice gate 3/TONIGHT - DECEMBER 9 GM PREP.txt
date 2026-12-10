@@ -5,7 +5,7 @@ Preparation, not a record of tonight's outcomes.
 OPEN
 https://skyrim-codex.frankbrown8810.workers.dev/
 Enter as GM -> Forge -> Ready to run ->
-The Bleeding Stair — TONIGHT · 9 December · Finale & Aftermath -> Open -> Run it for real.
+The Bleeding Stair — TONIGHT · 9 December · Finale, Aftermath & Three Fires -> Open -> Run it for real.
 Use the December 9 entry, not an older adopted November adventure.
 Opening it adopts a separate edition; it does not overwrite an old saved module.
 Do not press Reset encounter or deploy new enemies to reconstruct the pickup.
@@ -36,6 +36,12 @@ THE ORDER YOU RUN
      or reversal of the completed corruption. Ordinary aid is not a victory reward.
 16: Departure arrangements and the continuing Dragonstone request. The first
     Esbern reunion is09B; do not replay it here. Continue into the descent next.
+17: After the descent, at the first actual road stop: courier with Markarth's
+    public appeal, the College apprentice's appeal, and Valerius's private summons.
+    Read all public hooks; private terms belong to Davinia's current controller.
+18: Decide among Markarth, Winterhold, Solitude, and the continuing Bleak Falls
+    objective. Record their choice, replies, route, care and burial arrangements.
+    The choice gate is built; individual descent introspection is still separate.
 You do not run every numbered page in sequence. Use the earned branches.
 
 WHAT YOU HAVE TO REMEMBER
@@ -159,7 +165,8 @@ present rendered without horizontal overflow; opening address
 first; HP/round fields persist after navigation/reload; both ending pages and
 separate Varon branches tested; Nora clue and finding visible without replay.
 That earlier test is not proof of the newly added pages. Current edition has25
-scenes; see the current validation/publication report for fresh checks. A browser
+scenes in that earlier edition; the Three Fires edition now has27. Its content
+lint/typecheck/production build are separate from that earlier browser test. A browser
 test is NOT a real-player playthrough.
 
 Branch walkthrough performed against the actual content:
@@ -181,6 +188,7 @@ build_final_three_rounds.ts is the December9 content build. Do NOT run the old
 build_return_session.ts or build_continuation_review.ts over tonight's app data.
 build_finale_aftermath.ts supplies the expanded scenes, response branches and
 descent handoff; it is imported by the main build, not a separate installer.
+build_next_three_fires.ts appends the courier delivery and four-road decision.
 bun "Toryggs legacy/Adventure modules/choice gate 3/build_final_three_rounds.ts"
 generates the portable .module.json/.data.ts/.validation.json in this folder.
 The --install flag also writes the generated module to:

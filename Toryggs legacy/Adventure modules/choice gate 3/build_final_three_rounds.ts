@@ -30,14 +30,14 @@ const makeScene = (key: string, title: string, subtitle: string, blocks: any[], 
   type: kind === 'combat' ? 'combat' : kind === 'conversation' ? 'social' : 'set-piece',
   blocks, enemies: [], exits: [], tags: ['Fire B', '9 December', 'final three rounds'], schemaVersion: 2
 });
-const moduleId = 'bleeding-return:finale-2026-12-09:aftermath';
+const moduleId = 'bleeding-return:finale-2026-12-09:three-fires';
 const combatSource = oldScene('bleeding-return:combat');
 const oldCombat = combatSource.blocks.find((x: any) => x.kind === 'combat').combat;
 const ref = (title: string) => structuredClone(combatSource.blocks.find((x: any) => x.kind === 'card' && x.title === title));
 
 const m: any = {
-  id: moduleId, name: 'The Bleeding Stair — TONIGHT · 9 December · Finale & Aftermath',
-  badge: '9 DECEMBER · FINAL THREE ROUNDS', navTitle: 'ADDRESS → PICKUP → THREE ROUNDS → OUTCOME → CARE → ROAD',
+  id: moduleId, name: 'The Bleeding Stair — TONIGHT · 9 December · Finale, Aftermath & Three Fires',
+  badge: '9 DECEMBER · FINALE & NEXT GATE', navTitle: 'ADDRESS → PICKUP → THREE ROUNDS → OUTCOME → CARE → THREE FIRES',
   description: 'Post-November-30 continuation: Ismara next; shared array 175 remaining (GM recollection); Varon already cured, Nora contact already closed. Three full initiative cycles remain. New edition; prior saves untouched.',
   sourcePath: resolve(dir, 'The Bleeding Stair - Final Three Rounds.module.json'), schemaVersion: 2, tierTables: [], scenes: []
 };

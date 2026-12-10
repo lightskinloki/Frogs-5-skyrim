@@ -1,5 +1,6 @@
 // Runnable aftermath expansion. Future preparation, not a record of play.
 // Called after the established finale is built; existing combat IDs stay stable.
+import { addNextThreeFires } from './build_next_three_fires';
 export function completeAftermath(m:any, api:any) {
   const { makeScene, prefix } = api;
   let sequence = 0;
@@ -421,4 +422,5 @@ export function completeAftermath(m:any, api:any) {
   beforeExits(scene('completion'),[jump('At the bronze doors, when they actually leave','esbern-reunion')]);
   const order=['address','pickup','combat','jasper','needles','rules','gaelen','bjorn-turn','mila-turn','ylva-turn','shutdown','completion','fractured-time','withdrawal','aftermath','varon','nora','hircine','altar','gear-reward','esbern-reunion','den-return','greybeards','greybeards-completion','close'];
   m.scenes.sort((a:any,c:any)=>order.indexOf(a.id.slice(prefix.length+1))-order.indexOf(c.id.slice(prefix.length+1)));
+  addNextThreeFires(m,{makeScene,prefix});
 }
