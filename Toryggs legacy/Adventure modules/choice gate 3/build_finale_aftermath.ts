@@ -141,6 +141,7 @@ export function completeAftermath(m:any, api:any) {
   const nora=scene('nora');
   const noraTruth=nora.blocks.find((x:any)=>x.kind==='card'&&x.title.startsWith('GM truth'));
   const noraWorking=nora.blocks.find((x:any)=>x.kind==='handout');
+  noraWorking.text=noraWorking.text.replace(', described in PROCEDURE.', '. Maintaining it requires continued touch. Releasing the gem, losing consciousness, or using a Major for something else closes the added channel. No additional FP upkeep is charged.');
   const noraResearch=nora.blocks.find((x:any)=>x.kind==='card'&&x.title==='Concrete research tonight');
   nora.blocks=[
     read('Nora holds one of the stones at her throat between her finger and thumb. She lets it rest against her chest and turns toward Saijah.'),

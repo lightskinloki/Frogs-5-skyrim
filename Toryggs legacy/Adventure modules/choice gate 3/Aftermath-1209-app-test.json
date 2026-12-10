@@ -1,0 +1,29 @@
+{
+  "edition": "The Bleeding Stair — TONIGHT · 9 December · Finale & Aftermath",
+  "hostedUrl": "https://skyrim-codex.frankbrown8810.workers.dev/",
+  "renderedAppCommit": "433e2b40ad489b3d1fb13d8dc1609f5a59baf09b",
+  "scenes": 25,
+  "nativeBlocks": 458,
+  "nativeWarnings": [],
+  "checks": [
+    "Cloudflare deployment completed successfully; matching production asset served",
+    "New library edition loads without replacing the older adopted Finale Ready module",
+    "All 25 scene buttons open the expected scene; first-address snapshot explicitly reconfirmed",
+    "All 25 pages fit at desktop1440x900; temporary viewport override reset",
+    "Varon safe-practice control opens nested outcomes; Success displays ear change and daily study limit",
+    "Nora has a playable notes/research path without the Augur crystal",
+    "Nora's full five-operation working and new research worksheet render inline",
+    "Esbern early-arrival option keeps the real remaining clock and forbids a premature post-pulse hour",
+    "Departure page preserves the descent feelings exception and does not force session end or Ivarstead arrival",
+    "Full combat block compared with committed baseline and remained identical",
+    "Native lint, unique IDs, scene links, app typecheck and production build pass"
+  ],
+  "finalTextCleanup": "A leftover source-document PROCEDURE pointer in Nora's inherited reference was replaced by the complete established touch/closure/upkeep instructions after UI inspection. This changes no scene, control or mechanic.",
+  "limits": [
+    "This is a content and hosted renderer/control check, not a real-player playthrough",
+    "Actual saved sheet resources, positions and paralysis boundary still govern the pickup",
+    "The descent introspection is the next writing pass, not silently authored here",
+    "The existing Forge wizard slot checklist undercounts some rich native blocks; actual content was inspected in Live Play",
+    "The existing narrow-panel GM-header overflow is unchanged; desktop runsheet rendering was checked"
+  ]
+}
