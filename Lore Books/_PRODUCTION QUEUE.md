@@ -38,6 +38,18 @@ Conjuration, Alteration (see Tier 4, now built) · Umbra (artifact) · Atronachs
 
 ---
 
+## ACTIVE WORKING DRAFT -- CATALYTIC INFUSION (December 22, 2026)
+
+- [ ] **On Catalytic Infusion of Summoned Bodies**
+  - Approved method and ethical ruling: `GM Guide/Catalytic Atronach Infusion.txt`.
+  - Book prose: `scratch/On Catalytic Infusion of Summoned Bodies (book working).txt`.
+  - Proposed voices: Ithendar Vael with an unassigned alchemical countervoice.
+    Attribution, provenance and discovery remain proposals for GM review.
+  - Separate text; no continuation or new historical trial is added to Wren's notebook.
+  - Not yet a final styled DOCX, placed book, complete recipe or new spell/stat block.
+
+---
+
 ## TIER 1 — THE SIX NAMED BOOKS (most plot-load-bearing; build first)
 
 - [ ] **1. The Amulet of Kings / Dragonfires / Akatosh's Covenant**

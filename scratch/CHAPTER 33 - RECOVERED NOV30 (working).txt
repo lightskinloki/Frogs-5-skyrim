@@ -1,0 +1,655 @@
+CHAPTER 33 - RECOVERED NOV30
+WORKING RECONSTRUCTION FOR PARENT REVIEW; NOT CANON
+Recovered session received 30 November 2026
+
+=====================================================================
+I. SOURCES, READING BOUNDARY, AND USE
+=====================================================================
+
+Read end to end for this reconstruction:
+- Toryggs legacy/AI_README
+- AI_REASONING_PATTERNS.md
+- Toryggs legacy/WRITING GUIDE
+- Toryggs legacy/The Narrative/chapter 31.txt
+- Toryggs legacy/The Narrative/chapter 32.txt
+- Toryggs legacy/recordings/2026-11-30-bleeding-stair/CAPTURE NOTES.txt
+- Toryggs legacy/recordings/2026-11-30-bleeding-stair/RETRANSCRIPTION STATUS.txt
+- Both entire recovered text transcripts in that recording directory.
+
+P1 = audio_retranscription_parakeet.txt, 0.00-2310.00 seconds.
+P2 = audio_retranscription_parakeet_part2.txt, 2310.00-8130.15 seconds.
+Line references below are one-based physical text-file lines, including
+blank lines. Timestamps are absolute seconds in the saved audio. They are
+not wall-clock times and do not reset at the start of P2.
+
+The status file verifies decoder completion to the saved audio endpoint,
+8130.15 seconds. It explicitly says this does not certify ASR wording,
+speaker identity, or completeness of the evening. No audio was listened
+to for this reconstruction. This is a text-evidence draft, with those
+limits preserved. The JSONL files were not used as independent evidence;
+they are another representation of the same automatic decoding.
+
+CAPTURE NOTES describes raw_live_transcript.txt as a weak, generic-label
+capture with gaps, covering visible wall-clock timestamps 21:08:36 to
+23:23:58. That raw file was not used to supply missing events or speakers.
+The capture notes and status were read; this draft uses the recovered
+text, rather than claiming a new reconciliation of the raw live copy.
+
+Chapter 31 was read before Chapter 32. Chapter 32:109 says, "The fight
+remains unresolved"; :110 says, "Davinia remains the active character at
+the surface." That is the earlier chapter's boundary, not a prohibition
+on the newly recorded change of driver. P1:66 explicitly says, "You've
+chosen to maintain concentration on your telekinesis spells by allowing
+Ismar to drive." P1:76 supplies GEAR's recognition: "Lady Ismara, you
+have returned." P2:416 independently names Ismara in the Firestorm band.
+This draft changes the active identity only at that recorded transition.
+
+The opening 0-240 seconds largely recaps the existing disagreement.
+P1:18 says, "We're not in we're not in play"; :26 says, "I'm like
+recapping his argument in like quick terms." It is not a new Kynareth
+conversation, new divine command, or new scene of Gaelen persuading them.
+
+No prepared scene, module branch, character-sheet possibility, or later
+aftermath is used as evidence that an event occurred. This is a chronicle
+of played actions, not prep assigning future player actions. No new
+direct character dialogue is scripted. Quotations below are raw source
+evidence, not polished dialogue for performance.
+
+=====================================================================
+II. CHRONOLOGICAL SOURCE AND UNCERTAINTY LEDGER
+=====================================================================
+
+This ledger covers the whole recovered span. Chatter and rules arguments
+are identified so they cannot quietly become fictional events. Quotes
+retain ASR spelling. A quoted fragment alone does not certify a speaker.
+
+P1 0-240; lines 4-34. OPENING RECAP.
+"you guys were fighting"; "recapping his argument". Discussion revisits
+Saijah's reading of the land, Kynareth communicating through signs, and
+Gaelen's claim of direct Daedric speech. The table expressly distinguishes
+recap from play. Do not stage a second patron encounter or put all this
+material in new Gaelen dialogue. No new divine speech is established.
+
+P1 240-405; lines 36-56. TABLE CHAT / FINDING THE PICKUP.
+Food, clothes, cards, shopping, and whose turn. At 285-300, "you guys are
+still fighting. She's down." No recoverable new attack causes that state.
+
+P1 405-495; lines 58-68. DRIVER / DOWNED PICKUP.
+"You just went down"; "allowing Ismar to drive"; "won't have to
+reestablish control once you are up." The ruling preserves concentration,
+not permission to manipulate objects while unconscious. The recording
+does not supply a new blow, attacker, damage total, or scene of Davinia
+negotiating the handover. Do not invent one to bridge Chapter 32.
+
+P1 495-585; lines 70-80. GEAR REVIVES HER; BARGAIN CARRIES OVER.
+"Gear is gonna give me ... a greater HP"; "16"; "She's up"; "Lady
+Ismara"; "Your counterpart made some assurances"; "help me find the fate
+of my people." Potion use and Ismara's return are clear. GEAR asks that
+Davinia's undertaking be upheld. A complete reply is not cleanly decoded.
+The prose does not invent a fresh oath from Ismara.
+
+P1 585-705; lines 82-96. ITEM-RECHARGE LOOKUP.
+"recharge a magical item"; "25% of its maximum charge". Discussion
+supports a recharge request. The ASR "33 FPS" is unreliable; do not turn
+it into a verified 33-FP expenditure. Later P2:374 mentions charging
+gloves, but the corrected name and exact charges remain unclear. No
+specific item or resource deduction is asserted in the chapter.
+At 645-675 the GM says "five minute timer for our turns." This is table
+pacing, not a five-minute ritual clock or a new actual ten-minute limit.
+
+P1 705-930; lines 98-126. ISMARA MOVES AND RAISES DUST.
+"still floating 2 feet up"; "move over here and land"; "slap the ground";
+"dust and debris"; "You got them all"; "obscure myself." Guile and Magic
+rolls are discussed and succeed. The later geometry ruling fixes the
+controlled area as ten feet by ten feet / two by two map squares. Avoid
+the malformed phrase "Ten cubic square space" as literal geometry.
+Movement and dust control are played; exact ending map coordinates are
+not recoverable from text. No invented color, vortex, or new damage.
+
+P1 930-1065; lines 128-144. TELEKINETIC IMPACT.
+"I knock that into Jasper"; "not enough to actually do damage to you."
+Nearby names and miniature positions are discussed. The identity of the
+object or person thrown is not securely resolved; Varon is considered,
+and a later backward reference also mentions a thrown body. The prose
+keeps the projectile unnamed. The stated flesh-protection number changes
+in discussion; do not publish a new DR total from this passage.
+
+P1 1065-1140; lines 146-154. TURN HANDOFF / TABLE CHAT.
+Timer and turn order. No new recoverable fictional event.
+
+P1 1140-1230; lines 156-166. BOW ATTACK / SLOW.
+"glass bow"; "incinerate"; "Quick shot". Major/minor action discussion
+continues into the simultaneous Varon exchange. Later corrected total
+appears at 1395-1440. Saijah is the likely archer, consistent with the
+bow and flight, but no secure speaker label identifies her here. The
+prose uses a company-level account rather than relying on that inference.
+
+P1 1230-1380; lines 168-186. VARON BINDS JASPER / FLESH DEFENSE.
+"You've been wrapped up"; "Varon has ... ability where flesh spells don't
+work against him"; "just for that one attack". The lash/binding and an
+attack bypassing the flesh protection are supported. Reaction discussion
+does not establish a permanent dispel or removal of Jasper's armor for
+all subsequent attacks. Exact weapon name is garbled. Later P2 identifies
+a physical chain/binding; do not invent a special visual appearance.
+
+P1 1380-1590; lines 188-214. CORRECTION / FIRE RETALIATION.
+"36 damage" supersedes "Thirty nine"; "steel arrow, which ignores DR";
+"lose your next minor action"; "flutter behind"; "Jasper's on fire";
+"It's called dead zone. Disadvantage". Jasper uses Ancestor's Wrath and
+the table discusses fire reaching Varon through the melee lash despite
+distance. Exact final HP loss to Varon is not established: initial fire
+is said to be ignored and Burning discussed separately. The prose records
+retaliatory fire without an invented damage result or death.
+
+P1 1590-1830; lines 216-246. GM-OPERATED ALLIED LIGHTNING.
+"May I play for you? Yes"; "Chain lightning"; "dual cast"; "pour the
+excess into this here." A defender is struck and excess reaches an
+anchor. The operator appears to be playing Alfonso, but the target and
+speaker labels remain insufficient for a secure named attribution from
+the recovered text alone. This draft keeps the caster unnamed. Several
+damage/FP values are discussed and revised. No fabricated net loss or
+remaining shared-anchor HP follows from them.
+
+P1 1830-1890; lines 248-254. YLVA / ORION'S CONFINEMENT.
+"Yilba is gonna cleave ... this guy that just got zapped into that";
+"Zach is frozen." Ylva attacks through the defender toward the array.
+The pronouns and totals do not establish a named defender's death here.
+Orion's continuing lost turn agrees with Chapter 32's confinement; do
+not invent a second new shell cast in this interval.
+
+P1 1890-1995; lines 256-268. NORA SUPPORT.
+"What do you want Nora to do?" precedes "rally. Or call the arms";
+"have her do that"; "She stays there." A renewed support effect is
+played. Plus-two, plus-three, song stacking, and prior effects are
+discussed without a complete clean ledger. The prose records the rally,
+not a newly derived permanent bonus or invented speech/song lyrics.
+
+P1 1995-2055; lines 270-276. FIRST RITUAL PULSE / GAELEN APPROACHES.
+"walks this way towards Varon"; floor runes "pulse with red light";
+"Each one of the obelisk lights up"; "root of the mountain cracks."
+This is recorded development of the working, not completion or a new
+countdown. Gaelen looks at Varon. No attack by Gaelen is recorded.
+
+P1 2055-2160; lines 278-290. OBSERVATION ROLLS / TABLE DISPUTE.
+Guile results and whether a roll belonged to a PC or Varon are disputed.
+Do not assert that every Lantern notices the following physical tell.
+
+P1 2160-2310; lines 292-310. VARON'S PAIN / INSPECTION ACCEPTED.
+"right hand twitches"; "presses his thumb gently behind his ear along
+his facial scar"; "Does that hurt?"; "all the time"; "Varon lets Galen
+look at him." Acceptance of an examination is established despite the
+table argument over the NPC roll. It is not yet consent to treatment.
+
+P2 2310-2415; lines 4-16. ALFONSO PORTRAYAL / BACKGROUND EXPLANATION.
+The GM asks for help "portraying Alfonso correctly" in his player's
+absence. Varon asks Alfonso whether he can be helped. The GM recalls
+their earlier agreement and explains Varon's surgical alteration and
+chronic pain, correcting a mistaken use of Gaelen's name. This is
+background explanation, not a newly played earlier agreement or a new
+public revelation of Varon's birth identity. Gaelen offers help now.
+
+P2 2415-2535; lines 18-32. ALTERNATIVE TREATMENT / GAELEN'S OFFER.
+Creams, herbs, time to help, and the risks of accepting help are debated.
+"I can change your body so it won't hurt as bad"; "frame ... match".
+Saijah is a plausible speaker for the herbs, but no reliable attribution
+permits assigning every reply. Do not write an Alfonso refusal or a
+specific alternative cure as an accomplished event.
+
+P2 2535-2640; lines 34-46. TERMS / WITHDRAWN COURAGE.
+Gaelen describes a transient form. Courage is proposed and expressly
+withdrawn: "I'm not casting it." "The treatment is free and permanent";
+"keep all of his memories"; "keep his mind"; "no longer have a permanent
+form". Some terms are GM explanation, not necessarily spoken verbatim
+by Gaelen. The narrative paraphrases his offer without scripting all
+mechanics as a speech. No successful Courage spell is recorded here.
+
+P2 2640-2790; lines 48-66. PAIN / INSIGHT.
+The GM explains that Varon's pain and surgical strain worsened on the
+mountain; an insight roll supports that he feels comfortable with the
+group. These are explanations of the choice, not new travel, aging, or
+internal monologue for the narrative. Do not assign a precise new age.
+
+P2 2790-3000; lines 68-94. LOYALTY / CHOICE / POWER DEBATE.
+"unlikely to turn on you guys"; "making some points"; "it is a choice";
+"unchecked power". Varon has heard Gaelen's argument while hidden.
+The party discusses accepting personal transformation while resisting
+the broader working. Several replies lack reliable individual speakers.
+This draft uses collective indirect speech, not invented votes or a
+decision that the Lanterns have joined Gaelen.
+
+P2 3000-3450; lines 96-154. EXTENDED GM EXPLANATION AND DISCUSSION.
+Cracking mountain referenced; game-path comparisons; Gaelen's sincerity,
+antagonist role, patrons, Aedra, and the physical world discussed.
+At 3225-3240: "This is me Frank talking. Galen's not here right now."
+Do not turn the ensuing cosmological explanation into a new Gaelen
+lecture, a Molag Bal conversation, or a played patron answer. Ismara's
+possible sympathy is discussed; no switch of allegiance is resolved.
+
+P2 3450-3600; lines 156-174. VARON'S IMMEDIATE CHOICE.
+The GM explains there is no required correct choice, then returns to
+Varon's need for an actionable alternative "right now". He is willing
+to forgo Gaelen's treatment for such an answer. Otherwise he needs the
+pain stopped. Warnings and encouragement follow. The chapter retains
+the request and disagreement, without assigning every reply to a PC.
+
+P2 3600-3765; lines 176-196. ISMARA COMPARISON / UNACTED SOLUTION.
+Discussion compares bodily suffering and how long Ismara has driven.
+Varon says he can barely move; the mountain stretched a form beyond
+what it was meant to hold. Killing nerves is suggested out of character
+as a possible short-term solution, then the GM asks whether it is being
+offered. The record does not establish that procedure being performed.
+No nerve destruction is added. Chronological estimates in table talk
+are not used to calculate new canon dates or biological ages.
+
+P2 3765-3855; lines 198-208. PERSONAL TABLE CHAT.
+Pictures and family chatter. No fictional event reconstructed.
+
+P2 3855-4005; lines 210-228. OFFER RECAP / VARON CONSENTS.
+The offer and need for an alternative are repeated. Asked about losing
+his true self, Varon describes having never been himself and not knowing
+his original name. "Go for it" follows, then Varon turns to Gaelen.
+His own consent, rather than a speculative party vote, is the event.
+No original name or new ancestry is invented.
+
+P2 4005-4170; lines 230-250. HANDS ON WRISTS / TABLE DIGRESSION.
+"yes, please"; "Galen ... rests his hands on Baron's wrists". Observation
+and party transformations are discussed before narration resumes. The
+later ASR reverses who holds whose wrists; this earlier explicit action
+fixes the blocking. The Hound of Dunlain comparison is table background,
+not a new Bjorn revelation occurring during this treatment.
+
+P2 4170-4320; lines 252-270. TREATMENT'S VISIBLE RESULT.
+"skin immediately draws smooth"; "scars kind of fade away"; fingers
+open and close; Varon turns his wrists and rubs behind his ears and jaw.
+He appears less uncanny. Attractiveness rolls/jokes are not literal
+physical measurements or new canon statistics. No experimental use of
+his prospective shapeshifting is demonstrated in this interval.
+
+P2 4320-4410; lines 272-282. RELIEF CONFIRMED / TURN ENDS.
+"it stops"; "They're gone"; "A lot better"; "steps back away from
+Varen. His turn is over." This is enough to record actual relief and
+healed scars, not merely an unaccepted promise. The person touching the
+former scars is not securely named; omit that attribution. No attack or
+defection by Varon is recorded as the price of treatment.
+
+P2 4410-4575; lines 284-304. TURN HANDOFF / JASPER STILL BOUND.
+"everything's at disadvantage because you're wrapped up. By Varon";
+"It's a chain". Continued combat restraint after Varon's treatment
+prevents assuming that the treatment automatically released Jasper or
+made Varon abandon the Lanterns. Intervening table chatter is omitted.
+
+P2 4575-4995; lines 306-360. NEEDLE YANK / DUST GEOMETRY.
+"yank on those needles"; ten-foot pulls; extended two-by-two-square
+dispute; final "that was one yank then. One yank" at 4950-4965.
+Use the settled single pull, not the initial proposed double pull.
+The dust must be actively moved; it does not passively follow its user.
+No reliable final square coordinate survives in the text. The existing
+needles remain until removed; no new expiration is imposed.
+
+P2 4995-5070; lines 362-370. THREE MORE NEEDLES / SEVEN TOTAL.
+Four shots are proposed; disadvantage correction leaves three additional
+hits: "brings my total to seven". The spoken total is preserved instead
+of recalculating the prior count. The target is addressed as the dust
+user, consistent with Ismara, but the prose avoids inventing a different
+victim from the opening identity transition.
+
+P2 5070-5190; lines 372-386. FORCED ATTACK TOWARD YLVA.
+"attempt one ordinary weapon attack"; "I won't go for Nora"; "I'm go
+for Yilva"; mace and Krollock jar discussed; Magic roll succeeds and
+"you are attacking". A forced attack is supported; whether it inflicts
+damage on Ylva is not securely resolved. The isolated ASR "179" is not
+a supported 179-damage hit, anchor total, or defeat. No such number is
+used. Item ownership and return trajectory are not reconstructed.
+
+P2 5190-5340; lines 388-406. THROW / PRONE / NEEDLE DAMAGE.
+"Can I throw him into"; Saijah addressed; "both of you" prone; "Neither
+of you took damage from the impact"; "24 ... from the needles". The
+needle-held character and Saijah collide and are knocked prone. The
+24 is the three-needle volley, not collision damage, and is not assumed
+to be net HP loss after mitigation. ASR gender shifts do not establish
+a new captive identity.
+
+P2 5340-5475; lines 408-424. JASPER'S FIRESTORM.
+"Thirty fire damage to Sija, Ismara, and Baron"; outer band includes
+"Mila and Alfonso" at 15 before protection. Mila's flesh protection is
+checked and said sufficient. Burning is discussed separately. These
+are attack values, not equal HP losses to each recipient. Ylva/GEAR/
+Orion are not added as recipients by analogy to earlier Firestorms.
+
+P2 5475-5580; lines 426-438. SECOND POTION / ISMARA UP AGAIN.
+"give her another potion"; "she's up again"; a charge and movement are
+mentioned. The helper's name is garbled/absent; unlike the opening GEAR
+potion, do not name this dispenser. The hit's precise drop-to-zero math
+is not supplied; recovery is explicit. No invented delivery mechanism.
+
+P2 5580-5670; lines 440-450. MASS PARALYSIS.
+"casting it on Jasper, Galen, and this guy"; "Galen is not affected";
+Jasper's resistance and Spell Absorption are discussed. The cast is
+part of Ismara's ongoing turn. The additional defender's final condition
+is not individually resolved; the prose does not invent his death,
+escape, or a full-recipient paralysis list.
+
+P2 5670-5925; lines 452-484. COUNTERMEASURES / NAME CORRECTIONS.
+Ability first called Lady's Favor is corrected to "Voice of the Emperor".
+Jasper uses it against the caster; Spell Absorption and an Atronach
+reaction are discussed. Do not record three separate abilities merely
+because the same ability is called different names during lookup.
+At 5910-5925: "Jasper can't fight at all the next round". The draft
+retains interruption and the later final paralysis result without
+inventing spoken command wording or a false simple cancellation.
+
+P2 5925-6225; lines 486-524. HOSTILITY / CRITICAL-SUCCESS DEBATE.
+Whether paralysis counts as hostile and how absorption interacts with
+a natural one are argued. A proposed non-hostile interpretation would
+permit paralysis without breaking invisibility; the table objects.
+These hypothetical invisible attacks do not happen in the fiction.
+No invisible enemies or new invisibility rule are inserted.
+
+P2 6225-6450; lines 526-554. INTERIM RULINGS REVISED.
+Several proposed outcomes conflict: full normal paralysis with FP gain;
+withdrawing the Atronach reaction; complete negation; preserving the
+critical success. Do not freeze the chapter at any intermediate answer.
+These are not multiple recasts or separate consecutive paralysis spells.
+
+P2 6450-6585; lines 556-572. FINAL TABLE RESOLUTION.
+"one and a half round paralysis"; "one round nothing"; next round "lose
+all minor actions"; FP recovery still discussed/accepted; "You were
+paralyzed for the next round. After that, you have no minor actions
+whatsoever." Record the effect on Jasper and preserve the ruling here
+as a session-specific resolution. Do not silently amend the rules canon
+or turn the discussion into a new universal combat law.
+
+P2 6585-6750; lines 574-594. POSSIBLE SHOT / POTION / FLIGHT.
+Quick Shot at Gaelen is contemplated; no shot is resolved. A health
+potion and flight to the crack are declared and accepted; later
+7935-7950 confirms a perch there. The archer/flier is probably Saijah,
+but is kept unnamed in the prose. The party continues debating sides;
+it has not voted to let Gaelen finish.
+
+P2 6750-6810; lines 596-602. ALLIED ATTACKS / ARRAY STILL UP.
+"chain lightning him again. Duel cast. That hits"; "He's dead. This
+thing is still up"; a power attack on the remaining object follows.
+The allied lightning caster's identity is not securely named in this
+passage; Ylva is the probable power attacker from the earlier pattern.
+The prose retains the defender's death, lightning reaching the array,
+and another blow without inventing an attributed damage total or
+declaring the shared pool exhausted.
+
+P2 6810-6960; lines 604-622. ORION RETURNS / ALLIED INCINERATE / BOOST.
+"you're back in the game" follows the earlier confinement. An allied
+woman's critical Incinerate hits Jasper but its initial damage fails
+against his DR; Burning still applies. The pronoun could refer to a
+controlled companion; neither Nora nor Mila is securely named as caster
+here. The chapter leaves her unnamed. Orion's turn context and earlier
+horn support the renewed company boost, but no invented words or new
+named song are supplied.
+
+P2 6960-7035; lines 624-632. SECOND RITUAL PULSE / NORA.
+"floor pulses twice"; obelisks flash; "crack grows wider"; "black ooze";
+"He's in front of Nora instantaneously"; she closes her hands over two
+black soul gems and looks toward Orion. The ASR introduction "my turn
+as Varon again" is contradicted by the subsequent explicit Gaelen action;
+do not make Varon perform the contact-working. No new teleport ability
+name, ritual stage number, or completion is inferred.
+
+P2 7035-7095; lines 634-640. PARENTS REVEALED / LIMITED OFFER.
+"My parents are in these"; "help me to reach them"; "I have no idea";
+"try to open a connection"; "never tried anything like this before".
+Nora reveals the gems' contents. Gaelen offers an attempt, expressly
+without certainty. Do not convert this into promised resurrection,
+completed soul extraction, or guaranteed restoration of their bodies.
+
+P2 7095-7320; lines 642-670. GROUP OBJECTIONS / PERSUASION ATTEMPT.
+Orion's initial lack of reaction is discussed; Nora cites Varon's relief.
+The party offers future help; she asks how. Her study since school is
+discussed. A persuasion roll is made. No invented specialist, research
+appointment, technique, or actual alternative rescue follows.
+
+P2 7320-7470; lines 672-690. SINCERITY / EARLIER ALFONSO INCIDENT.
+"she believes that you are sincere"; she still sees reason to accept
+Gaelen's help. The previous attempt to take Alfonso for study is argued
+over and explained in relation to her parents. These are recollections
+of earlier events, not a second theft, new flight to Winterhold, or new
+experiment. The narrative records the present disagreement only.
+
+P2 7470-7710; lines 692-722. TRUST / DURATION / GM EXPLANATION.
+Debate continues, with GM explanation of Nora's knowledge and short time
+with the group. Week/three-week estimates are table discussion, not a
+new calendar calculation. No private motive is narrated as omniscience.
+The argument is not a successful persuasion that cancels her decision.
+
+P2 7710-7785; lines 724-732. CONTACT ACTUALLY OCCURS.
+"she ultimately does go up to Galen"; "two fingers on one stone each";
+light and hand outlines gather; fingers reach, a wrist breaks into
+golden light, another finger appears against Nora's thumb; she addresses
+her parents and tries to touch them. Do not invent full apparitions,
+faces, bodies, ages, names, or a spoken answer from either parent.
+
+P2 7785-7875; lines 734-744. FRAGMENTED HANDS.
+"breaths catching"; "Can you hear me?"; GM clarification: "only seeing
+hands"; outlines reform offset from her wrist, a palm fragments and
+fingers try to close. This is limited contact, not a stable embodiment
+or parents walking free. The interleaved question about helping get
+them out is answered in the negative; no extraction attempt succeeds.
+
+P2 7875-7935; lines 746-752. CLOSURE / NOTEBOOK.
+"I think they're deteriorating. I need to close this"; Nora asks for
+more time and tells them she loves them; Gaelen lifts his fingers and
+the light vanishes. He writes quickly and offers notes: "This is how
+I opened it. You'll need to understand every part before you try it."
+This is his warning about the contact, not evidence that the souls are
+destroyed, permanently weakened, rescued, or newly placed on a timer.
+The notebook's actual technical contents are not transcribed; do not
+fill them from prep. He does not announce a new actual ten-minute limit.
+
+P2 7935-7995; lines 754-760. HUG / NOTEBOOK TAKEN.
+A flier leaves the perch at the crack to hug Nora. She cries. Gaelen
+waits with the book; a Lantern takes it into a satchel because Nora
+wants it. The same speaker is plausible but not guaranteed; the draft
+does not name either helper or give Nora certain direct possession.
+There is no stated demand for recruitment or payment for the notes.
+
+P2 7995-8130.15; lines 762-780. SESSION PAUSE, STILL IN THE FIGHT.
+"you've been paralyzed"; "It's Divinia is Mara's turn"; "all hits on
+Jasper are crits for the next round"; "You can let him finish. He's
+almost done"; "we will pick up there on the next one." The suggestion
+to let the ritual finish is an option, not a decision or completed
+event. The table stops before Ismara's next turn. The reminder about
+critical hits is a pickup note, not a recorded later attack or death.
+
+=====================================================================
+III. PICKUP LIMITS FOR THE PARENT
+=====================================================================
+
+- The fight continues beyond this recording. Jasper is alive at the
+  boundary; Gaelen and the working remain present. The table is debating
+  whether to keep fighting or allow completion. Neither outcome occurs.
+- Chapter 32 supplies the earlier shared anchor pool of 239, not five
+  individual pools. The assignment reports a later GM-confirmed SHARED
+  HP 175 after NPC/GM-operated Alfonso attacks. This recovered text does
+  not establish a clean final 175 announcement. Preserve the later
+  confirmation at its own sourced position; do not fabricate a November
+  30 closing calculation, subtract guessed damage, or destroy an anchor.
+- The first recovered words already have Davinia down and the change to
+  Ismara chosen. The cause and any gap between Chapter 32 and this pickup
+  remain unfilled. The chapter opens with recovery rather than inventing
+  the missing blow.
+- Varon receives visible treatment and reports relief. Gaelen describes
+  lasting bodily freedom and retained memory/mind. No later shapeshift
+  is demonstrated here. Varon is not declared to have defected.
+- Nora reveals her parents are in her two black soul gems. The contact
+  attempt is played, then closed; notes are handed over. Their release
+  and resurrection are unresolved. Parents' names and spoken replies
+  remain absent from this source.
+- No new actual ten-minute limit is established. The recorded five-minute
+  turn timer is an out-of-character pacing aid. "Almost done" is not a
+  fresh numerical ritual clock.
+- Spell/weapon names, attribution of unnamed allied attacks, final net
+  HP/FP, some exact positions, and the notebook recipient remain limited
+  by automatic decoding and lack of speaker labels. The prose below
+  deliberately stays within what those passages support.
+- The paralysis dispute's final resolution is preserved above. It is
+  not silently written into the rules, nor is it simplified into either
+  total negation or a full three-round paralysis.
+- No new NPC or PC direct dialogue has been authored. The dialogue gate
+  does not authorize polishing ambiguous ASR into newly invented lines.
+
+=====================================================================
+IV. CHAPTER DRAFT
+=====================================================================
+
+[TITLE -- GM'S CALL]
+A Chronicle of the Obsidian Lanterns
+
+PART I: ISMARA'S RETURN
+
+GEAR brought a healing potion to Davinia's fallen body.
+
+Ismara rose with the telekinetic workings still under her control. GEAR
+recognized her and asked her to uphold Davinia's agreement: the Lanterns
+would help him learn the fate of his people.
+
+Ismara moved out of her suspended position and landed. She struck the
+ground and gathered dust and debris with her magic, drawing it around
+herself to obscure her from the people fighting across the chamber.
+Another telekinetic blow struck Jasper. His protection absorbed it.
+
+The company kept attacking. A steel arrow carrying Incinerate struck
+Jasper, burning him and slowing his next movement. Varon came out of
+hiding and caught him in a binding, attacking through the flesh spell
+that protected him. Fire answered along the lash.
+
+Lightning struck one of the defenders and carried excess force into
+the array. Ylva followed with a cleaving attack through the same line.
+Orion remained confined by Jasper's earlier spell. Nora renewed her
+support from behind the company.
+
+The runes in the floor pulsed red. Light ran through the obelisks and
+spiralled into the center of the room. The mountain's root cracked.
+
+Gaelen walked toward Varon.
+
+PART II: THE TREATMENT
+
+Varon's right hand twitched. He pressed his thumb behind his ear, along
+the scar. Gaelen asked whether it hurt. Varon told him it hurt all the
+time, and let him examine it.
+
+Varon looked to Alfonso for help. Gaelen offered to change the body
+beneath the scars so its altered shape would stop tearing at itself.
+He described a form Varon could learn to change, with his mind and
+memories intact. He asked for nothing in return.
+
+The Lanterns argued over the offer. Herbs and other treatments were
+suggested. Varon asked for something they could do now. He could barely
+move. He would take another solution if they could give him one.
+
+Their objections returned to the larger working: what Gaelen intended
+to change, who would gain power through it, and what that power would
+allow them to do. Varon's choice remained before them.
+
+Varon accepted.
+
+Gaelen rested his hands on Varon's wrists. The skin drew smooth across
+the old seams. Varon opened his fingers and closed them again while the
+scars faded. Gaelen released him.
+
+Varon turned his wrists. He rubbed behind one ear, along his jaw, then
+along the other side. He told the Lanterns that the pain had stopped.
+When asked whether he felt better, he said he felt a great deal better.
+
+Gaelen stepped away.
+
+PART III: SEVEN NEEDLES
+
+Jasper was still caught in Varon's binding.
+
+He pulled on the needles already lodged in the dust-shrouded figure,
+drawing Ismara into view. Four more needles followed. Three struck,
+bringing the embedded swarm to seven.
+
+He used them to force an attack toward Ylva. Then he hurled his captive
+into Saijah. The collision knocked them both prone.
+
+Jasper cast Firestorm.
+
+The blast reached Saijah, Ismara, and Varon. Its outer wave reached
+Alfonso and Mila; the flesh protection on Mila held against it. Another
+potion brought Ismara back up.
+
+She answered with mass paralysis, directing it toward Jasper, Gaelen,
+and another defender. Gaelen remained unaffected. Jasper attempted to
+absorb the spell and used the Voice of the Emperor against her.
+
+The paralysis caught him. It would hold through the next round and
+leave him without his minor actions in the round that followed.
+
+The company's attacks continued around him. Lightning killed another
+defender and reached the array. Another attack followed against the
+working. An allied Incinerate struck Jasper; his protection held against
+the initial blast, while the fire left him burning.
+
+Orion returned to the fight and renewed the company's boost.
+
+PART IV: THE TWO STONES
+
+The floor pulsed twice. The obelisks flashed red again. The crack
+widened, and black ooze began pouring out.
+
+Gaelen stepped forward and stood before Nora.
+
+She closed her hands around the two black soul gems on her necklace.
+She looked toward Orion, then stepped toward Gaelen and told him that
+her parents were in the stones. She asked whether he could help her
+reach them.
+
+Gaelen examined the gems. He had never tried anything like it. He
+offered to attempt a connection if she would let him.
+
+The Lanterns offered to help her find another way. Nora asked how.
+She had already watched Varon receive the help Gaelen had offered him.
+She asked why she should refuse the same chance.
+
+The argument returned to Alfonso and her earlier attempt to take him
+for study. The Lanterns challenged her secrecy. Nora explained her
+research in terms of the parents she was trying to reach. Orion's
+persuasion convinced her that his offer of help was sincere. She still
+accepted Gaelen's.
+
+He touched both stones.
+
+Light gathered between his hands. The edges of palms formed within it,
+and fingers curled toward Nora's hands. A wrist broke into flecks of
+golden light. A finger appeared against her thumb.
+
+Nora called to her mother and father. She opened her hands to touch
+them. A second outline gathered around her fingers and tried to close.
+Breaths caught in the air as she asked whether they could hear her.
+
+The outlines reappeared beside her wrist. The fingers closed in the
+wrong place. A palm separated into bright fragments while the fingers
+kept reaching for her hand.
+
+Gaelen told Nora that he thought they were deteriorating and that he
+needed to close the connection. She asked for more time. She told her
+parents she loved them and tried to hold the light.
+
+Gaelen lifted his fingers. The light vanished.
+
+He took out a notebook and wrote quickly. He offered Nora the account
+of how he had opened the connection, warning her to understand every
+part before attempting it herself.
+
+A Lantern flew down from the perch at the crack and embraced her. Nora
+cried. Gaelen waited with the notebook until another hand took it and
+put it into a satchel.
+
+Jasper remained paralyzed. Ismara's next turn was waiting. The Lanterns
+paused over whether to keep attacking the working or allow Gaelen to
+finish it.
+
+-- End of working Chapter 33 --
+
+=====================================================================
+END OF RECOVERED NOV30 WORKING FILE
+=====================================================================
