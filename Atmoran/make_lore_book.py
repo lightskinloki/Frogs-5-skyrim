@@ -63,7 +63,7 @@ def main():
                 d.text((W//2, y), cur, fill=(38, 28, 18), font=tfont, anchor="ma"); y += 190
         for line in chunk:
             if line:
-                d.text((150, y), line, fill=(34, 26, 18), font=font)
+                d.text((W//2, y), line, fill=(34, 26, 18), font=font, anchor="ma")
             y += 72
             if y > H - 160: break
         pages.append(img)
